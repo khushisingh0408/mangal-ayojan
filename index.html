@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mangal Ayojan — Weddings &amp; Every Indian Family Celebration</title>
+  <meta name="description" content="Discover trusted venues, decorators, caterers, pandit ji, photographers, e-invites &amp; planning tools for weddings, Griha Pravesh, birthdays, Godh Bharai, anniversaries, pujas &amp; every family function." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span id="stripMessage">🙏 गाँव हो या शहर — अब शादी, टेंट हाउस, हलवाई, पंडित जी, बैंड-बाजा और बस सब कुछ <strong>ऑनलाइन बुक करें</strong> (सिर्फ ₹500 टोकन या नकद!)</span>
+      <button class="strip-link" id="stripComboBtn" data-nav="packages">Village Special Combos →</button>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" class="lang-btn active" data-lang="hi_en">हिंदी + EN</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+        <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="brand" data-nav="home" aria-label="Mangal Ayojan Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="12" fill="url(#maGrad)" />
+            <path d="M20 7.5C22.4 12.2 26.2 14.5 29 18.2C31.3 21.3 30.8 25.9 27.6 28.4C25.3 30.2 22.8 30.9 20 30.9C17.2 30.9 14.7 30.2 12.4 28.4C9.2 25.9 8.7 21.3 11 18.2C13.8 14.5 17.6 12.2 20 7.5Z" fill="#FFF7EC" fill-opacity="0.92"/>
+            <path d="M20 14.5C21.5 17.8 24.4 19.8 24.4 23.1C24.4 25.7 22.5 27.6 20 27.6C17.5 27.6 15.6 25.7 15.6 23.1C15.6 19.8 18.5 17.8 20 14.5Z" fill="#D4941C"/>
+            <circle cx="20" cy="22.8" r="2.2" fill="#FFF7EC"/>
+            <defs>
+              <linearGradient id="maGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#D6336C"/>
+                <stop offset="1" stop-color="#8E1345"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Mangal Ayojan</strong>
+          <small>मंगल आयोजन · All Family Celebrations</small>
+        </span>
+      </button>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <button class="nav-link active" data-nav="home" data-i18n="navHome">Home</button>
+        <button class="nav-link" data-nav="explore" data-i18n="navExplore">Book Services</button>
+        <button class="nav-link" data-nav="packages" data-i18n="navPackages">Combos</button>
+        <button class="nav-link" data-nav="planner" data-i18n="navPlanner">Planner</button>
+        <button class="nav-link" data-nav="invites" data-i18n="navInvites">E-Invites</button>
+        <button class="nav-link" data-nav="stories" data-i18n="navStories">Real Stories</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-pill bookings-pill" id="openShortlistBtn" title="My Bookings &amp; Shortlist">
+          <span class="icon-slot" data-icon="heart"></span>
+          <span class="hide-sm" data-i18n="shortlistBtn">My Bookings</span>
+          <span class="count-badge" id="shortlistCount">0</span>
+        </button>
+        <button class="btn btn-outline btn-sm hide-md" id="openVendorModalBtn" data-i18n="listBizBtn">Add Shop</button>
+        <button class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">
+          <span class="icon-slot" data-icon="menu"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-nav" id="mobileNav">
+      <button class="nav-link active" data-nav="home">Home</button>
+      <button class="nav-link" data-nav="explore">Venues &amp; Vendors</button>
+      <button class="nav-link" data-nav="packages">Family Combos</button>
+      <button class="nav-link" data-nav="planner">Planning Tools</button>
+      <button class="nav-link" data-nav="invites">E-Invites Studio</button>
+      <button class="nav-link" data-nav="stories">Real Celebrations</button>
+      <button class="btn btn-primary btn-sm" id="mobileVendorBtn">List Your Business</button>
+    </div>
+  </header>
+
+  <main id="appMain">
+    <!-- ==================== VIEW 1: HOME ==================== -->
+    <section class="view active" id="view-home">
+      <!-- Hero Banner -->
+      <div class="hero">
+        <img class="hero-bg" src="assets/hero-celebration.jpg" alt="Sunlit Indian heritage courtyard decorated for a family celebration" />
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <div class="hero-badge" id="heroBadgeText">
+            <span class="dot"></span>
+            <span>बिना लॉगिन • बिना झंझट • गाँव-शहर हर जगह ऑनलाइन बुकिंग</span>
+          </div>
+          <h1 class="hero-title" id="heroTitleText">
+            शादी, पूजा, टेंट, हलवाई —<br />
+            <em>अब सब कुछ घर बैठे बुक करें।</em>
+          </h1>
+          <p class="hero-subtitle" id="heroSubText">
+            अपना गाँव या शहर चुनें, सही रेट देखें और <strong>सिर्फ ₹500–₹1,000 टोकन या कार्यक्रम पर नकद</strong> से टेंट हाउस, हलवाई, पंडित जी, बैंड-बाजा, डीजे, बस और मैरिज हॉल ऑनलाइन बुक करें।
+          </p>
+
+          <!-- Quick Occasion Pills -->
+          <div class="hero-pills" id="heroOccasionPills"></div>
+
+          <!-- Search Card (Search or type ANY function, service/venue, or city/village!) -->
+          <form class="hero-search" id="heroSearchForm">
+            <div class="search-field">
+              <label for="searchOccasion" data-i18n="searchOccLbl">कार्यक्रम का प्रकार</label>
+              <input type="text" id="searchOccasion" list="occasionsList" placeholder="जैसे: शादी, गृह प्रवेश, बर्थडे..." autocomplete="off" />
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-field">
+              <label for="searchCategory" data-i18n="searchCatLbl">क्या बुक करना है?</label>
+              <input type="text" id="searchCategory" list="categoriesList" placeholder="जैसे: टेंट, हलवाई, हॉल, पंडित..." autocomplete="off" />
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-field">
+              <label for="searchCity" data-i18n="searchCityLbl">शहर / ज़िला / गाँव</label>
+              <input type="text" id="searchCity" list="citiesList" placeholder="कोई भी शहर या गाँव लिखें..." autocomplete="off" />
+            </div>
+            <button type="submit" class="btn btn-primary search-submit">
+              <span class="icon-slot" data-icon="search"></span>
+              <span id="searchSubmitLabel">Check Rates &amp; Book</span>
+            </button>
+          </form>
+
+          <div class="hero-trust">
+            <span><strong>4.9★</strong> परिवारों की औसत रेटिंग</span>
+            <span class="sep">•</span>
+            <span><strong>13+</strong> भारतीय पारिवारिक कार्यक्रम</span>
+            <span class="sep">•</span>
+            <span><strong>मुफ़्त</strong> लिस्ट, बजट व डिजिटल कार्ड</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Step Easy Village Booking Guide -->
+      <section class="steps-strip">
+        <div class="container">
+          <div class="steps-head">
+            <h2 id="howStepsTitle">सिर्फ 3 आसान स्टेप में ऑनलाइन बुकिंग</h2>
+            <p id="howStepsSub">मोबाइल चलाना आसान है तो बुकिंग भी आसान है — कोई ईमेल या पासवर्ड नहीं चाहिए!</p>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-num">1</div>
+              <div>
+                <h3 id="step1Title">1. कार्यक्रम व गाँव चुनें</h3>
+                <p id="step1Desc">शादी, गृह प्रवेश, मुंडन, छठी या बर्थडे चुनकर अपने ज़िले की सेवाएँ देखें।</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">2</div>
+              <div>
+                <h3 id="step2Title">2. टेंट, हलवाई, पंडित पसंद करें</h3>
+                <p id="step2Desc">सही दाम, फोटो और परिवारों के भरोसेमंद रिव्यू देखकर चीज़ें चुनें।</p>
+              </div>
+            </div>
+            <div class="step-card">
+              <div class="step-num">3</div>
+              <div>
+                <h3 id="step3Title">3. ऑनलाइन पक्की रसीद पाएँ</h3>
+                <p id="step3Desc">अपना मोबाइल नंबर डालें — UPI टोकन या नकद चुनें और WhatsApp पर पर्ची पाएँ।</p>
+              </div>
+            </div>
+          </div>
+          <div class="help-inline-bar">
+            <span id="helpBarText">ऑनलाइन बुकिंग में कोई दिक्कत हो रही है? हमारी सहायता टीम से सीधे बात करें:</span>
+            <div class="help-inline-btns">
+              <a class="btn btn-sm btn-call" href="tel:+919800000108">📞 98000-00108 (Call Now)</a>
+              <a class="btn btn-sm btn-wa" href="https://wa.me/919800000108?text=Namaste%20Mangal%20Ayojan%2C%20mujhe%20booking%20mein%20madad%20chahiye" target="_blank" rel="noopener">💬 WhatsApp Support</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Explore By Occasion Grid -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">कार्यक्रम के अनुसार चुनें</span>
+            <h2>हर पारिवारिक कार्यक्रम की पूरी तैयारी</h2>
+            <p class="section-sub">अपना कार्यक्रम चुनें और उसी के हिसाब से हॉल, टेंट, पंडित जी, हलवाई, चेकलिस्ट व निमंत्रण कार्ड देखें।</p>
+          </div>
+          <div class="filter-tabs" id="occasionGroupTabs"></div>
+        </div>
+        <div class="occasion-grid" id="homeOccasionGrid"></div>
+      </section>
+
+      <!-- Vendor Categories Strip -->
+      <section class="section section-tinted">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">सभी सेवाएँ</span>
+              <h2>भरोसेमंद सेवाएँ चुनें</h2>
+              <p class="section-sub">शादी के मैरिज लॉन और टेंट हाउस से लेकर गृह प्रवेश के पंडित जी, हलवाई, बैंड-बाजा और बर्थडे केक तक।</p>
+            </div>
+            <button class="btn btn-outline btn-sm" data-nav="explore">View All Vendors →</button>
+          </div>
+          <div class="category-strip" id="homeCategoryStrip"></div>
+        </div>
+      </section>
+
+      <!-- Featured Venues & Vendors -->
+      <section class="section container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">परिवारों की पहली पसंद</span>
+            <h2>सबसे भरोसेमंद हॉल, टेंट व विक्रेता</h2>
+            <p class="section-sub">सही दाम और असली परिवारों के रिव्यू — शादी, पूजा, बर्थडे, छठी और सालगिरह के लिए।</p>
+          </div>
+          <div class="inline-actions">
+            <select id="homeFeaturedOccasion" class="compact-select" aria-label="Filter featured by occasion"></select>
+            <button class="btn btn-outline btn-sm" data-nav="explore">Explore Directory →</button>
+          </div>
+        </div>
+        <div class="listing-grid" id="homeFeaturedGrid"></div>
+      </section>
+
+      <!-- All-in-One Family Combo Packages -->
+      <section class="section section-warm">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">किफ़ायती पैकेज</span>
+              <h2>तैयार बजट पैकेज (सीधे बुक करें)</h2>
+              <p class="section-sub">घर और हॉल के कार्यक्रमों के लिए साफ़ दाम वाले भरोसेमंद कॉम्बो पैकेज।</p>
+            </div>
+            <button class="btn btn-outline btn-sm" data-nav="packages">See All Combos →</button>
+          </div>
+          <div class="package-grid" id="homePackageGrid"></div>
+        </div>
+      </section>
+
+      <!-- Planning Tools Promo Banner -->
+      <section class="section container">
+        <div class="tools-banner">
+          <div class="tools-banner-copy">
+            <span class="eyebrow light">मुफ़्त प्लानिंग सुविधा</span>
+            <h2>एक प्लानर — हर कार्यक्रम के लिए आसान।</h2>
+            <p>चाहे घर में गृह प्रवेश हो, बच्चे का नामकरण, बर्थडे या शादी — अपनी ज़रूरत की चेकलिस्ट, बजट और मेहमानों की लिस्ट एक क्लिक में बदलें और मोबाइल में सेव रखें।</p>
+            <div class="tools-chips">
+              <span>✓ कार्यक्रम के अनुसार चेकलिस्ट</span>
+              <span>✓ खर्च और बजट ट्रैकर</span>
+              <span>✓ मेहमान व खाना (Veg/Jain) लिस्ट</span>
+              <span>✓ डिजिटल निमंत्रण कार्ड</span>
+            </div>
+            <div class="banner-btns">
+              <button class="btn btn-gold" data-nav="planner">Open Planning Tools</button>
+              <button class="btn btn-ghost-light" data-nav="invites">Design Free E-Invite</button>
+            </div>
+          </div>
+          <div class="tools-banner-visual">
+            <div class="mini-tool-card">
+              <div class="mini-tool-head">
+                <span class="mini-badge">गृह प्रवेश</span>
+                <span class="mini-pct">64% तैयार</span>
+              </div>
+              <div class="mini-progress"><div style="width: 64%"></div></div>
+              <ul class="mini-list">
+                <li class="done">✓ पंडित जी से मुहूर्त तय हुआ</li>
+                <li class="done">✓ आम पत्ता तोरण व रंगोली बुक हुई</li>
+                <li>○ सात्विक भोजन व प्रसाद बॉक्स पक्का करें</li>
+                <li>○ 65 मेहमानों को डिजिटल कार्ड भेजें</li>
+              </ul>
+            </div>
+            <div class="mini-tool-card mini-tool-offset">
+              <div class="mini-tool-head">
+                <span class="mini-badge rose">50वीं सालगिरह</span>
+                <span class="mini-pct">₹1.85L बजट</span>
+              </div>
+              <div class="mini-stat-row">
+                <div><small>आने वाले मेहमान</small><strong>86 / 110</strong></div>
+                <div><small>शाकाहारी / जैन</small><strong>68 / 18</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Real Celebrations Inspiration -->
+      <section class="section section-tinted">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">असली परिवारों की कहानियाँ</span>
+              <h2>सफल कार्यक्रमों से प्रेरणा लें</h2>
+              <p class="section-sub">सिर्फ शादियाँ नहीं — देखिए परिवारों ने गृह प्रवेश, गोद भराई, जन्मदिन और सालगिरह कैसे यादगार बनाए।</p>
+            </div>
+            <button class="btn btn-outline btn-sm" data-nav="stories">View Full Gallery →</button>
+          </div>
+          <div class="story-grid" id="homeStoryGrid"></div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="section container">
+        <div class="section-head center">
+          <span class="eyebrow">पूरे भारत के परिवारों का भरोसा</span>
+          <h2>परिवार मंगल आयोजन को क्यों चुनते हैं</h2>
+        </div>
+        <div class="testimonial-grid" id="homeTestimonialGrid"></div>
+      </section>
+    </section>
+
+    <!-- ==================== VIEW 2: EXPLORE DIRECTORY ==================== -->
+    <section class="view" id="view-explore">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow light">भरोसेमंद बाज़ार</span>
+          <h1>हर कार्यक्रम के लिए हॉल, टेंट व सेवाएँ खोजें</h1>
+          <p>चाहे 500 लोगों की शादी हो, 50 मेहमानों का गृह प्रवेश, छठी या बर्थडे पार्टी — सब कुछ एक जगह चुनें और बुक करें।</p>
+        </div>
+      </div>
+
+      <div class="container explore-layout">
+        <!-- Sidebar Filters -->
+        <aside class="filters-panel" id="filtersPanel">
+          <div class="filters-header">
+            <h3>फ़िल्टर</h3>
+            <button class="text-btn" id="resetFiltersBtn">Reset All</button>
+          </div>
+
+          <div class="filter-group">
+            <label for="dirSearchInput">नाम या शब्द खोजें</label>
+            <input type="text" id="dirSearchInput" placeholder="जैसे: पंडित, टेंट, हलवाई, जयपुर..." />
+          </div>
+
+          <div class="filter-group">
+            <label for="dirOccasionSelect">कार्यक्रम का प्रकार</label>
+            <input type="text" id="dirOccasionSelect" list="occasionsList" placeholder="कार्यक्रम चुनें या लिखें..." autocomplete="off" />
+          </div>
+
+          <div class="filter-group">
+            <label for="dirCategorySelect">हॉल / सेवा श्रेणी</label>
+            <input type="text" id="dirCategorySelect" list="categoriesList" placeholder="टेंट, हॉल, हलवाई लिखें..." autocomplete="off" />
+          </div>
+
+          <div class="filter-group">
+            <label for="dirCitySelect">शहर / ज़िला / गाँव</label>
+            <input type="text" id="dirCitySelect" list="citiesList" placeholder="कोई भी शहर या गाँव लिखें..." autocomplete="off" />
+          </div>
+
+          <div class="filter-group">
+            <label for="dirPriceSelect">बजट रेंज</label>
+            <select id="dirPriceSelect">
+              <option value="all">कोई भी बजट</option>
+              <option value="budget">किफ़ायती (बजट)</option>
+              <option value="mid">मध्यम बजट</option>
+              <option value="premium">प्रीमियम सुविधा</option>
+              <option value="luxury">रॉयल लक्ज़री</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="dirSortSelect">क्रम से देखें</label>
+            <select id="dirSortSelect">
+              <option value="featured">सुझाए गए</option>
+              <option value="rating">सबसे अच्छी रेटिंग</option>
+              <option value="reviews">सबसे ज़्यादा रिव्यू</option>
+              <option value="price-low">दाम: कम से ज़्यादा</option>
+              <option value="price-high">दाम: ज़्यादा से कम</option>
+            </select>
+          </div>
+
+          <div class="filter-tip">
+            <strong>सलाह:</strong> किसी भी कार्ड पर दिल (♥) दबाकर उसे सेव करें और परिवार के साथ रेट की तुलना करें!
+          </div>
+        </aside>
+
+        <!-- Results Area -->
+        <div class="explore-results">
+          <div class="results-bar">
+            <div id="resultsSummary"><strong>0</strong> results found</div>
+            <div class="active-chips" id="activeFilterChips"></div>
+          </div>
+          <div class="fallback-notice hidden" id="fallbackNotice"></div>
+          <div class="listing-grid cols-2" id="exploreGrid"></div>
+          <div class="empty-state hidden" id="exploreEmpty">
+            <div class="empty-icon">🪔</div>
+            <h3>No exact matches found</h3>
+            <p>Try broadening your city or switching the celebration filter to see more trusted experts.</p>
+            <button class="btn btn-primary btn-sm" id="emptyResetBtn">Show All Experts</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: PACKAGES / COMBOS ==================== -->
+    <section class="view" id="view-packages">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow light">विशेष कॉम्बो पैकेज</span>
+          <h1>पारिवारिक कार्यक्रमों के तैयार बजट पैकेज</h1>
+          <p>गाँव की शादी, गृह प्रवेश, छठी/मुंडन, गोद भराई, बर्थडे और सालगिरह के लिए सस्ते व भरोसेमंद बंडल।</p>
+        </div>
+      </div>
+      <div class="container section">
+        <div class="package-grid cols-2" id="fullPackageGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: PLANNING TOOLS ==================== -->
+    <section class="view" id="view-planner">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow light">मुफ़्त प्लानिंग सुविधा</span>
+          <h1>हर पारिवारिक कार्यक्रम की तैयारी, बिना तनाव</h1>
+          <p>शादी, गृह प्रवेश, बर्थडे, गोद भराई, सालगिरह व पूजा/कथा में आसानी से बदलें — सारा डेटा अपने आप सेव होता है।</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <!-- Occasion Mode Switcher -->
+        <div class="planner-occasion-bar">
+          <span class="planner-label">Active Function:</span>
+          <div class="pill-switcher" id="plannerOccasionSwitcher"></div>
+        </div>
+
+        <!-- Tool Tabs -->
+        <div class="tool-tabs">
+          <button class="tool-tab active" data-tool="checklist">✓ Smart Checklist</button>
+          <button class="tool-tab" data-tool="budget">₹ Budget Planner</button>
+          <button class="tool-tab" data-tool="guests">👨‍👩‍👧‍👦 Guest List &amp; RSVP</button>
+        </div>
+
+        <!-- Checklist Panel -->
+        <div class="tool-panel active" id="panel-checklist">
+          <div class="card tool-card">
+            <div class="tool-head">
+              <div>
+                <h2 id="checklistHeading">Checklist</h2>
+                <p id="checklistStats" class="muted"></p>
+              </div>
+              <div class="progress-ring-box">
+                <div class="bar-track"><div class="bar-fill" id="checklistBar"></div></div>
+                <strong id="checklistPct">0%</strong>
+              </div>
+            </div>
+
+            <form class="inline-form" id="addTaskForm">
+              <input type="text" id="newTaskText" placeholder="Add a custom task (e.g., Book mithai boxes for neighbors)" required />
+              <select id="newTaskPhase">
+                <option value="Before Event">Before Event</option>
+                <option value="1 Week Before">1 Week Before</option>
+                <option value="Event Morning">Event Morning</option>
+              </select>
+              <button type="submit" class="btn btn-primary btn-sm">+ Add Task</button>
+            </form>
+
+            <div class="task-list" id="checklistContainer"></div>
+          </div>
+        </div>
+
+        <!-- Budget Panel -->
+        <div class="tool-panel" id="panel-budget">
+          <div class="card tool-card">
+            <div class="budget-summary-grid">
+              <div class="stat-tile">
+                <small>Total Estimated</small>
+                <strong id="budgetEstTotal">₹0</strong>
+              </div>
+              <div class="stat-tile">
+                <small>Actual Spent</small>
+                <strong class="rose-text" id="budgetActTotal">₹0</strong>
+              </div>
+              <div class="stat-tile">
+                <small>Remaining Balance</small>
+                <strong class="green-text" id="budgetRemTotal">₹0</strong>
+              </div>
+            </div>
+
+            <form class="inline-form" id="addBudgetForm">
+              <input type="text" id="newBudgetCat" placeholder="Category (e.g., Return Gifts)" required />
+              <input type="number" id="newBudgetEst" placeholder="Estimated ₹" min="0" required />
+              <input type="number" id="newBudgetAct" placeholder="Spent ₹ (optional)" min="0" />
+              <button type="submit" class="btn btn-primary btn-sm">+ Add Item</button>
+            </form>
+
+            <div class="table-wrap">
+              <table class="clean-table">
+                <thead>
+                  <tr>
+                    <th>Category</th>
+                    <th>Estimated (₹)</th>
+                    <th>Actual Spent (₹)</th>
+                    <th>Status</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="budgetTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Guest List Panel -->
+        <div class="tool-panel" id="panel-guests">
+          <div class="card tool-card">
+            <div class="budget-summary-grid cols-4">
+              <div class="stat-tile">
+                <small>Total Guests</small>
+                <strong id="guestTotalCount">0</strong>
+              </div>
+              <div class="stat-tile">
+                <small>Confirmed</small>
+                <strong class="green-text" id="guestConfirmedCount">0</strong>
+              </div>
+              <div class="stat-tile">
+                <small>Pending RSVP</small>
+                <strong class="gold-text" id="guestPendingCount">0</strong>
+              </div>
+              <div class="stat-tile">
+                <small>Jain / Pure Veg</small>
+                <strong id="guestMealCount">0</strong>
+              </div>
+            </div>
+
+            <form class="inline-form guest-form" id="addGuestForm">
+              <input type="text" id="guestNameInput" placeholder="Guest / Family Name" required />
+              <input type="number" id="guestMembersInput" value="2" min="1" max="30" title="Number of members" />
+              <select id="guestSideInput">
+                <option value="Family">Family</option>
+                <option value="Friends">Friends</option>
+                <option value="Neighbors">Neighbors</option>
+                <option value="Colleagues">Colleagues</option>
+              </select>
+              <select id="guestMealInput">
+                <option value="Pure Veg">Pure Veg</option>
+                <option value="Jain">Jain</option>
+                <option value="Veg + Non-Veg">Non-Veg</option>
+              </select>
+              <button type="submit" class="btn btn-primary btn-sm">+ Add Guest</button>
+            </form>
+
+            <div class="table-wrap">
+              <table class="clean-table">
+                <thead>
+                  <tr>
+                    <th>Name / Family</th>
+                    <th>Group</th>
+                    <th>Members</th>
+                    <th>Meal Pref.</th>
+                    <th>RSVP Status</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody id="guestTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: E-INVITES STUDIO ==================== -->
+    <section class="view" id="view-invites">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow light">डिजिटल निमंत्रण कार्ड</span>
+          <h1>अपना सुंदर ई-कार्ड बनाएँ और डाउनलोड करें</h1>
+          <p>शादी, गृह प्रवेश, गोद भराई, बर्थडे, सालगिरह और कथा के लिए आकर्षक कार्ड — तुरंत PNG डाउनलोड करें या WhatsApp पर भेजें।</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="invite-template-row" id="inviteTemplateRow"></div>
+
+        <div class="invite-studio">
+          <div class="card invite-controls">
+            <h3>Customize Your Card</h3>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="invMotif">Top Blessing / Motif</label>
+                <input type="text" id="invMotif" />
+              </div>
+              <div class="form-field">
+                <label for="invHeadline">Occasion Headline</label>
+                <input type="text" id="invHeadline" />
+              </div>
+              <div class="form-field full">
+                <label for="invSubline">Invitation Line</label>
+                <input type="text" id="invSubline" />
+              </div>
+              <div class="form-field full">
+                <label for="invNames">Honoree / Family / Couple Name</label>
+                <input type="text" id="invNames" />
+              </div>
+              <div class="form-field">
+                <label for="invDate">Date</label>
+                <input type="text" id="invDate" />
+              </div>
+              <div class="form-field">
+                <label for="invTime">Time &amp; Schedule</label>
+                <input type="text" id="invTime" />
+              </div>
+              <div class="form-field full">
+                <label for="invVenue">Venue Address</label>
+                <input type="text" id="invVenue" />
+              </div>
+              <div class="form-field full">
+                <label for="invMessage">Warm Closing Note</label>
+                <textarea id="invMessage" rows="2"></textarea>
+              </div>
+            </div>
+
+            <div class="theme-picker">
+              <label>Card Color Palette</label>
+              <div class="swatch-row" id="inviteThemeSwatches">
+                <button type="button" class="swatch active" data-theme="kumkum" title="Royal Kumkum"></button>
+                <button type="button" class="swatch" data-theme="marigold" title="Auspicious Marigold"></button>
+                <button type="button" class="swatch" data-theme="blush" title="Pastel Blush"></button>
+                <button type="button" class="swatch" data-theme="emerald" title="Festive Emerald"></button>
+                <button type="button" class="swatch" data-theme="royal" title="Midnight Gold"></button>
+              </div>
+            </div>
+
+            <div class="invite-actions">
+              <button type="button" class="btn btn-primary" id="downloadInviteBtn">Download Card (PNG)</button>
+              <button type="button" class="btn btn-outline" id="copyInviteTextBtn">Copy WhatsApp Text</button>
+            </div>
+          </div>
+
+          <div class="invite-preview-wrap">
+            <div class="invite-card theme-kumkum" id="liveInviteCard">
+              <div class="invite-border-outer">
+                <div class="invite-border-inner">
+                  <div class="inv-ornament">❦</div>
+                  <p class="inv-motif" id="prevMotif">ॐ श्री गणेशाय नमः</p>
+                  <h2 class="inv-headline" id="prevHeadline">Shubh Vivah</h2>
+                  <div class="inv-divider"><span></span>◆<span></span></div>
+                  <p class="inv-subline" id="prevSubline"></p>
+                  <div class="inv-names" id="prevNames">Ananya &amp; Kabir</div>
+                  <div class="inv-details">
+                    <div id="prevDate"></div>
+                    <div id="prevTime"></div>
+                    <div class="inv-venue" id="prevVenue"></div>
+                  </div>
+                  <p class="inv-message" id="prevMessage"></p>
+                  <div class="inv-footer">Planned with Mangal Ayojan</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 6: REAL CELEBRATIONS ==================== -->
+    <section class="view" id="view-stories">
+      <div class="page-banner">
+        <div class="container">
+          <span class="eyebrow light">असली परिवारों की कहानियाँ</span>
+          <h1>यादगार कार्यक्रम व भरोसेमंद विक्रेता</h1>
+          <p>देखिए पूरे भारत के परिवारों ने अपनी शादियाँ, गृह प्रवेश, गोद भराई, बर्थडे और सालगिरह कैसे मनाईं।</p>
+        </div>
+      </div>
+      <div class="container section">
+        <div class="filter-tabs mb-lg" id="storyFilterTabs"></div>
+        <div class="story-grid cols-3" id="fullStoryGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-text light">
+          <strong>Mangal Ayojan</strong>
+          <small>मंगल आयोजन</small>
+        </div>
+        <p>भारत का भरोसेमंद ऑनलाइन मंच — शादी के साथ-साथ घर और परिवार के हर शुभ व ख़ुशी के कार्यक्रम के लिए।</p>
+        <div class="footer-occasions">
+          <span>शादी</span><span>गृह प्रवेश</span><span>जन्मदिन</span><span>गोद भराई</span><span>सालगिरह</span><span>पूजा व कथा</span>
+        </div>
+      </div>
+
+      <div>
+        <h4>सेवाएँ देखें</h4>
+        <ul class="footer-links">
+          <li><button data-nav="explore">Venues &amp; Banquets</button></li>
+          <li><button data-nav="explore" data-cat="decor">Decor &amp; Florists</button></li>
+          <li><button data-nav="explore" data-cat="pandit">Pandit Ji &amp; Puja</button></li>
+          <li><button data-nav="explore" data-cat="catering">Satvik Catering</button></li>
+          <li><button data-nav="packages">Family Combos</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>प्लानिंग सुविधाएँ</h4>
+        <ul class="footer-links">
+          <li><button data-nav="planner">Smart Checklists</button></li>
+          <li><button data-nav="planner">Budget Tracker</button></li>
+          <li><button data-nav="planner">Guest List &amp; RSVP</button></li>
+          <li><button data-nav="invites">Free E-Invite Studio</button></li>
+          <li><button data-nav="stories">Real Celebrations</button></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>दुकानदारों के लिए</h4>
+        <p class="muted-light">अपने शहर और गाँव के उन परिवारों तक पहुँचें जो शादी, बर्थडे, पूजा व गृह प्रवेश की बुकिंग कर रहे हैं।</p>
+        <button class="btn btn-gold btn-sm" id="footerVendorBtn">List Your Business Free</button>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 मंगल आयोजन · भारतीय परिवारों के हर शुभ उत्सव का साथी।</span>
+      <span>लोकल सेव के साथ डेमो वेब ऐप।</span>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+  <!-- Vendor / Venue Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close="detailModal" aria-label="Close">×</button>
+      <div id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Story Detail Modal -->
+  <div class="modal-backdrop" id="storyModal" aria-hidden="true">
+    <div class="modal-dialog modal-lg" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close="storyModal" aria-label="Close">×</button>
+      <div id="storyModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Shortlist & Inquiries Drawer -->
+  <div class="drawer-backdrop" id="shortlistDrawer" aria-hidden="true">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3>Your Shortlist &amp; Inquiries</h3>
+        <button class="modal-close static" data-close="shortlistDrawer" aria-label="Close">×</button>
+      </div>
+      <div class="drawer-tabs">
+        <button class="drawer-tab active" data-dtab="inquiries">My Bookings (<span id="drawerInqCount">0</span>)</button>
+        <button class="drawer-tab" data-dtab="saved">Saved (<span id="drawerSavedCount">0</span>)</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+    </div>
+  </div>
+
+  <!-- Booking Confirmation Receipt Modal -->
+  <div class="modal-backdrop" id="receiptModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close="receiptModal" aria-label="Close">×</button>
+      <div class="modal-pad" id="receiptModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Floating Family Support Help Button (Great for elders & rural first-time users) -->
+  <div class="floating-help" aria-label="Booking Help">
+    <a class="fab-help fab-call" href="tel:+919800000108" title="Direct Call Support">📞 <span class="hide-sm">Call Support</span></a>
+    <a class="fab-help fab-wa" href="https://wa.me/919800000108?text=Namaste%20Mangal%20Ayojan%2C%20mujhe%20apne%20gaon%20ke%20liye%20online%20booking%20karni%20hai" target="_blank" rel="noopener" title="WhatsApp Support">💬 <span class="hide-sm">WhatsApp Help</span></a>
+  </div>
+
+  <!-- List Your Business Modal -->
+  <div class="modal-backdrop" id="vendorModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close="vendorModal" aria-label="Close">×</button>
+      <div class="modal-pad">
+        <span class="eyebrow">हमारे साथ जुड़ें</span>
+        <h2>मंगल आयोजन पर अपनी दुकान / सेवा जोड़ें</h2>
+        <p class="muted mb-md">अपना हॉल, टेंट हाउस, हलवाई, पंडित जी या कोई भी सेवा यहाँ जोड़ें — यह तुरंत बाज़ार में परिवारों को दिखने लगेगी।</p>
+        <form id="vendorOnboardForm" class="form-grid">
+          <div class="form-field full">
+            <label for="vbName">दुकान / मैरिज हॉल का नाम *</label>
+            <input type="text" id="vbName" placeholder="जैसे: शगुन टेंट हाउस व लॉन" required />
+          </div>
+          <div class="form-field">
+            <label for="vbType">सेवा श्रेणी (चुनें या लिखें) *</label>
+            <input type="text" id="vbType" list="categoriesList" placeholder="जैसे: टेंट हाउस, हलवाई..." required autocomplete="off" />
+          </div>
+          <div class="form-field">
+            <label for="vbCity">शहर / ज़िला / गाँव *</label>
+            <input type="text" id="vbCity" list="citiesList" placeholder="कोई भी शहर या गाँव लिखें..." required autocomplete="off" />
+          </div>
+          <div class="form-field">
+            <label for="vbArea">मोहल्ला / ब्लॉक / पहचान</label>
+            <input type="text" id="vbArea" placeholder="जैसे: मेन रोड, स्टेशन के पास" />
+          </div>
+          <div class="form-field">
+            <label for="vbPhone">मोबाइल / WhatsApp नंबर</label>
+            <input type="tel" id="vbPhone" placeholder="जैसे: 9876543210" />
+          </div>
+          <div class="form-field">
+            <label for="vbPrice">शुरुआती दाम (₹) *</label>
+            <input type="number" id="vbPrice" placeholder="जैसे: 15000" min="500" required />
+          </div>
+          <div class="form-field">
+            <label for="vbUnit">दाम की इकाई *</label>
+            <input type="text" id="vbUnit" value="per event" required />
+          </div>
+          <div class="form-field full">
+            <label>कौन-कौन से कार्यक्रम करते हैं? *</label>
+            <div class="checkbox-pills" id="vbOccasionChecks"></div>
+          </div>
+          <div class="form-field full">
+            <label for="vbCustomOccasion">कोई अन्य कार्यक्रम जोड़ें (वैकल्पिक)</label>
+            <input type="text" id="vbCustomOccasion" placeholder="जैसे: दुकान उद्घाटन, किटी पार्टी..." />
+          </div>
+          <div class="form-field full">
+            <label for="vbSummary">सेवा के बारे में संक्षिप्त जानकारी *</label>
+            <textarea id="vbSummary" rows="2" placeholder="बताएँ कि परिवारों के लिए आपकी सेवा क्यों ख़ास है..." required></textarea>
+          </div>
+          <div class="form-field full">
+            <button type="submit" class="btn btn-primary w-full">Publish Listing to Marketplace</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Autocomplete Datalists for Free-Type Search -->
+  <datalist id="occasionsList"></datalist>
+  <datalist id="categoriesList"></datalist>
+  <datalist id="citiesList"></datalist>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="rural-pack.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
