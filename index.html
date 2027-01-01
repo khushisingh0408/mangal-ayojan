@@ -58,6 +58,9 @@
       </nav>
 
       <div class="header-actions">
+        <button class="icon-circle-btn" id="openSearchBtn" aria-label="Search" title="Search venues, services, city or village">
+          <span class="icon-slot" data-icon="search"></span>
+        </button>
         <button class="icon-pill bookings-pill" id="openShortlistBtn" title="My Bookings &amp; Shortlist">
           <span class="icon-slot" data-icon="heart"></span>
           <span class="hide-sm" data-i18n="shortlistBtn">My Bookings</span>
@@ -817,6 +820,32 @@
           </div>
           <div class="form-field full">
             <button type="submit" class="btn btn-primary w-full">Publish Listing to Marketplace</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar Quick Search Modal -->
+  <div class="modal-backdrop" id="searchModal" aria-hidden="true">
+    <div class="modal-dialog search-modal-dialog" role="dialog" aria-modal="true" aria-label="Quick Search">
+      <button class="modal-close" data-close="searchModal" aria-label="Close">×</button>
+      <div class="modal-pad">
+        <h3 class="search-modal-title">खोजें — हॉल, टेंट, हलवाई, शहर या गाँव</h3>
+        <form id="navQuickSearchForm" class="nav-search-form">
+          <div class="nav-search-row">
+            <span class="icon-slot nav-search-icon" data-icon="search"></span>
+            <input type="text" id="navQuickSearchInput" list="citiesList" placeholder="शहर, गाँव, टेंट हाउस, हलवाई, पंडित जी या बर्थडे लिखें..." autocomplete="off" />
+            <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          </div>
+          <div class="nav-search-suggestions">
+            <button type="button" class="mini-chip quick-search-chip" data-qsearch="Tent House">Tent House</button>
+            <button type="button" class="mini-chip quick-search-chip" data-qsearch="Halwai">Halwai</button>
+            <button type="button" class="mini-chip quick-search-chip" data-qsearch="Pandit">Pandit Ji</button>
+            <button type="button" class="mini-chip quick-search-chip" data-qsearch="Band-Baja">Band-Baja</button>
+            <button type="button" class="mini-chip quick-search-chip" data-qsearch="Bus">Barat Bus</button>
+            <button type="button" class="mini-chip quick-search-chip" data-qsearch="Griha Pravesh">Griha Pravesh</button>
+            <button type="button" class="mini-chip quick-search-chip" data-qsearch="Birthday">Birthday</button>
           </div>
         </form>
       </div>

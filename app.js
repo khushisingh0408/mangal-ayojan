@@ -1376,6 +1376,38 @@
     document.getElementById("mobileMenuBtn").addEventListener("click", () => {
       document.getElementById("mobileNav").classList.toggle("open");
     });
+    const openSearchBtn = document.getElementById("openSearchBtn");
+    if (openSearchBtn) {
+      openSearchBtn.addEventListener("click", () => {
+        openModal("searchModal");
+        setTimeout(() => document.getElementById("navQuickSearchInput")?.focus(), 80);
+      });
+    }
+    const navQuickSearchForm = document.getElementById("navQuickSearchForm");
+    if (navQuickSearchForm) {
+      navQuickSearchForm.addEventListener("submit", e => {
+        e.preventDefault();
+        const q = document.getElementById("navQuickSearchInput").value.trim();
+        closeModal("searchModal");
+        filters.query = q;
+        filters.occasion = "all";
+        filters.category = "all";
+        filters.city = "All Cities";
+        navigateTo("explore");
+      });
+    }
+    document.querySelectorAll(".quick-search-chip[data-qsearch]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const q = btn.getAttribute("data-qsearch");
+        document.getElementById("navQuickSearchInput").value = q;
+        closeModal("searchModal");
+        filters.query = q;
+        filters.occasion = "all";
+        filters.category = "all";
+        filters.city = "All Cities";
+        navigateTo("explore");
+      });
+    });
     document.getElementById("openShortlistBtn").addEventListener("click", () => {
       renderDrawer();
       openModal("shortlistDrawer");
@@ -1559,7 +1591,7 @@
     // Escape closes modals
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") {
-        ["detailModal", "storyModal", "vendorModal", "shortlistDrawer", "receiptModal"].forEach(closeModal);
+        ["detailModal", "storyModal", "vendorModal", "shortlistDrawer", "receiptModal", "searchModal"].forEach(closeModal);
       }
     });
   }

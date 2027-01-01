@@ -1851,3 +1851,82 @@ h1, h2 { font-family: var(--font-serif); letter-spacing: -0.015em; }
   height: 13px;
   color: #1e40af;
 }
+
+/* ---------- Navbar Search Icon Button & Quick Search Modal ---------- */
+.icon-circle-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+.icon-circle-btn:hover {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+.icon-circle-btn svg {
+  width: 17px;
+  height: 17px;
+}
+
+.search-modal-dialog {
+  width: min(600px, 100%);
+  align-self: flex-start;
+  margin-top: 8vh;
+}
+.search-modal-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--ink);
+  margin-bottom: 14px;
+  padding-right: 34px;
+}
+.nav-search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1.5px solid var(--brand-border);
+  border-radius: var(--radius-pill);
+  padding: 6px 8px 6px 16px;
+  background: var(--bg);
+}
+.nav-search-row:focus-within {
+  border-color: var(--brand);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.12);
+}
+.nav-search-icon {
+  color: var(--brand);
+  flex-shrink: 0;
+}
+.nav-search-row input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.94rem;
+  min-width: 0;
+}
+.nav-search-suggestions {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.quick-search-chip {
+  cursor: pointer;
+  border: 1px solid var(--line);
+  transition: all 0.18s ease;
+}
+.quick-search-chip:hover {
+  background: var(--brand-soft);
+  border-color: var(--brand-border);
+  color: var(--brand);
+}
