@@ -49,7 +49,7 @@ window.MANGAL_DATA = {
       icon: "sparkle",
       color: "#c93b6b",
       gradient: "linear-gradient(135deg, #d84b7a 0%, #8e1f4d 100%)",
-      image: "assets/banquet-venue.jpg",
+      image: "assets/engagement-roka.jpg",
       count: "2,150+ experts",
       description: "Intimate banquet halls, ring ceremony stage decor, catering & candid photography."
     },
@@ -73,7 +73,7 @@ window.MANGAL_DATA = {
       icon: "music",
       color: "#5b2c6f",
       gradient: "linear-gradient(135deg, #7c3aed 0%, #4c1d95 100%)",
-      image: "assets/anniversary-dinner.jpg",
+      image: "assets/sangeet-dj.jpg",
       count: "1,620+ experts",
       description: "Choreographers, DJs, live bands, LED dance floors & mocktail bar lounges."
     },
@@ -121,7 +121,7 @@ window.MANGAL_DATA = {
       icon: "star",
       color: "#c97a16",
       gradient: "linear-gradient(135deg, #f59e0b 0%, #b45309 100%)",
-      image: "assets/baby-shower.jpg",
+      image: "assets/halwai-catering.jpg",
       count: "980+ experts",
       description: "Baby naming ceremonies, mundan & annaprashan pandit ji, cradle decor & family feasts."
     },
@@ -145,7 +145,7 @@ window.MANGAL_DATA = {
       icon: "flame",
       color: "#c2410c",
       gradient: "linear-gradient(135deg, #f97316 0%, #9a3412 100%)",
-      image: "assets/griha-pravesh.jpg",
+      image: "assets/puja-katha.jpg",
       count: "1,350+ experts",
       description: "Satyanarayan Katha, Mata Ki Chowki, Sundarkand Path, prasad boxes & bhajan mandali."
     },
@@ -157,7 +157,7 @@ window.MANGAL_DATA = {
       icon: "award",
       color: "#1f5e6e",
       gradient: "linear-gradient(135deg, #0f766e 0%, #115e59 100%)",
-      image: "assets/banquet-venue.jpg",
+      image: "assets/farewell-event.jpg",
       count: "640+ experts",
       description: "Dignified celebration venues, tribute video creators, bouquets & multi-cuisine dinners."
     },
@@ -169,7 +169,7 @@ window.MANGAL_DATA = {
       icon: "lamp",
       color: "#8f2d56",
       gradient: "linear-gradient(135deg, #d946ef 0%, #86198f 100%)",
-      image: "assets/haldi-mehendi.jpg",
+      image: "assets/festive-party.jpg",
       count: "1,290+ experts",
       description: "Diwali card nights, Holi garden brunches, Lohri bonfires & house party setups."
     }
@@ -346,7 +346,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: true,
       occasions: ["wedding", "griha-pravesh", "puja-katha", "namkaran", "birthday", "anniversary", "engagement", "haldi-mehendi"],
-      image: "assets/haldi-mehendi.jpg",
+      image: "assets/halwai-catering.jpg",
       summary: "Beloved multi-generational caterers serving pure Satvik Puja thalis, live chaat counters, Awadhi feasts, and hygienic prasad packs.",
       highlights: ["Dedicated Satvik & No-Onion-Garlic Menu", "Live Chaat & Chole Counter", "Hygienic Prasad Boxes", "Trained Uniformed Staff"],
       packages: [
@@ -402,7 +402,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: true,
       occasions: ["griha-pravesh", "puja-katha", "namkaran", "wedding", "engagement"],
-      image: "assets/griha-pravesh.jpg",
+      image: "assets/puja-katha.jpg",
       summary: "Highly respected Vedic priest explaining every mantra's meaning in Hindi, Marathi, or English. Complete puja samagri kit available.",
       highlights: ["Explains Rituals Clearly", "Complete Samagri Box Add-on", "Muhurat Consultation", "Hindi, Marathi & English"],
       packages: [
@@ -430,7 +430,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: false,
       occasions: ["birthday", "anniversary", "baby-shower", "engagement", "wedding", "festive", "farewell"],
-      image: "assets/birthday-party.jpg",
+      image: "assets/engagement-roka.jpg",
       summary: "100% pure vegetarian & eggless artisan bakery crafting floral tiered cakes, fusion mithai platters & custom return-gift hampers.",
       highlights: ["100% Eggless & Veg", "Rasmalai & Saffron Flavors", "Custom Return Gift Boxes", "Sugar-Free Options"],
       packages: [
@@ -458,7 +458,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: false,
       occasions: ["sangeet", "haldi-mehendi", "birthday", "anniversary", "puja-katha", "festive", "wedding"],
-      image: "assets/haldi-mehendi.jpg",
+      image: "assets/sangeet-dj.jpg",
       summary: "One team for every mood — energetic Punjabi dhol & DJ for sangeets, soulful Mata Ki Chowki / bhajan mandali for pujas, and lively family game anchors.",
       highlights: ["Soulful Bhajan Mandali", "Family-Friendly Emcee/Anchor", "Kids Magic & Puppet Show", "Pro Sound & LED Lighting"],
       packages: [
@@ -486,7 +486,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: false,
       occasions: ["wedding", "engagement", "haldi-mehendi", "baby-shower", "anniversary", "festive"],
-      image: "assets/baby-shower.jpg",
+      image: "assets/haldi-mehendi.jpg",
       summary: "Organic bridal & baby-shower henna specialists plus soft natural glam makeup tailored for brides, expectant mothers, and family elders.",
       highlights: ["100% Organic Safe Henna", "Natural Radiant Finish", "At-Home Family Group Rates", "Dermatologically Tested"],
       packages: [
@@ -514,7 +514,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: true,
       occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "anniversary", "birthday", "griha-pravesh"],
-      image: "assets/wedding-mandap.jpg",
+      image: "assets/hero-celebration.jpg",
       summary: "Boutique event planners designing deeply personal destination weddings, 50th jubilee weekends, and stress-free home celebrations across India.",
       highlights: ["Dedicated Family Concierge", "Transparent Budget Tracking", "Vendor Negotiation Included", "Guest RSVP & Hospitality"],
       packages: [
@@ -542,7 +542,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: false,
       occasions: ["haldi-mehendi", "birthday", "namkaran", "baby-shower", "puja-katha", "festive", "wedding"],
-      image: "assets/haldi-mehendi.jpg",
+      image: "assets/tent-house.jpg",
       summary: "Lush eco-friendly garden lawn dotted with jasmine & mango trees — perfect for vibrant Haldi mornings, Namkaran lunches & Diwali soirées.",
       highlights: ["Shaded Canopy Lawn", "Senior-Accessible Flat Paths", "Dedicated Puja Courtyard", "Kids Play Lawn"],
       packages: [

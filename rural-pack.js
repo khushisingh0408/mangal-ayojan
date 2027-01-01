@@ -111,7 +111,7 @@
       icon: "flame",
       color: "#b45309",
       gradient: "linear-gradient(135deg, #f59e0b 0%, #9a3412 100%)",
-      image: "assets/griha-pravesh.jpg",
+      image: "assets/tent-house.jpg",
       count: "1,540+ experts",
       description: "Gaon aur kasbe ke sabhi sanskar — Tilak, Chhathi, Janeu, Barsauni & Katha ke liye Pandit Ji, Tent, Halwai aur Dhol."
     });
@@ -139,7 +139,7 @@
       featured: true,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "haldi-mehendi", "griha-pravesh", "puja-katha", "namkaran", "chhathi-janeu", "birthday"],
-      image: "assets/banquet-venue.jpg",
+      image: "assets/tent-house.jpg",
       summary: "Gaon aur kasbe mein seedha delivery & fitting: waterproof shamiana, stage, 200 kursiyan, gadda-razai, pankhe/cooler aur dining table.",
       hiSummary: "गाँव में सीधी डिलीवरी और फिटिंग: शामियाना, स्टेज, 200 कुर्सियाँ, गद्दा-रजाई, कूलर/पंखे और खाने की मेज।",
       highlights: ["Seedha Gaon Mein Delivery", "Rain-Proof Shamiana", "Gadda, Razai & Kursi", "Advance Sirf ₹500"],
@@ -172,7 +172,7 @@
       featured: true,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "griha-pravesh", "puja-katha", "namkaran", "chhathi-janeu", "anniversary", "birthday"],
-      image: "assets/haldi-mehendi.jpg",
+      image: "assets/halwai-catering.jpg",
       summary: "Shuddh shakahari gaon-style bhoj aur desi ghee mithai (boondi laddoo, gulab jamun, kheer, puri-sabji). Apne bartan aur gas chulha ke sath!",
       hiSummary: "शुद्ध शाकाहारी भोज व देसी घी मिठाई (लड्डू, गुलाब जामुन, खीर, पूरी-सब्ज़ी)। बर्तन व गैस चूल्हा साथ में।",
       highlights: ["Pure Desi Ghee Mithai", "Sirf Majdoori Option Available", "Pattal-Dona & Serve Staff", "Advance Sirf ₹1,000"],
@@ -205,7 +205,7 @@
       featured: true,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "chhathi-janeu", "birthday", "festive"],
-      image: "assets/wedding-mandap.jpg",
+      image: "assets/band-ghodi.jpg",
       summary: "Baraat ke liye saji hui safed ghodi, 11 logo ka brass band, dhol, road-light aur high-bass DJ trolley — poore ilake mein samay par service.",
       hiSummary: "बारात के लिए सजी हुई घोड़ी, ब्रास बैंड, ढोल, रोड-लाइट और डीजे ट्रॉली — गाँव-गाँव समय पर बुकिंग।",
       highlights: ["Saji Hui Safed Ghodi", "Road Light & Umbrella", "DJ Trolley + Generator", "Advance Sirf ₹500"],
@@ -238,7 +238,7 @@
       featured: false,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "griha-pravesh", "puja-katha", "anniversary"],
-      image: "assets/banquet-venue.jpg",
+      image: "assets/barat-bus.jpg",
       summary: "Dulhe ke liye phoolon se saji Swift/Innova, rishtedaron ke liye Bolero/Scorpio aur baraat ke liye 40–52 seat AC/Non-AC bus online book karein.",
       hiSummary: "दूल्हे के लिए सजी हुई कार, रिश्तेदारों के लिए बोलेरो/स्कॉर्पियो और बारात के लिए 40–52 सीटर बस।",
       highlights: ["Phool Decoration Available", "Anubhavi Driver", "All-Bihar & UP Permits", "Online Pakki Rasid"],
@@ -271,7 +271,7 @@
       featured: false,
       ruralPopular: true,
       occasions: ["wedding", "griha-pravesh", "puja-katha", "chhathi-janeu", "namkaran", "festive", "haldi-mehendi"],
-      image: "assets/griha-pravesh.jpg",
+      image: "assets/bartan-generator.jpg",
       summary: "Bade bhagone, parat, karahi, commercial gas bhatti, silent generator, halogens, ghar ki jhalar lighting aur sound mike — ek hi call par.",
       hiSummary: "बड़े भगौने, कड़ाही, गैस भट्टी, साइलेंट जनरेटर, घर की झालर लाइटिंग और माइक-साउंड किराए पर।",
       highlights: ["Silent Diesel Generator", "Pure Home Jhalar Light", "Bade Halwai Bartan", "Urgent Same-Day Supply"],
@@ -349,7 +349,7 @@
         "Band-Baja + Saji Hui Ghodi + Road Light",
         "Silent Generator + Ghar Ki Jhalar Lighting"
       ],
-      image: "assets/banquet-venue.jpg"
+      image: "assets/band-ghodi.jpg"
     },
     {
       id: "pkg-sanskar",
@@ -366,7 +366,7 @@
         "50 Logon Ka Shuddh Satvik Prasad & Bhoj",
         "Dhol / Bhajan Sound Mike System"
       ],
-      image: "assets/griha-pravesh.jpg"
+      image: "assets/puja-katha.jpg"
     }
   ];
   ruralPackages.forEach(p => {
