@@ -45,7 +45,67 @@ window.MANGAL_THEMES = {
         includes: "कार्पेट पाथ, ब्रास लैंप, फूलों के गमले, फेयरी लाइट",
         image: "assets/hero-celebration.jpg"
       },
-      // Jaimala Themes (3 real photos + night stage)
+      // Jaimala Themes (9 rich stage & concept styles!)
+      {
+        id: "w-jm-pastel",
+        sub: "jaimala",
+        badge: "Floral Canopy",
+        title: "Floral & Pastel Canopy Jaimala",
+        desc: "लटकते गुलाब, पीच-सेज़ व मोगरे के फूलों की छतरी — दिन की शादी या रोमांटिक शाम की जयमाल के लिए सबसे ट्रेंडिंग थीम।",
+        budget: "₹35,000 – ₹75,000",
+        includes: "हैंगिंग फ्लोरल कैनोपी, पेस्टल ड्रेप्स, गणपति बैकड्रॉप, वार्म लाइटिंग",
+        image: "assets/themes/jaimala-pastel-canopy.jpg"
+      },
+      {
+        id: "w-jm-ring",
+        sub: "jaimala",
+        badge: "Ring / Globe Stage",
+        title: "Circular Ring & Floral Arch Varmala",
+        desc: "360-डिग्री फ़ोटो के लिए सफ़ेद फूलों का गोल रिंग, ग्लोब या हार्ट-शेप जयमाल आर्च स्टेज और सुनहरी कुर्सियाँ।",
+        budget: "₹28,000 – ₹62,000",
+        includes: "गोल रिंग / आर्च स्ट्रक्चर, घने सफ़ेद फूल, स्टेज कार्पेट, गोल्डन चेयर्स",
+        image: "assets/themes/jaimala-ring-arch.jpg"
+      },
+      {
+        id: "w-jm-rajwada",
+        sub: "jaimala",
+        badge: "Temple & Rajwada",
+        title: "Temple & Rajwada Royal Backdrop",
+        desc: "हवामहल / मंदिर कटआउट, लटकती पीतल की घंटियाँ और गोल्डन फाइबर पिलर — शाही राजस्थानी जयमाल लुक।",
+        budget: "₹45,000 – ₹95,000",
+        includes: "रजवाड़ा/मंदिर बैकड्रॉप, ब्रास घंटियाँ, गोल्डन लाइटिंग, शाही स्टेज",
+        image: "assets/themes/jaimala-rajwada-night.jpg"
+      },
+      {
+        id: "w-jm-lotus",
+        sub: "jaimala",
+        badge: "Lotus & Kalash",
+        title: "Lotus Petal & Golden Kalash Stage",
+        desc: "नेट-पेटल कमल का फूल (Lotus) स्टेज और चमकदार गोल्डन कलश / फाइबर स्ट्रक्चर — पारंपरिक व भव्य जयमाल के लिए।",
+        budget: "₹32,000 – ₹68,000",
+        includes: "कमल पंखुड़ी स्टेज सेटअप, गोल्डन कलश पिलर, LED अपलाइटिंग",
+        image: "assets/themes/jaimala-lotus.jpg"
+      },
+      {
+        id: "w-jm-spark",
+        sub: "jaimala",
+        badge: "Cold Pyro FX",
+        title: "Cold Fire, Sparkle & Smoke Entry",
+        desc: "कोल्ड फायर, स्पार्कल फाउंटेन, ड्राई-आइस धुआँ (लो-फ़ॉग) और हाइड्रोलिक/ट्रस एंट्री — आधुनिक ग्रैंड जयमाल इफ़ेक्ट्स।",
+        budget: "₹12,000 – ₹35,000",
+        includes: "6–12 कोल्ड पायरो गन, लो-फ़ॉग मशीन, स्पार्क फाउंटेन, ट्रस लाइट्स",
+        image: "assets/themes/jaimala-sparkler-fx.jpg"
+      },
+      {
+        id: "w-jm-fountain",
+        sub: "jaimala",
+        badge: "Water Fountain FX",
+        title: "Illuminated Water Fountain Stage",
+        desc: "रंगीन LED वॉटर फाउंटेन जेट्स और चमकदार नाइट स्टेज लाइटिंग — शाम की जयमाल में जादुई नज़ारा।",
+        budget: "₹25,000 – ₹58,000",
+        includes: "LED फ़ाउंटेन सेटअप, वाटरप्रूफ़ ट्रस लाइट्स, म्यूज़िक सिंक इफ़ेक्ट",
+        image: "assets/themes/jaimala-fountain-fx.jpg"
+      },
       {
         id: "w-jm-1",
         sub: "jaimala",
