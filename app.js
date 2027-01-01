@@ -69,6 +69,10 @@
   let currentDrawerTab = "inquiries";
   let activeInviteTheme = "kumkum";
   let currentLang = state.langV3 || "hi_en";
+  let activeHubOccasion = "wedding";
+  let activeHubTab = "all";
+  let currentLightboxList = [];
+  let currentLightboxIndex = 0;
 
   function isHiContent() {
     return currentLang === "hi" || currentLang === "hi_en";
@@ -1204,7 +1208,36 @@
 
       const jumpOcc = e.target.closest("[data-jump-occ]");
       if (jumpOcc) {
-        navigateTo("explore", { occasion: jumpOcc.getAttribute("data-jump-occ"), category: "all" });
+        openOccasionHub(jumpOcc.getAttribute("data-jump-occ"));
+        return;
+      }
+
+      const hubTab = e.target.closest("[data-hub-tab]");
+      if (hubTab) {
+        activeHubTab = hubTab.getAttribute("data-hub-tab");
+        renderOccasionThemes();
+        return;
+      }
+
+      const openTheme = e.target.closest("[data-open-theme]");
+      if (openTheme) {
+        openThemeLightbox(openTheme.getAttribute("data-open-theme"));
+        return;
+      }
+
+      const bookTheme = e.target.closest("[data-book-theme]");
+      if (bookTheme) {
+        openThemeBookingModal(bookTheme.getAttribute("data-book-theme"));
+        return;
+      }
+
+      const lbNav = e.target.closest("[data-lb-step]");
+      if (lbNav) {
+        const step = Number(lbNav.getAttribute("data-lb-step"));
+        if (currentLightboxList.length) {
+          currentLightboxIndex = (currentLightboxIndex + step + currentLightboxList.length) % currentLightboxList.length;
+          renderLightboxContent();
+        }
         return;
       }
 
@@ -1591,9 +1624,213 @@
     // Escape closes modals
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") {
-        ["detailModal", "storyModal", "vendorModal", "shortlistDrawer", "receiptModal", "searchModal"].forEach(closeModal);
+        ["detailModal", "storyModal", "vendorModal", "shortlistDrawer", "receiptModal", "searchModal", "themeLightbox"].forEach(closeModal);
       }
     });
+  }
+
+  /* ---------- Function Themes & Ideas Hub ---------- */
+  function getHubData(occId) {
+    const all = window.MANGAL_THEMES || {};
+    return all[occId] || { tabs: [{ id: "all", label: "All Themes" }], items: [] };
+  }
+
+  function openOccasionHub(occId) {
+    const occ = D.occasions.find(o => o.id === occId);
+    if (!occ) {
+      navigateTo("explore", { occasion: occId, category: "all" });
+      return;
+    }
+    activeHubOccasion = occId;
+    activeHubTab = "all";
+
+    document.getElementById("occHubBg").src = occ.image;
+    document.getElementById("occHubBg").alt = occ.name;
+    document.getElementById("occHubHindi").textContent = occ.hindi || "";
+    document.getElementById("occHubTitle").textContent = `${occ.name} — थीम व आइडियाज़`;
+    document.getElementById("occHubDesc").textContent = occ.description || "";
+
+    document.getElementById("occHubBookVendorsBtn").onclick = () => navigateTo("explore", { occasion: occId, category: "all" });
+    document.getElementById("occHubAllVendorsBtn").onclick = () => navigateTo("explore", { occasion: occId, category: "all" });
+    document.getElementById("occHubPlannerBtn").onclick = () => navigateTo("planner", { occasion: D.checklistTemplates[occId] ? occId : "wedding" });
+    document.getElementById("occHubInviteBtn").onclick = () => {
+      const matchingTpl = D.inviteTemplates.find(t => t.occasionId === occId);
+      if (matchingTpl) loadInviteTemplate(matchingTpl.id);
+      navigateTo("invites");
+    };
+
+    renderOccasionThemes();
+
+    const matchedVendors = allListings().filter(l => l.occasions.includes(occId)).slice(0, 6);
+    document.getElementById("occHubVendorGrid").innerHTML = matchedVendors.map(buildListingCard).join("");
+
+    document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+    document.getElementById("view-occasion").classList.add("active");
+    document.querySelectorAll(".nav-link").forEach(b => b.classList.remove("active"));
+    document.getElementById("mobileNav").classList.remove("open");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function renderOccasionThemes() {
+    const hub = getHubData(activeHubOccasion);
+    document.getElementById("occThemeTabs").innerHTML = hub.tabs.map(tb =>
+      `<button type="button" class="tab-pill ${tb.id === activeHubTab ? "active" : ""}" data-hub-tab="${tb.id}">${escapeHtml(tb.label)}</button>`
+    ).join("");
+
+    const filtered = activeHubTab === "all"
+      ? hub.items
+      : hub.items.filter(it => it.sub === activeHubTab);
+    currentLightboxList = filtered;
+
+    const occName = getOccasionName(activeHubOccasion);
+    document.getElementById("occThemesHeading").textContent = `${occName} (${filtered.length} फोटो व थीम)`;
+
+    document.getElementById("occThemeGrid").innerHTML = filtered.map(item => `
+      <article class="theme-card">
+        <div class="theme-media" data-open-theme="${item.id}">
+          <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy" />
+          <span class="theme-cat-badge">${escapeHtml(item.badge)}</span>
+        </div>
+        <div class="theme-body">
+          <h3 data-open-theme="${item.id}">${escapeHtml(item.title)}</h3>
+          <p>${escapeHtml(item.desc)}</p>
+          <div class="theme-foot">
+            <span class="theme-budget">${escapeHtml(item.budget)}</span>
+            <button type="button" class="btn btn-primary btn-sm" data-book-theme="${item.id}">Book Theme</button>
+          </div>
+        </div>
+      </article>
+    `).join("");
+  }
+
+  function findThemeById(themeId) {
+    const all = window.MANGAL_THEMES || {};
+    for (const occId of Object.keys(all)) {
+      const found = (all[occId].items || []).find(i => i.id === themeId);
+      if (found) return { theme: found, occId };
+    }
+    return null;
+  }
+
+  function openThemeLightbox(themeId) {
+    const idx = currentLightboxList.findIndex(x => x.id === themeId);
+    if (idx !== -1) currentLightboxIndex = idx;
+    else {
+      const found = findThemeById(themeId);
+      if (!found) return;
+      currentLightboxList = [found.theme];
+      currentLightboxIndex = 0;
+    }
+    renderLightboxContent();
+    openModal("themeLightbox");
+  }
+
+  function renderLightboxContent() {
+    const item = currentLightboxList[currentLightboxIndex];
+    if (!item) return;
+    const hasMany = currentLightboxList.length > 1;
+    document.getElementById("themeLightboxBody").innerHTML = `
+      <div class="lightbox-layout">
+        <div class="lightbox-img-wrap">
+          <img src="${item.image}" alt="${escapeHtml(item.title)}" />
+          ${hasMany ? `<button type="button" class="lb-nav-btn lb-prev" data-lb-step="-1" aria-label="Previous">‹</button>` : ""}
+          ${hasMany ? `<button type="button" class="lb-nav-btn lb-next" data-lb-step="1" aria-label="Next">›</button>` : ""}
+        </div>
+        <div class="lightbox-info">
+          <span class="type-tag">${escapeHtml(item.badge)} · ${currentLightboxIndex + 1} / ${currentLightboxList.length}</span>
+          <h2>${escapeHtml(item.title)}</h2>
+          <p class="muted" style="margin:0; font-size:0.9rem;">${escapeHtml(item.desc)}</p>
+          <div class="lightbox-meta-box">
+            <div><strong class="rose-text">अंदाजित बजट:</strong> ${escapeHtml(item.budget)}</div>
+            ${item.includes ? `<div style="margin-top:6px;"><strong>शामिल:</strong> ${escapeHtml(item.includes)}</div>` : ""}
+          </div>
+          <div class="lightbox-actions">
+            <button type="button" class="btn btn-primary w-full" data-book-theme="${item.id}">Book This Theme Online</button>
+            <button type="button" class="btn btn-outline btn-sm w-full" data-close="themeLightbox">Close Preview</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function openThemeBookingModal(themeId) {
+    const res = findThemeById(themeId);
+    if (!res) return;
+    const { theme, occId } = res;
+    closeModal("themeLightbox");
+
+    document.getElementById("detailModalBody").innerHTML = `
+      <div class="detail-hero">
+        <img src="${theme.image}" alt="${escapeHtml(theme.title)}" />
+        <span class="media-badge-left">${escapeHtml(theme.badge)}</span>
+      </div>
+      <div class="detail-content">
+        <span class="type-tag">${escapeHtml(getOccasionName(occId))}</span>
+        <h2 style="font-size:1.6rem; margin:4px 0;">${escapeHtml(theme.title)}</h2>
+        <p class="muted" style="margin:0 0 14px;">${escapeHtml(theme.desc)} — <strong class="rose-text">${escapeHtml(theme.budget)}</strong></p>
+        <form id="themeBookingForm" class="detail-box form-grid">
+          <div class="form-field full">
+            <label>आपका नाम *</label>
+            <input type="text" name="name" required placeholder="जैसे: रमेश यादव" />
+          </div>
+          <div class="form-field">
+            <label>मोबाइल / WhatsApp नंबर *</label>
+            <input type="tel" name="phone" required pattern="[0-9+\\s-]{10,14}" placeholder="10 digit mobile" />
+          </div>
+          <div class="form-field">
+            <label>कार्यक्रम की तारीख *</label>
+            <input type="date" name="date" required />
+          </div>
+          <div class="form-field full">
+            <label>गाँव / मोहल्ला, ब्लॉक व ज़िला *</label>
+            <input type="text" name="village" required placeholder="जैसे: ग्राम रामपुर, ब्लॉक फूलपुर, प्रयागराज" />
+          </div>
+          <div class="form-field full">
+            <label>भुगतान का तरीका *</label>
+            <select name="paymentMode">
+              <option value="UPI Token Advance (₹500)">UPI / PhonePe / GPay Token (₹500)</option>
+              <option value="Cash on Event">Cash on Event</option>
+              <option value="50% Advance / 50% Later">50% Advance / 50% on Event</option>
+            </select>
+          </div>
+          <div class="form-field full">
+            <label>विशेष पसंद / नोट (वैकल्पिक)</label>
+            <textarea name="note" rows="2" placeholder="जैसे: फूलों का रंग, सुबह/शाम का समय..."></textarea>
+          </div>
+          <div class="form-field full">
+            <button type="submit" class="btn btn-primary w-full">Confirm Online Booking</button>
+          </div>
+        </form>
+      </div>
+    `;
+
+    document.getElementById("themeBookingForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const bookingId = "MA-2027-" + Math.floor(1000 + Math.random() * 9000);
+      const booking = {
+        id: "bk-" + Date.now(),
+        bookingId,
+        targetName: `${theme.title} (${theme.badge})`,
+        name: fd.get("name"),
+        phone: fd.get("phone"),
+        village: fd.get("village"),
+        occasion: getOccasionName(occId),
+        date: fd.get("date"),
+        guests: "Custom Theme Setup",
+        paymentMode: fd.get("paymentMode"),
+        tokenDisplay: theme.budget,
+        note: fd.get("note")
+      };
+      state.inquiries.unshift(booking);
+      saveState();
+      updateShortlistBadge();
+      closeModal("detailModal");
+      showReceiptModal(booking);
+      showToast(`Booking ${bookingId} confirmed!`);
+    });
+
+    openModal("detailModal");
   }
 
   /* ---------- Init ---------- */

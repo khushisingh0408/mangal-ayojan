@@ -310,6 +310,49 @@
       </section>
     </section>
 
+    <!-- ==================== VIEW 1B: FUNCTION THEMES & IDEAS HUB ==================== -->
+    <section class="view" id="view-occasion">
+      <div class="occ-hub-hero" id="occHubHero">
+        <img class="occ-hub-bg" id="occHubBg" src="assets/wedding-mandap.jpg" alt="" />
+        <div class="occ-hub-overlay"></div>
+        <div class="container occ-hub-hero-inner">
+          <button type="button" class="btn-back-light" data-nav="home">← Back to Home</button>
+          <span class="eyebrow light" id="occHubHindi">शुभ विवाह</span>
+          <h1 id="occHubTitle">Wedding (Shaadi) — थीम व आइडियाज़</h1>
+          <p id="occHubDesc"></p>
+          <div class="occ-hub-actions">
+            <button type="button" class="btn btn-gold btn-sm" id="occHubBookVendorsBtn">Book Vendors</button>
+            <button type="button" class="btn btn-ghost-light btn-sm" id="occHubPlannerBtn">Open Planner</button>
+            <button type="button" class="btn btn-ghost-light btn-sm" id="occHubInviteBtn">Design E-Invite</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container section occ-hub-body">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">असली फोटो और थीम गैलरी</span>
+            <h2 id="occThemesHeading">पसंदीदा थीम चुनें व बुक करें</h2>
+            <p class="section-sub">किसी भी फोटो पर क्लिक करके बड़ा देखें, बजट जानें, पसंद करें या सीधे ऑनलाइन बुक करें।</p>
+          </div>
+          <div class="filter-tabs" id="occThemeTabs"></div>
+        </div>
+
+        <div class="theme-gallery-grid" id="occThemeGrid"></div>
+
+        <div class="occ-hub-vendors">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">इस कार्यक्रम के भरोसेमंद विक्रेता</span>
+              <h2>सीधे रेट देखें और बुक करें</h2>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="occHubAllVendorsBtn">View All Vendors →</button>
+          </div>
+          <div class="listing-grid" id="occHubVendorGrid"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- ==================== VIEW 2: EXPLORE DIRECTORY ==================== -->
     <section class="view" id="view-explore">
       <div class="page-banner">
@@ -826,6 +869,14 @@
     </div>
   </div>
 
+  <!-- Theme Photo Lightbox Modal -->
+  <div class="modal-backdrop" id="themeLightbox" aria-hidden="true">
+    <div class="modal-dialog modal-lg lightbox-dialog" role="dialog" aria-modal="true" aria-label="Theme Preview">
+      <button class="modal-close" data-close="themeLightbox" aria-label="Close">×</button>
+      <div id="themeLightboxBody"></div>
+    </div>
+  </div>
+
   <!-- Navbar Quick Search Modal -->
   <div class="modal-backdrop" id="searchModal" aria-hidden="true">
     <div class="modal-dialog search-modal-dialog" role="dialog" aria-modal="true" aria-label="Quick Search">
@@ -862,6 +913,7 @@
 
   <script src="data.js"></script>
   <script src="rural-pack.js"></script>
+  <script src="themes-data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -2385,3 +2385,234 @@ h1, h2 { font-family: var(--font-serif); letter-spacing: -0.015em; }
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* ==========================================================================
+   Function Themes & Ideas Hub (Bride Entry, Jaimala, Mandap & All Functions)
+   ========================================================================== */
+.occ-hub-hero {
+  position: relative;
+  min-height: 290px;
+  display: flex;
+  align-items: flex-end;
+  padding: 36px 0;
+  overflow: hidden;
+  color: #fff;
+}
+.occ-hub-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.occ-hub-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(24, 10, 20, 0.42) 0%, rgba(34, 10, 24, 0.86) 100%);
+}
+.occ-hub-hero-inner {
+  position: relative;
+  z-index: 2;
+}
+.btn-back-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  backdrop-filter: blur(6px);
+}
+.btn-back-light:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+.occ-hub-hero h1 {
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  margin: 6px 0 8px;
+}
+.occ-hub-hero p {
+  max-width: 680px;
+  margin: 0 0 18px;
+  color: rgba(255, 244, 236, 0.92);
+  font-size: 0.96rem;
+}
+.occ-hub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.occ-hub-body {
+  padding-top: 40px;
+}
+.occ-hub-vendors {
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.theme-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.theme-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+.theme-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.theme-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #eadcd0;
+  cursor: pointer;
+}
+.theme-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+.theme-card:hover .theme-media img {
+  transform: scale(1.06);
+}
+.theme-cat-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(31, 23, 34, 0.8);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  backdrop-filter: blur(4px);
+}
+.theme-body {
+  padding: 15px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.theme-body h3 {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  color: var(--ink);
+  margin: 0 0 5px;
+  cursor: pointer;
+}
+.theme-body h3:hover {
+  color: var(--brand);
+}
+.theme-body p {
+  margin: 0 0 12px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.theme-foot {
+  margin-top: auto;
+  padding-top: 11px;
+  border-top: 1px dashed var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.theme-budget {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+/* Lightbox */
+.lightbox-dialog {
+  width: min(880px, 100%);
+  overflow: hidden;
+}
+.lightbox-layout {
+  display: grid;
+  grid-template-columns: 1.25fr 0.9fr;
+}
+.lightbox-img-wrap {
+  position: relative;
+  background: #1a1019;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.lightbox-img-wrap img {
+  width: 100%;
+  height: 100%;
+  max-height: 75vh;
+  object-fit: cover;
+}
+.lb-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--ink);
+  font-size: 1.4rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+}
+.lb-nav-btn:hover { background: var(--brand); color: #fff; }
+.lb-prev { left: 12px; }
+.lb-next { right: 12px; }
+
+.lightbox-info {
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.lightbox-info h2 {
+  font-size: 1.45rem;
+  margin-top: 2px;
+}
+.lightbox-meta-box {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 0.85rem;
+}
+.lightbox-actions {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .theme-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .lightbox-layout { grid-template-columns: 1fr; }
+  .lightbox-img-wrap { min-height: 240px; }
+}
+@media (max-width: 580px) {
+  .occ-hub-hero { min-height: 240px; padding: 26px 0; }
+  .theme-gallery-grid { grid-template-columns: 1fr; gap: 14px; }
+  .theme-foot { flex-wrap: wrap; }
+}
