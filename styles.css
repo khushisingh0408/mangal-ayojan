@@ -1940,21 +1940,9 @@ h1, h2 { font-family: var(--font-serif); letter-spacing: -0.015em; }
     width: min(1240px, 100% - 24px);
   }
 
-  /* Slimmer top announcement bar */
+  /* Hide top announcement strip on phones for a cleaner above-the-fold view */
   .top-strip {
-    font-size: 0.76rem;
-    line-height: 1.35;
-  }
-  .top-strip-inner {
-    padding: 7px 0;
-    gap: 6px 10px;
-  }
-  .lang-switch {
-    padding: 2px;
-  }
-  .lang-btn {
-    padding: 3px 9px;
-    font-size: 0.72rem;
+    display: none;
   }
 
   /* Crisp non-crowded header */
