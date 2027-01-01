@@ -22,7 +22,9 @@
     brush: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="m14.5 3.5 6 6L9 21H3v-6L14.5 3.5Z"/><path d="m12 6 6 6"/></svg>`,
     cake: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 14h16v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6ZM6 10h12v4H6zM12 4v3M12 7c.8-.8 1.2-1.8 0-3-1.2 1.2-.8 2.2 0 3ZM4 17c2 1 3-1 4 0s3-1 4 0 3-1 4 0 3-1 4 0"/></svg>`,
     music: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
-    clipboard: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4.5h6V3a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v1.5ZM9 11h6M9 15h4"/></svg>`
+    clipboard: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4.5h6V3a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v1.5ZM9 11h6M9 15h4"/></svg>`,
+    phone: `<svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2Z"/></svg>`,
+    whatsapp: `<svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.7 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42ZM12.06 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.91 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.07c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>`
   };
 
   /* ---------- Persistent State ---------- */
@@ -353,7 +355,7 @@
               <small>${escapeHtml(item.priceUnit)}</small>
             </div>
             <div class="card-actions-row">
-              <a class="card-call-btn" href="${telHref}" title="${t("callNow")}" aria-label="Call">📞</a>
+              <a class="card-call-btn" href="${telHref}" title="${t("callNow")}" aria-label="Call">${ICONS.phone}</a>
               <button type="button" class="btn btn-primary btn-sm" data-open-listing="${item.id}">${t("bookNow")}</button>
             </div>
           </div>
@@ -598,7 +600,7 @@
           </div>
           <div class="muted">${isHiContent() ? "कार्यक्रम" : "Function"}: <strong>${escapeHtml(inq.occasion)}</strong> · ${escapeHtml(inq.date || "Flexible")}</div>
           ${inq.village ? `<div class="muted">📍 ${escapeHtml(inq.village)}</div>` : ""}
-          <div class="muted">📞 ${escapeHtml(inq.phone)} · <strong>${escapeHtml(inq.paymentMode || "Cash on Event")}</strong></div>
+          <div class="muted inline-icon-row">${ICONS.phone} ${escapeHtml(inq.phone)} · <strong>${escapeHtml(inq.paymentMode || "Cash on Event")}</strong></div>
           <div style="margin-top:8px; display:flex; gap:10px;">
             <button type="button" class="text-btn" data-show-receipt="${escapeHtml(inq.id)}">🧾 ${currentLang === "hi" ? "पर्ची देखें / प्रिंट करें" : "View Receipt"}</button>
           </div>
@@ -640,7 +642,7 @@
         ${booking.note ? `<div class="receipt-row"><span>${isHiContent() ? "विशेष नोट" : "Note"}</span><strong>${escapeHtml(booking.note)}</strong></div>` : ""}
       </div>
       <div class="receipt-actions">
-        <a class="btn btn-wa" href="https://wa.me/?text=${waText}" target="_blank" rel="noopener">💬 ${currentLang === "hi" ? "WhatsApp पर पर्ची भेजें" : "Share on WhatsApp"}</a>
+        <a class="btn btn-wa" href="https://wa.me/?text=${waText}" target="_blank" rel="noopener">${ICONS.whatsapp} ${currentLang === "hi" ? "WhatsApp पर पर्ची भेजें" : "Share on WhatsApp"}</a>
         <button type="button" class="btn btn-primary" onclick="window.print()">🖨️ ${currentLang === "hi" ? "प्रिंट / PDF सेव करें" : "Print / Save Slip"}</button>
         <button type="button" class="btn btn-outline" data-close="receiptModal">${currentLang === "hi" ? "ठीक है" : "Done"}</button>
       </div>
@@ -673,8 +675,8 @@
             <p class="muted" style="margin:4px 0 0;">📍 ${escapeHtml(item.area)}, ${escapeHtml(item.city)} · ${escapeHtml(item.capacity)} · <strong>★ ${item.rating.toFixed(1)}</strong></p>
           </div>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <a class="btn btn-call btn-sm" href="${telHref}">📞 ${t("callNow")}</a>
-            <a class="btn btn-wa btn-sm" href="${waHref}" target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a class="btn btn-call btn-sm" href="${telHref}">${ICONS.phone} ${t("callNow")}</a>
+            <a class="btn btn-wa btn-sm" href="${waHref}" target="_blank" rel="noopener">${ICONS.whatsapp} WhatsApp</a>
             <button type="button" class="btn ${isSaved ? "btn-primary" : "btn-outline"} btn-sm" data-toggle-save="${item.id}">
               ${isSaved ? "♥ Saved" : "♡ Save"}
             </button>
