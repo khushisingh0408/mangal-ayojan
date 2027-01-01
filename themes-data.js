@@ -14,7 +14,127 @@ window.MANGAL_THEMES = {
       { id: "baraat", label: "Baraat & Stage" }
     ],
     items: [
-      // Bride Entry (4 styles)
+      // Bride Entry (15 styles: Classic, Filmy/Drama, Fun/Dance, Unique/Venue, Glass & Fire FX!)
+      {
+        id: "w-be-fire",
+        sub: "bride-entry",
+        badge: "Fire & Pyro Entry",
+        title: "Royal Fire & Cold Pyro Throne Entry",
+        desc: "सुनहरे सिंहासन और चारों तरफ़ चमकती कोल्ड फायर / स्पार्क फाउंटेन के साथ दुल्हन व दूल्हे की ग्रैंड शाही एंट्री।",
+        budget: "₹18,000 – ₹45,000",
+        includes: "8–12 कोल्ड फायर फाउंटेन, शाही आर्च, झूमर लाइट्स, फ़ोटो टाइमिंग",
+        image: "assets/themes/be-fire-pyro.jpg"
+      },
+      {
+        id: "w-be-glass",
+        sub: "bride-entry",
+        badge: "Glass / Mirror Aisle",
+        title: "Glass & Fairy-Light Mirror Aisle Entry",
+        desc: "चमकते ग्लास / मिरर पाथवे और पीछे झिलमिलाती फेयरी लाइट कर्टेन के बीच से सपनों जैसी दुल्हन की एंट्री।",
+        budget: "₹22,000 – ₹52,000",
+        includes: "मिरर/ग्लास वॉकवे, फेयरी लाइट कर्टेन, फूलों के पॉट व लाइट",
+        image: "assets/themes/be-candles-glass.jpg"
+      },
+      {
+        id: "w-be-fog",
+        sub: "bride-entry",
+        badge: "Fog & Cold Pyros",
+        title: "Low Fog & Cold Sparklers Reveal",
+        desc: "फ़र्श पर बादलों जैसे लो-फ़ॉग (ड्राई आइस धुआँ) और कोल्ड स्पार्कलर के साथ फ़िल्मी व ड्रामैटिक एंट्री।",
+        budget: "₹12,000 – ₹28,000",
+        includes: "लो-फ़ॉग मशीन, 6 कोल्ड पायरो गन, स्पॉटलाइट",
+        image: "assets/themes/jaimala-sparkler-fx.jpg"
+      },
+      {
+        id: "w-be-shadow",
+        sub: "bride-entry",
+        badge: "Shadow Reveal",
+        title: "Shadow / Silhouette Curtain Reveal",
+        desc: "पतले सफ़ेद पर्दे के पीछे पहले दुल्हन की खूबसूरत परछाईं (Silhouette) दिखती है, फिर पर्दा हटते ही ग्रैंड रिवील।",
+        budget: "₹9,500 – ₹22,000",
+        includes: "बैक-लिट सिल्क स्क्रीन, वार्म प्रोजेक्शन लाइट, म्यूज़िक क्यू",
+        image: "assets/themes/be-silhouette.jpg"
+      },
+      {
+        id: "w-be-stairs",
+        sub: "bride-entry",
+        badge: "Staircase Entry",
+        title: "Grand Staircase & Petal Shower Entry",
+        desc: "ऊपर की सीढ़ियों या बालकनी से उतरते वक्त परिवार द्वारा ताज़े फूलों की वर्षा — बिल्कुल फ़िल्मी अंदाज़।",
+        budget: "₹8,000 – ₹18,000",
+        includes: "सीढ़ी फूल सजावट, गुलाब पंखुड़ी वर्षा, स्पॉटलाइट",
+        image: "assets/themes/be-stairs.jpg"
+      },
+      {
+        id: "w-be-voice",
+        sub: "bride-entry",
+        badge: "Voice-Note Intro",
+        title: "Emotional Voice-Note & Lantern Walk",
+        desc: "एंट्री से पहले माता-पिता, भाई या दूल्हे का रिकॉर्डेड प्यारा संदेश बजता है — फिर लैंप व मोमबत्तियों के बीच वॉक।",
+        budget: "₹6,500 – ₹15,000",
+        includes: "ऑडियो एडिटिंग व साउंड क्यू, ग्लास लैंप/मोमबत्ती कॉरिडोर",
+        image: "assets/themes/be-lanterns.jpg"
+      },
+      {
+        id: "w-be-dance",
+        sub: "bride-entry",
+        badge: "Dance Entry",
+        title: "Solo or Bridesmaids Dance Entry",
+        desc: "सहेलियों व बहनों के साथ मनपसंद गाने पर हुक-स्टेप करते हुए जोश और ख़ुशी भरी दुल्हन की एंट्री।",
+        budget: "₹7,500 – ₹18,000",
+        includes: "कोरियोग्राफी सहायता, DJ ट्रैक सिंक, स्पॉटलाइट",
+        image: "assets/sangeet-dj.jpg"
+      },
+      {
+        id: "w-be-dhol",
+        sub: "bride-entry",
+        badge: "Dhol Lead Entry",
+        title: "Pro Dancers & Live Dhol Lead Entry",
+        desc: "पहले प्रोफ़ेशनल डांसर या पंजाबी ढोल टीम माहौल बनाती है, फिर उनके पीछे दुल्हन की धमाकेदार एंट्री।",
+        budget: "₹9,000 – ₹22,000",
+        includes: "2–4 ढोल वादक / डांसर ग्रुप, एंट्री कोऑर्डिनेशन",
+        image: "assets/themes/dhol-1.jpg"
+      },
+      {
+        id: "w-be-neon",
+        sub: "bride-entry",
+        badge: "Glow / Neon Entry",
+        title: "Neon, LED Props & Night Dance Entry",
+        desc: "संगीत या नाइट रिसेप्शन के लिए चमकते LED ग्लो प्रॉप्स, नियॉन बैकड्रॉप और डिस्को लाइट्स के साथ मॉडर्न एंट्री।",
+        budget: "₹11,000 – ₹26,000",
+        includes: "नियॉन बोर्ड, LED स्टिक्स/प्रॉप्स, DJ लाइट सेटअप",
+        image: "assets/themes/be-neon-dance.jpg"
+      },
+      {
+        id: "w-be-car",
+        sub: "bride-entry",
+        badge: "Vintage Car / Jeep",
+        title: "Vintage Car, Open Jeep or Bullet Entry",
+        desc: "खुले लॉन या फ़ार्महाउस शादी के लिए फूलों से सजी क्लासिक विंटेज कार, खुली जीप या बुलेट बाइक पर दमदार एंट्री।",
+        budget: "₹10,000 – ₹32,000",
+        includes: "सजी हुई विंटेज कार / जीप / बुलेट, ड्राइवर व फ़ोटो टाइमिंग",
+        image: "assets/themes/be-car.jpg"
+      },
+      {
+        id: "w-be-boat",
+        sub: "bride-entry",
+        badge: "Boat Entry",
+        title: "Lake & Resort Decorated Boat Entry",
+        desc: "झील, नदी या वॉटरफ़्रंट रिज़ॉर्ट शादी के लिए फूलों से सजी नाव (बोट) में शाही और शांत दुल्हन आगमन।",
+        budget: "₹15,000 – ₹42,000",
+        includes: "फूलों से सजी बोट, नाविक, पानी किनारे लाइटिंग",
+        image: "assets/themes/be-boat.jpg"
+      },
+      {
+        id: "w-be-umbrella",
+        sub: "bride-entry",
+        badge: "Floral Umbrella",
+        title: "Floral / Clear Umbrella & Frame Walk",
+        desc: "हाथ में फूलों से सजी छतरी (अम्ब्रेला) या सजावटी फ़्रेम के साथ प्यारी, साफ़ और क्लासी ब्राइडल वॉक।",
+        budget: "₹4,500 – ₹10,000",
+        includes: "कस्टम फ्लोरल छतरी / फ़्रेम प्रॉप, रिबन व लाइट",
+        image: "assets/themes/be-umbrella.jpg"
+      },
       {
         id: "w-be-1",
         sub: "bride-entry",
