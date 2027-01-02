@@ -897,38 +897,7 @@ window.MANGAL_THEMES = {
       { id: "dinner", label: "Lawn Dinner" },
       { id: "cake", label: "Cake & Music" }
     ],
-    items: [
-      {
-        id: "an-1",
-        sub: "dinner",
-        badge: "Evening Dinner",
-        title: "Candlelit Fairy-Light Lawn Dinner",
-        desc: "25वीं या 50वीं सालगिरह के लिए फेयरी लाइटों के नीचे शांत और यादगार फैमिली डिनर।",
-        budget: "₹18,000 – ₹45,000",
-        includes: "लॉन सेटअप, लाइट कैनोपी, मोमबत्ती व फूल",
-        image: "assets/vendors/pro-outdoor-venue.jpg"
-      },
-      {
-        id: "an-2",
-        sub: "cake",
-        badge: "Cake & Celebration",
-        title: "Silver / Golden Jubilee Cake Table",
-        desc: "माता-पिता की सालगिरह के लिए गुलदस्ते, केक और परिवार के साथ सम्मान मंच।",
-        budget: "₹8,000 – ₹18,000",
-        includes: "फूल माला, बुके, एगलेस केक, सजावट",
-        image: "assets/vendors/pro-ballroom.jpg"
-      },
-      {
-        id: "an-3",
-        sub: "dinner",
-        badge: "Intimate Courtyard",
-        title: "Heritage Style Family Get-Together",
-        desc: "तीनों पीढ़ियों के एक साथ बैठने के लिए सुंदर गोल मेज़ें, दीये और गरम रोशनी।",
-        budget: "₹15,000 – ₹35,000",
-        includes: "गोल मेज़ें, कुर्सियाँ, गेंदा सजावट, साउंड",
-        image: "assets/hero-celebration.jpg"
-      }
-    ]
+    items: []
   },
 
   /* ==================== 8. FESTIVE PARTIES ==================== */
