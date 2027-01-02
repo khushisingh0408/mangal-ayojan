@@ -10,7 +10,8 @@ window.MANGAL_THEMES = {
       { id: "all", label: "All Themes" },
       { id: "bride-entry", label: "Bride Entry" },
       { id: "varmala", label: "Varmala (Jaimala)" },
-      { id: "mandap", label: "Mandap Designs" }
+      { id: "mandap", label: "Mandap Designs" },
+      { id: "haldi-mehendi", label: "Haldi & Mehendi" }
     ],
     items: [
       // Bride Entry (Your 14 real uploaded themes first + classic styles!)
@@ -768,3 +769,14 @@ window.MANGAL_THEMES = {
     ]
   }
 };
+
+/* Also surface all Haldi & Mehendi themes directly inside the Wedding tab hub */
+if (window.MANGAL_THEMES.wedding && window.MANGAL_THEMES["haldi-mehendi"]) {
+  window.MANGAL_THEMES["haldi-mehendi"].items.forEach(item => {
+    window.MANGAL_THEMES.wedding.items.push({
+      ...item,
+      id: "wed-" + item.id,
+      sub: "haldi-mehendi"
+    });
+  });
+}
