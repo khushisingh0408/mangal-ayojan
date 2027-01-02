@@ -9,7 +9,8 @@ window.MANGAL_THEMES = {
     tabs: [
       { id: "all", label: "All Themes" },
       { id: "bride-entry", label: "Bride Entry" },
-      { id: "varmala", label: "Varmala (Jaimala)" }
+      { id: "varmala", label: "Varmala (Jaimala)" },
+      { id: "mandap", label: "Mandap Designs" }
     ],
     items: [
       // Bride Entry (Your 14 real uploaded themes first + classic styles!)
@@ -299,6 +300,95 @@ window.MANGAL_THEMES = {
         budget: "₹34,000 – ₹72,000",
         includes: "मल्टी-लेयर आइवरी आर्च, सफ़ेद फूल, कैंडल जार व सोफ़ा",
         image: "assets/themes/vm-12-ivory-royal.jpg"
+      },
+      // Mandap Designs (Your 8 real uploaded Mandap themes!)
+      {
+        id: "w-md-u1",
+        sub: "mandap",
+        portrait: true,
+        badge: "Red & Ivory Sunset",
+        title: "Royal Red & Ivory Sunset Mandap",
+        desc: "लाल व आइवरी ड्रेप्स, लटकती मोगरा-गुलाब की लड़ियाँ, पीतल की घंटियाँ, लैंटर्न पाथ और सुनहरा हवन कुंड — शाम की शादी के लिए रॉयल लुक।",
+        budget: "₹55,000 – ₹1.25 Lakh",
+        includes: "4-पिलर मंडप, फूल छत, ब्रास लैंटर्न, 4 रॉयल कुर्सियाँ व हवन कुंड",
+        image: "assets/themes/md-1-red-ivory-sunset.jpg"
+      },
+      {
+        id: "w-md-u2",
+        sub: "mandap",
+        portrait: true,
+        badge: "Sheesh Mahal",
+        title: "Sheesh Mahal Mirror Carved Mandap",
+        desc: "सफ़ेद व चाँदी के मिरर-कार्व्ड मेहराब पिलर, लटकती गुलाबी-सफ़ेद फूलों की लड़ियाँ और हरे पेड़ की छाँव में शाही दिन का मंडप।",
+        budget: "₹65,000 – ₹1.45 Lakh",
+        includes: "शीशमहल मिरर स्ट्रक्चर, हैंगिंग टैसल, स्टेज फ्लोरल डेकोर",
+        image: "assets/themes/md-2-sheesh-mahal.jpg"
+      },
+      {
+        id: "w-md-u3",
+        sub: "mandap",
+        portrait: true,
+        badge: "Peach Boho",
+        title: "Peach Boho Pampas Hilltop Mandap",
+        desc: "नरम पीच ड्रेप्स, पाम्पस ग्रास, गुलाबी फूल और गद्दा-मसनद लो सीटिंग — डे-टाइम ओपन लॉन व डेस्टिनेशन शादी के लिए ख़ास।",
+        budget: "₹45,000 – ₹98,000",
+        includes: "पीच कैनोपी ड्रेप्स, पाम्पस व फूल, गद्दा-कुशन व हवन स्पेस",
+        image: "assets/themes/md-3-peach-boho.jpg"
+      },
+      {
+        id: "w-md-u4",
+        sub: "mandap",
+        portrait: true,
+        badge: "Mogra Curtain",
+        title: "Hanging Mogra Curtain Banyan Mandap",
+        desc: "विशाल पेड़ की छाँव में सफ़ेद-पेस्टल फूलों का गुंबद और झूलती मोगरे की लड़ीदार परदा कैनोपी व पीतल के दीप स्तंभ।",
+        budget: "₹52,000 – ₹1.15 Lakh",
+        includes: "घना फ्लोरल टॉप, मोगरा कर्टेन, बैकड्रॉप व 4 रॉयल चेयर्स",
+        image: "assets/themes/md-4-mogra-curtain.jpg"
+      },
+      {
+        id: "w-md-u5",
+        sub: "mandap",
+        portrait: false,
+        badge: "Golden Temple",
+        title: "Golden South-Indian Temple Mandap",
+        desc: "नक्काशीदार सुनहरा मंदिर गुंबद व खंभे, लटकती चमेली-गुलाब की मालाएँ और चाँदी के पारंपरिक दीप स्तंभ — एकदम दिव्य सेटअप।",
+        budget: "₹70,000 – ₹1.6 Lakh",
+        includes: "गोल्डन टेम्पल फाइबर स्ट्रक्चर, फूल झालर, दीप स्तंभ व कुर्सियाँ",
+        image: "assets/themes/md-5-golden-temple.jpg"
+      },
+      {
+        id: "w-md-u6",
+        sub: "mandap",
+        portrait: true,
+        badge: "Home Red & Gold",
+        title: "Traditional Red & Gold Indoor Mandap",
+        desc: "चमकते सिल्वर-गोल्ड बैकड्रॉप, लाल गुलाब की लड़ियाँ, सुनहरी कुर्सियाँ और पूजा चौकी — घर या हॉल की बजट-फ़्रेंडली शादी के लिए उत्तम।",
+        budget: "₹18,000 – ₹38,000",
+        includes: "कपड़ा ड्रेप्स, गुलाब लड़ियाँ, 4 पूजा कुर्सियाँ व चौकी",
+        image: "assets/themes/md-6-red-gold-indoor.jpg"
+      },
+      {
+        id: "w-md-u7",
+        sub: "mandap",
+        portrait: true,
+        badge: "Rustic Floral Dome",
+        title: "Rustic Garden Floral Dome Mandap",
+        desc: "प्राकृतिक लकड़ी की टहनियों व गुलाबी-सफ़ेद फूलों से बना हरा-भरा गुंबद मंडप — धूप वाले टेरेस व ओपन लॉन फेरों के लिए शानदार।",
+        budget: "₹38,000 – ₹85,000",
+        includes: "नेचुरल ब्रांच डोम, फ्रेश गुलाब डेकोर, फ़्लोर गद्दे व हवन कुंड",
+        image: "assets/themes/md-7-rustic-floral.jpg"
+      },
+      {
+        id: "w-md-u8",
+        sub: "mandap",
+        portrait: false,
+        badge: "Pink Circular Dome",
+        title: "Pink Circular Seaside Dome Mandap",
+        desc: "खुले आसमान के नीचे गोल गुलाबी ड्रेप कैनोपी, घना गुलाब रिंग, झूलता फ्लोरल झूमर और पेस्टल सोफ़ा सीटिंग।",
+        budget: "₹58,000 – ₹1.3 Lakh",
+        includes: "गोल मंडप फ्रेम, गुलाबी साटन ड्रेप्स, फ्लोरल झूमर व सोफ़ा",
+        image: "assets/themes/md-8-pink-seaside.jpg"
       }
     ]
   },
