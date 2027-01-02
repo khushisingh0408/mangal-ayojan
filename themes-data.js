@@ -398,58 +398,96 @@ window.MANGAL_THEMES = {
     tabs: [
       { id: "all", label: "All Themes" },
       { id: "haldi", label: "Haldi Setup" },
-      { id: "mehendi", label: "Mehendi Designs" }
+      { id: "mehendi", label: "Mehendi & Platter" }
     ],
     items: [
       {
-        id: "hm-1",
+        id: "hm-u1",
         sub: "haldi",
-        badge: "Haldi Setup",
-        title: "Gaon Aangan Yellow Charpai Haldi",
-        desc: "धूप वाले आँगन में पीली चादर, खाट, स्टील की कटोरियों में हल्दी और गेंदे की लड़ियाँ।",
-        budget: "₹5,000 – ₹11,000",
-        includes: "पीला कपड़ा, गेंदा फूल, हल्दी बाउल, बैठने की व्यवस्था",
-        image: "assets/haldi-mehendi.jpg"
+        portrait: true,
+        badge: "Urli & Kite Haldi",
+        title: "Traditional Haldi Urli & Kite Backdrop",
+        desc: "हरे-पीले पर्दे, फूलों से लिखा ‘हल्दी’, रंगीन पतंगें, गोल्डन छाते और बड़ी कमल उरली टब — पारंपरिक व ख़ूबसूरत हल्दी सेटअप।",
+        budget: "₹9,500 – ₹19,000",
+        includes: "ड्रेप बैकड्रॉप, हल्दी साइन, पतंग प्रॉप्स, 2 गोल्डन छाते व उरली टब",
+        image: "assets/themes/hm-1-urli-kite-haldi.jpg"
       },
       {
-        id: "hm-2",
+        id: "hm-u2",
         sub: "haldi",
-        badge: "Haldi Ritual",
-        title: "Real Traditional Family Haldi",
-        desc: "पूरे परिवार के साथ मस्ती और आशीर्वाद भरी पारंपरिक हल्दी रस्म का सादा सेटअप।",
-        budget: "₹4,500 – ₹9,000",
-        includes: "दरी/चादर, फूलों की थाली, फ़ोटो कवरेज विकल्प",
-        image: "assets/themes/haldi-real-1.jpg"
+        portrait: true,
+        badge: "Sunflower Green Wall",
+        title: "Sunflower Green Wall & Brass Urli Haldi",
+        desc: "हरी ग्रास वॉल, लटकती पीली घंटी-लड़ियाँ, सूरजमुखी फूल, विंटेज बेंच, पीले छाते और पीतल की उरली थालियाँ।",
+        budget: "₹14,000 – ₹28,000",
+        includes: "ग्रास वॉल, सूरजमुखी फूल, लोहे की बेंच, छाते व पीतल लैंप",
+        image: "assets/themes/hm-2-sunflower-greenwall.jpg"
       },
       {
-        id: "hm-3",
-        sub: "mehendi",
-        badge: "Bridal Mehendi",
-        title: "Full-Arm Traditional Bridal Henna",
-        desc: "ऑर्गेनिक गाढ़ी मेहंदी से हथेलियों और बाजुओं पर बारीक पारंपरिक डिज़ाइन।",
-        budget: "₹3,500 – ₹7,500",
-        includes: "100% प्राकृतिक मेहंदी, दुल्हन + परिवार पैकेज",
-        image: "assets/themes/mehendi-hands.jpg"
+        id: "hm-u3",
+        sub: "haldi",
+        portrait: false,
+        badge: "Marigold Ring Haldi",
+        title: "Marigold Ring & Rajasthani Umbrella Haldi",
+        desc: "गेंदे की गोल रिंग में ‘हल्दी’, बड़े डेज़ी फूल प्रॉप्स, कढ़ाईदार राजस्थानी छाते, पीले स्टूल और बड़ा गोल्डन टब।",
+        budget: "₹11,000 – ₹22,000",
+        includes: "फ्लोरल रिंग, राजस्थानी छाते, 2 स्टूल, गोल्डन टब व कारपेट",
+        image: "assets/themes/hm-3-marigold-ring-haldi.jpg"
       },
       {
-        id: "hm-4",
-        sub: "mehendi",
-        badge: "Mehendi Design",
-        title: "Detailed Motif Bridal Mehendi",
-        desc: "दूल्हा-दुल्हन और मोर डिज़ाइन वाली ख़ास शादी मेहंदी — घर आकर लगाने की सुविधा।",
-        budget: "₹4,500 – ₹9,500",
-        includes: "होम विज़िट, गहरे रंग की देखभाल टिप्स",
-        image: "assets/themes/mehendi-real-1.jpg"
+        id: "hm-u4",
+        sub: "haldi",
+        portrait: false,
+        badge: "Triangle Marigold",
+        title: "Triple Marigold Triangle & Lotus Urli Haldi",
+        desc: "तीन त्रिकोणीय गेंदा-पर्दा आर्च, बीच में बड़ा कमल सिंहासन और चारों तरफ़ फूलों की रंगोली पर सजी 5 पीतल की उरलियों।",
+        budget: "₹28,000 – ₹58,000",
+        includes: "3 ट्रायंगल गेंदा आर्च, लोटस उरली स्टेज, 5 ब्रास उरली व लैंटर्न",
+        image: "assets/themes/hm-4-triangle-marigold.jpg"
       },
       {
-        id: "hm-5",
+        id: "hm-u5",
+        sub: "haldi",
+        portrait: true,
+        badge: "Home Budget Haldi",
+        title: "Green & Yellow Home Drape Haldi Stage",
+        desc: "घर या छोटे हॉल के लिए किफ़ायती हरे-पीले साटन पर्दे, रंगीन छाते, पतंग प्रॉप्स और कुशन वाली बैठने की चौकी।",
+        budget: "₹6,500 – ₹14,000",
+        includes: "हरे-पीले पर्दे, हल्दी बोर्ड, 2 छाते, फूल व चौकी ड्रेप",
+        image: "assets/themes/hm-5-home-green-yellow.jpg"
+      },
+      {
+        id: "hm-u6",
         sub: "mehendi",
-        badge: "Guest Mehendi",
-        title: "Family & Ladies Group Mehendi",
-        desc: "माँ, बहन, चाची और सहेलियों के लिए सुंदर बेल-बूटी और अरेबिक मेहंदी डिज़ाइन।",
-        budget: "₹150 – ₹400 / हाथ",
-        includes: "2–4 मेहंदी आर्टिस्ट की टीम",
-        image: "assets/themes/mehendi-real-2.jpg"
+        portrait: false,
+        badge: "Mehendi Lanterns",
+        title: "Lime Drape, Mirror Umbrella & Lantern Mehendi",
+        desc: "मेहंदी के लिए चमकीले लाइम-ग्रीन पर्दे, मिरर-वर्क राजस्थानी छाते, रंग-बिरंगे पेपर लैंटर्न और सुनहरी बेंच।",
+        budget: "₹8,500 – ₹17,500",
+        includes: "लाइम-व्हाइट पर्दे, पेपर लैंटर्न, राजस्थानी छाते व गोल्डन बेंच",
+        image: "assets/themes/hm-6-mehendi-lanterns.jpg"
+      },
+      {
+        id: "hm-u7",
+        sub: "haldi",
+        portrait: false,
+        badge: "Marigold Rings Diwan",
+        title: "Golden Marigold Rings & Brass Bowl Haldi",
+        desc: "सुनहरे पीले पर्दों पर लटकती 4 गेंदे की रिंग्स व घंटियाँ, पीले गद्दे वाला दीवान और सामने बड़ा पीतल का हल्दी कटोरा।",
+        budget: "₹16,000 – ₹34,000",
+        includes: "पीला बैकड्रॉप, 4 गेंदा रिंग्स, दीवान-कुशन व ब्रास हल्दी बाउल",
+        image: "assets/themes/hm-7-marigold-rings-diwan.jpg"
+      },
+      {
+        id: "hm-u8",
+        sub: "mehendi",
+        portrait: true,
+        badge: "Mehendi-Haldi Platter",
+        title: "Custom Mehendi-Haldi Couple Jhula Platter",
+        desc: "सगाई, हल्दी और मेहंदी की रस्मों के लिए हाथ से सजा ‘मेहंदी हल्दी’ कपल झूला प्लैटर — पीली-हरी कटोरियाँ, ढोलकी व मेहंदी कोन के साथ।",
+        budget: "₹1,800 – ₹4,200",
+        includes: "कस्टमाइज़्ड प्लैटर, 2 वेलवेट बाउल, ढोलकी, हल्दी ब्रश व कोन",
+        image: "assets/themes/hm-8-mehendi-haldi-platter.jpg"
       }
     ]
   },
