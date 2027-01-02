@@ -635,10 +635,113 @@ window.MANGAL_THEMES = {
   "sangeet": {
     tabs: [
       { id: "all", label: "All Themes" },
-      { id: "dj", label: "DJ & Stage" },
-      { id: "dhol", label: "Dhol & Folk" }
+      { id: "stage", label: "Stage & Dance Floor" },
+      { id: "decor", label: "Canopy & Tunnel Decor" },
+      { id: "cocktail", label: "Cocktail Bar & Lounge" }
     ],
-    items: []
+    items: [
+      {
+        id: "sg-1",
+        sub: "stage",
+        badge: "Couple Dance",
+        title: "Fairy-Light Tree & First Dance Stage",
+        desc: "पेड़ की शाखाओं पर लिपटी सुनहरी फेयरी लाइट्स, झूलते ज्योमेट्रिक लैंटर्न और खुले आसमान के नीचे रोमांटिक कपल डांस फ़्लोर।",
+        budget: "₹28,000 – ₹62,000",
+        includes: "ट्री लाइट रैपिंग, वुडन डांस फ़्लोर, ज्योमेट्रिक लैंटर्न, गोल्डन चेयर्स",
+        image: "assets/themes/sg-1-tree-fairy-dance.jpg"
+      },
+      {
+        id: "sg-2",
+        sub: "decor",
+        badge: "Crystal Canopy",
+        title: "Sparkling Crystal Rain Ceiling Canopy",
+        desc: "ऊपर से झिलमिलाती क्रिस्टल लड़ियों की पूरी छत और नीचे रॉयल राउंड-टेबल डाइनिंग व कॉकटेल नाइट सेटअप।",
+        budget: "₹45,000 – ₹95,000",
+        includes: "क्रिस्टल हैंगिंग कैनोपी, राउंड टेबल सेटिंग, वार्म अपलाइटिंग",
+        image: "assets/themes/sg-2-crystal-rain-canopy.jpg"
+      },
+      {
+        id: "sg-3",
+        sub: "decor",
+        badge: "Disco Glam",
+        title: "Disco Ball & Geometric Lounge Theme",
+        desc: "चमकते मिरर डिस्को बॉल्स, गोल्डन ज्योमेट्रिक प्रिज्म, ट्रॉपिकल ग्रीनरी और नियॉन मोनोग्राम वाला ग्लैमरस कॉकटेल लाउंज।",
+        budget: "₹35,000 – ₹78,000",
+        includes: "डिस्को बॉल्स, गोल्डन फ़्रेम, ट्रॉपिकल फ़ोलिएज, नियॉन मोनोग्राम, सोफ़ा",
+        image: "assets/themes/sg-3-disco-ball-glam.jpg"
+      },
+      {
+        id: "sg-4",
+        sub: "stage",
+        badge: "Starry Stage",
+        title: "Starry Fairy-Light Ceiling & LED Stage",
+        desc: "तारों भरे आसमान जैसी झिलमिलाती छत, कस्टम नाम वाला LED बैकड्रॉप और हाई-पावर DJ व डांस स्टेज।",
+        budget: "₹42,000 – ₹88,000",
+        includes: "फ़ेयरी लाइट सीलिंग, LED स्टेज स्क्रीन, DJ बूथ, फ़्लोरल साइड्स",
+        image: "assets/themes/sg-4-starry-ceiling-stage.jpg"
+      },
+      {
+        id: "sg-5",
+        sub: "cocktail",
+        badge: "Neon Cocktail",
+        title: "Neon Purple Island Bar & Lounge",
+        desc: "लग्ज़री LED आइसिकल सीलिंग, बीच में चमकता गोलाकार आइलैंड बार और प्रीमियम कॉकटेल नाइट लाउंज सीटिंग।",
+        budget: "₹65,000 – ₹1.4 Lakh",
+        includes: "सेंट्रल LED बार, पर्पल निऑन लाइटिंग, प्लश लाउंज सोफ़े, मूविंग हेड्स",
+        image: "assets/themes/sg-5-neon-purple-bar.jpg"
+      },
+      {
+        id: "sg-6",
+        sub: "decor",
+        badge: "Mirror Tunnel",
+        title: "Mirrored Floral & Tropical Entry Tunnel",
+        desc: "मेहमानों के भव्य स्वागत के लिए रंग-बिरंगे फूलों, ट्रॉपिकल पत्तियों, मिरर वॉल्स और चेकर्ड फ़्लोर वाला एंट्री टनल।",
+        budget: "₹32,000 – ₹68,000",
+        includes: "मिरर टनल स्ट्रक्चर, हैंगिंग फ़्लोरल व विंटेज लैंप, चेकर्ड कार्पेट",
+        image: "assets/themes/sg-6-floral-mirror-tunnel.jpg",
+        portrait: true
+      },
+      {
+        id: "sg-7",
+        sub: "stage",
+        badge: "Concert Seating",
+        title: "Starry Night Sangeet Hall & Seating",
+        desc: "पूरे बैंक्वेट हॉल में तारों जैसी फ़ेयरी लाइट कैनोपी, परफ़ॉर्मेंस व्यू चेयर सेटअप और कस्टम LED कंसोल।",
+        budget: "₹38,000 – ₹82,000",
+        includes: "फ़ुल हॉल लाइट कैनोपी, चियावारी चेयर्स, स्टेज साउंड व LED स्क्रीन",
+        image: "assets/themes/sg-7-starry-seating-hall.jpg"
+      },
+      {
+        id: "sg-8",
+        sub: "cocktail",
+        badge: "Day Brunch",
+        title: "Pastel Draped Cocktail Brunch & Lounge",
+        desc: "दिन की संगीत/कॉकटेल पार्टी के लिए ब्लश-पीच पर्दों की कैनोपी, क्रिस्टल झूमर, मखमली कुर्सियाँ और लाइव बुफ़े सेटअप।",
+        budget: "₹40,000 – ₹85,000",
+        includes: "पेस्टल ड्रेप कैनोपी, झूमर, फ़्लोरल टेबल रनर, वेलवेट चेयर्स",
+        image: "assets/themes/sg-8-pastel-brunch-cocktail.jpg"
+      },
+      {
+        id: "sg-9",
+        sub: "decor",
+        badge: "Open Courtyard",
+        title: "Illuminated Banyan Tree Sangeet Court",
+        desc: "विशाल पेड़ को फ़ेयरी लाइटों और हैंगिंग लैंप से सजाकर बनाया गया शांत, शाही और फ़ोटोज़ेनिक आउटडोर आँगन।",
+        budget: "₹24,000 – ₹50,000",
+        includes: "फ़ेयरी लाइट रैप, हैंगिंग ज्योमेट्रिक लैंप, गोल्डन गेस्ट चेयर्स",
+        image: "assets/themes/sg-9-banyan-lights-courtyard.jpg"
+      },
+      {
+        id: "sg-10",
+        sub: "stage",
+        badge: "Dance Stage",
+        title: "Floral Chandelier & Chevron Dance Stage",
+        desc: "फ़्लोरल कैनोपी, लटकते क्रिस्टल झूमर और ब्लैक-व्हाइट शेवरॉन डांस फ़्लोर वाला एनर्जेटिक फ़ैमिली संगीत स्टेज।",
+        budget: "₹44,000 – ₹92,000",
+        includes: "फ़्लोरल सीलिंग, हैंगिंग झूमर, शेवरॉन डांस फ़्लोर, स्पॉटलाइटिंग",
+        image: "assets/themes/sg-10-floral-dance-stage.jpg"
+      }
+    ]
   },
 
   /* ==================== 5. BIRTHDAY PARTY ==================== */
