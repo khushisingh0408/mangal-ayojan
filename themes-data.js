@@ -748,49 +748,103 @@ window.MANGAL_THEMES = {
   "birthday": {
     tabs: [
       { id: "all", label: "All Themes" },
-      { id: "cake", label: "Cakes & Table" },
-      { id: "setup", label: "Party Setup" }
+      { id: "kids", label: "Kids & Fairy Themes" },
+      { id: "glam", label: "Glam & Milestone" }
     ],
     items: [
       {
         id: "bd-1",
-        sub: "setup",
-        badge: "Balloon Theme",
-        title: "Champagne & Gold Balloon Arch",
-        desc: "घर या छोटे हॉल में शानदार बैलून आर्च, केक टेबल और वार्म फेयरी लाइटिंग।",
-        budget: "₹6,000 – ₹15,000",
-        includes: "बैलून आर्च, केक टेबल, लाइट्स",
-        image: "assets/birthday-party.jpg"
+        sub: "glam",
+        badge: "Rose-Gold",
+        title: "Rose-Gold Shimmer & Confetti Arch",
+        desc: "चमकती रोज़-गोल्ड फ़ॉइल कर्टेन, कॉन्फ़ेटी व सिल्वर बलून आर्च, स्टार फ़ॉइल और डेज़र्ट केक टेबल वाला क्लासिक बर्थडे सेटअप।",
+        budget: "₹6,500 – ₹14,000",
+        includes: "फ़ॉइल कर्टेन, रोज़-गोल्ड बलून आर्च, 'Happy Birthday' लेटर्स, केक टेबल",
+        image: "assets/themes/bd-1-rosegold-confetti.jpg"
       },
       {
         id: "bd-2",
-        sub: "cake",
-        badge: "Eggless Cake",
-        title: "Pure Veg / Eggless Custom Cake",
-        desc: "100% शुद्ध शाकाहारी व अंडा-रहित कस्टम बर्थडे केक — हर उम्र के लिए ताज़ा बेक्ड।",
-        budget: "₹900 – ₹2,200 / kg",
-        includes: "नाम लेखन, मोमबत्ती व चाकू, डिलीवरी",
-        image: "assets/themes/bday-cake.jpg"
+        sub: "kids",
+        badge: "Fairyland",
+        title: "Pastel Fairyland & Butterfly Wings",
+        desc: "सफ़ेद गुलाबों की दीवार पर पिंक-लैवेंडर बलून आर्च, बड़ी तितली के पंख और कस्टम नाम बैकड्रॉप — बेटियों के लिए सपनों जैसा थीम।",
+        budget: "₹12,000 – ₹26,000",
+        includes: "कस्टम आर्क पैनल, बटरफ्लाई विंग्स, पेस्टल बलून, फ्लॉवर वॉल, पेडस्टल",
+        image: "assets/themes/bd-2-fairyland-butterfly.jpg"
       },
       {
         id: "bd-3",
-        sub: "cake",
-        badge: "Friends & Family",
-        title: "Simple Home Cake-Cutting Party",
-        desc: "परिवार और दोस्तों के साथ घर पर प्यारे केक और स्नैक्स वाला ख़ुशियों भरा जन्मदिन।",
-        budget: "₹3,500 – ₹8,500",
-        includes: "केक, लाइट सजावट, नाश्ता पैकेज",
-        image: "assets/themes/birthday-2.jpg"
+        sub: "kids",
+        badge: "Glowing Fairy",
+        title: "Pink Floral Canopy & Glowing Butterflies",
+        desc: "पिंक फूलों की छत, चमकती LED तितलियाँ, पेस्टल प्लीटेड स्टेप्स और 3-टियर बटरफ्लाई केक डिस्प्ले।",
+        budget: "₹18,000 – ₹38,000",
+        includes: "फ़्लोरल सीलिंग, LED बटरफ्लाई प्रॉप्स, पिंक प्लिंथ्स, बलून क्लस्टर्स",
+        image: "assets/themes/bd-3-glowing-butterfly-pink.jpg",
+        portrait: true
       },
       {
         id: "bd-4",
-        sub: "setup",
-        badge: "Gaon Shamiana",
-        title: "Courtyard Tent & Feast Birthday",
-        desc: "बड़े परिवार या गाँव में बच्चों के जन्मदिन के लिए शामियाना, कुर्सियाँ व गरमा-गरम भोज।",
-        budget: "₹12,000 – ₹28,000",
-        includes: "छोटा टेंट, 100 कुर्सियाँ, हलवाई खाना",
-        image: "assets/vendors/pro-outdoor-venue.jpg"
+        sub: "glam",
+        badge: "Disco Neon",
+        title: "Black, Silver & Disco Ball Neon Party",
+        desc: "मिरर डिस्को बॉल्स, ब्लैक-सिल्वर बलून आर्च, गुलाबी 'Happy Birthday' नियॉन साइन और मिरर केक पेडस्टल।",
+        budget: "₹14,000 – ₹30,000",
+        includes: "ट्रिपल आर्च पैनल, नियॉन साइन, डिस्को बॉल्स, मिरर पेडस्टल, कैंडल्स",
+        image: "assets/themes/bd-4-disco-neon-glam.jpg",
+        portrait: true
+      },
+      {
+        id: "bd-5",
+        sub: "kids",
+        badge: "Storybook Blue",
+        title: "Storybook Blue & Sage Garden Party",
+        desc: "पास्टेल नीले, सेज ग्रीन और क्रीम बलून्स की भव्य गारलैंड, फ़्लोटिंग जंबो बलून्स और फ़ैमिली सिटिंग डाइनिंग सेटअप।",
+        budget: "₹16,000 – ₹34,000",
+        includes: "थीम बैकड्रॉप, पेस्टल बलून गारलैंड, हीलियम जंबो बलून्स, टेबल डेकोर",
+        image: "assets/themes/bd-5-storybook-blue-lunch.jpg"
+      },
+      {
+        id: "bd-6",
+        sub: "kids",
+        badge: "Ice Cream",
+        title: "Pastel Ice-Cream Parlor Dessert Bar",
+        desc: "मिंट-पिंक स्ट्राइप्ड बैकड्रॉप, दो बड़े गोल्डन आइसक्रीम कोन बलून पिलर और स्प्रिंकल केक टेबल — बच्चों का फ़ेवरेट।",
+        budget: "₹10,000 – ₹22,000",
+        includes: "आइसक्रीम कोन बलून, पेस्टल आर्च, स्ट्राइप्ड बैकड्रॉप, डेज़र्ट टेबल",
+        image: "assets/themes/bd-6-icecream-pastel-bar.jpg",
+        portrait: true
+      },
+      {
+        id: "bd-7",
+        sub: "kids",
+        badge: "Candy Land",
+        title: "Rainbow Candy Land & Lollipop Table",
+        desc: "रेनबो पेस्टल बलून आर्च, विशाल लॉलीपॉप व कैंडी प्रॉप्स, कलरफ़ुल टूल टेबल स्कर्ट और मिठाई जार काउंटर।",
+        budget: "₹13,000 – ₹28,000",
+        includes: "रेनबो बलून आर्च, लॉलीपॉप प्रॉप्स, कैंडी जार सेट, टूल टेबल ड्रेप",
+        image: "assets/themes/bd-7-candyland-lollipop.jpg"
+      },
+      {
+        id: "bd-8",
+        sub: "glam",
+        badge: "Home Ring Arch",
+        title: "Crimson & White Butterfly Ring Arch",
+        desc: "घर के लिविंग रूम या बालकनी के लिए रेड-व्हाइट बलून व सिल्वर बटरफ्लाई वाला क्लासी फ़ोटो-बूथ रिंग आर्च।",
+        budget: "₹5,500 – ₹12,000",
+        includes: "गोल रिंग स्टैंड, मेटालिक व व्हाइट बलून, सिल्वर बटरफ्लाई कटआउट्स",
+        image: "assets/themes/bd-8-red-white-ring-arch.jpg",
+        portrait: true
+      },
+      {
+        id: "bd-9",
+        sub: "glam",
+        badge: "Blush & Gold",
+        title: "Blush, Hot-Pink & Gold Pampas Party",
+        desc: "गोल्डन हूप आर्च, ब्लश-पिंक व गोल्ड बलून, पैम्पास ग्रास, फ़ूलों की सजावट और कपकेक व केक कटिंग टेबल।",
+        budget: "₹11,000 – ₹24,000",
+        includes: "गोल्डन हूप, पिंक-गोल्ड बलून, पैम्पास व फ़ूल, डेज़र्ट टेबल व चेयर",
+        image: "assets/themes/bd-9-blush-gold-pampas.jpg"
       }
     ]
   },
