@@ -8,7 +8,8 @@ window.MANGAL_THEMES = {
   "wedding": {
     tabs: [
       { id: "all", label: "All Themes" },
-      { id: "bride-entry", label: "Bride Entry" }
+      { id: "bride-entry", label: "Bride Entry" },
+      { id: "varmala", label: "Varmala (Jaimala)" }
     ],
     items: [
       // Bride Entry (Your 14 real uploaded themes first + classic styles!)
@@ -165,6 +166,139 @@ window.MANGAL_THEMES = {
         budget: "₹26,000 – ₹58,000",
         includes: "सिंड्रेला बग्गी, गुलाब फूल सजावट, विंटेज लैंप लाइट",
         image: "assets/themes/bride-14-cinderella-buggi.jpg"
+      },
+      // Varmala / Jaimala (Your 12 real uploaded stage themes!)
+      {
+        id: "w-vm-1",
+        sub: "varmala",
+        portrait: true,
+        badge: "Pastel Gazebo",
+        title: "Pastel Crystal Chandelier Gazebo Varmala",
+        desc: "हल्के गुलाबी व लैवेंडर फूलों का गोल गज़ेबो, क्रिस्टल झूमर, काँच के पिलर और गुलाबी कार्पेट — शाही डे/ईवनिंग वरमाला थीम।",
+        budget: "₹65,000 – ₹1.4 Lakh",
+        includes: "गोल फ्लोरल गज़ेबो, 3 क्रिस्टल झूमर, पिंक कार्पेट व स्टेज फूल",
+        image: "assets/themes/vm-1-pastel-gazebo.jpg"
+      },
+      {
+        id: "w-vm-2",
+        sub: "varmala",
+        portrait: true,
+        badge: "Hydraulic & Dance",
+        title: "Hydraulic Lift & Classical Dance Varmala",
+        desc: "ऊपर उठते फूलों के प्लेटफ़ॉर्म पर कपल, ऊपर से लटकते विस्टीरिया फूल और चारों तरफ़ पारंपरिक डांसर टीम।",
+        budget: "₹45,000 – ₹95,000",
+        includes: "हाइड्रोलिक लिफ़्ट स्टेज, विस्टीरिया सीलिंग, 6 डांसर ग्रुप, झूमर लाइट्स",
+        image: "assets/themes/vm-2-hydraulic-dance.jpg"
+      },
+      {
+        id: "w-vm-3",
+        sub: "varmala",
+        portrait: true,
+        badge: "Mahal & Color Smoke",
+        title: "Mirror Mahal & Color Smoke Varmala",
+        desc: "शाही सफ़ेद झरोखा व शीशमहल बैकड्रॉप के साथ दिन में रंग-बिरंगे कलर स्मोक क्लाउड का शानदार नज़ारा।",
+        budget: "₹55,000 – ₹1.2 Lakh",
+        includes: "पेंटेड झरोखा बैकड्रॉप, 6 कलर स्मोक बम, फूलों के पॉट्स",
+        image: "assets/themes/vm-3-mahal-smoke.jpg"
+      },
+      {
+        id: "w-vm-4",
+        sub: "varmala",
+        portrait: true,
+        badge: "Revolving Truss FX",
+        title: "Revolving Truss, Ribbon & Cold Pyro Varmala",
+        desc: "360-डिग्री ट्रस टॉवर, रंगीन रिबन कैनोपी, कॉन्फ़ेटी वर्षा, लो-फ़ॉग और कोल्ड पायरो — एकदम ग्रैंड नाइट वरमाला।",
+        budget: "₹42,000 – ₹88,000",
+        includes: "4-पिलर ट्रस, रिबन कैनोपी, कॉन्फ़ेटी, फ़ॉग व 8 कोल्ड पायरो",
+        image: "assets/themes/vm-4-truss-pyro.jpg"
+      },
+      {
+        id: "w-vm-5",
+        sub: "varmala",
+        portrait: true,
+        badge: "Curtain Reveal",
+        title: "Red Velvet Curtain Reveal & Fireworks",
+        desc: "लोटस स्टाइल फूल पिलरों के बीच लाल कढ़ाईदार मखमली पर्दा और आसमान में चमकती आतिशबाज़ी के साथ वरमाला।",
+        budget: "₹35,000 – ₹78,000",
+        includes: "एम्ब्रॉयडर्ड वेलवेट पर्दा ड्रॉप, कमल पिलर, आतिशबाज़ी पैक",
+        image: "assets/themes/vm-5-curtain-fireworks.jpg"
+      },
+      {
+        id: "w-vm-6",
+        sub: "varmala",
+        portrait: false,
+        badge: "White Floral Wall",
+        title: "Heart & Wave White Floral Stage Varmala",
+        desc: "घने सफ़ेद फूलों से बनी बड़ी घुमावदार डबल-आर्च दीवार, झूमर छत और शाही सोफ़ा सीटिंग।",
+        budget: "₹38,000 – ₹82,000",
+        includes: "कर्व्ड फ्लोरल वॉल, झूमर लाइट्स, रॉयल सोफ़ा सेटअप",
+        image: "assets/themes/vm-6-white-wave-stage.jpg"
+      },
+      {
+        id: "w-vm-7",
+        sub: "varmala",
+        portrait: true,
+        badge: "Blush Pink Canopy",
+        title: "Blush Pink Drape & Chandelier Canopy",
+        desc: "नरम ब्लश पिंक साटन पर्दों, गुलाबी फूलों की गुंबद और मिनी क्रिस्टल झूमर के साथ रोमांटिक वरमाला स्टेज।",
+        budget: "₹28,000 – ₹62,000",
+        includes: "ब्लश साटन ड्रेप्स, फ्लोरल टॉप, झूमर व आइवरी सोफ़ा",
+        image: "assets/themes/vm-7-blush-canopy.jpg"
+      },
+      {
+        id: "w-vm-8",
+        sub: "varmala",
+        portrait: true,
+        badge: "Sky-Lift Crane",
+        title: "Sky-Lift Truss Red Bougainvillea Varmala",
+        desc: "खुले आसमान के नीचे लाल बोगनवेलिया फूलों से सजे एलिवेटेड ट्रस स्काई-लिफ़्ट स्टेज पर अनोखी वरमाला।",
+        budget: "₹48,000 – ₹1.05 Lakh",
+        includes: "ट्रस क्रेन/स्काई-लिफ़्ट, लाल बोगनवेलिया व पेस्टल फूल सजावट",
+        image: "assets/themes/vm-8-sky-lift-truss.jpg"
+      },
+      {
+        id: "w-vm-9",
+        sub: "varmala",
+        portrait: true,
+        badge: "Wisteria & Rings",
+        title: "Hanging Wisteria & Multi-Ring Butterfly Stage",
+        desc: "छत से लटकते गुलाबी विस्टीरिया फूल, 3 गोल फ्लोरल रिंग, बटरफ़्लाई लाइट्स और सुनहरा सोफ़ा।",
+        budget: "₹32,000 – ₹68,000",
+        includes: "विस्टीरिया सीलिंग, 3 रिंग बैकड्रॉप, LED बटरफ़्लाई व सोफ़ा",
+        image: "assets/themes/vm-9-wisteria-rings.jpg"
+      },
+      {
+        id: "w-vm-10",
+        sub: "varmala",
+        portrait: false,
+        badge: "Seaside Floral",
+        title: "Seaside Pastel Pink Floral Chandelier Stage",
+        desc: "ऊँचे पेस्टल पिंक गुलाब पिलर और बीच में लटकता फूलों का झूमर — ओपन-एयर व डेस्टिनेशन शादी के लिए ख़ास।",
+        budget: "₹55,000 – ₹1.25 Lakh",
+        includes: "4 गुलाब पिलर, हैंगिंग फ्लोरल झूमर, रॉयल कुर्सियाँ",
+        image: "assets/themes/vm-10-seaside-pink.jpg"
+      },
+      {
+        id: "w-vm-11",
+        sub: "varmala",
+        portrait: true,
+        badge: "Poolside Pyro Arch",
+        title: "Poolside Arch & 360° Cold Pyro Varmala",
+        desc: "पानी के किनारे जगमगाते गोल्डन आर्च में खड़े कपल के चारों ओर 360-डिग्री फूटती सुनहरी कोल्ड-पायरो रोशनी।",
+        budget: "₹36,000 – ₹75,000",
+        includes: "पूलसाइड गोल्डन आर्च, 10–12 रेडियल कोल्ड पायरो, रिफ़्लेक्शन लाइट",
+        image: "assets/themes/vm-11-pool-pyro-arch.jpg"
+      },
+      {
+        id: "w-vm-12",
+        sub: "varmala",
+        portrait: false,
+        badge: "Royal Ivory Stage",
+        title: "Royal Ivory & White Floral Reception Stage",
+        desc: "सफ़ेद व आइवरी कर्व्ड ड्रेप आर्च, घने सफ़ेद फूल, झूमर लाइट, ग्लास कैंडल्स और रॉयल टफ़्टेड सोफ़ा।",
+        budget: "₹34,000 – ₹72,000",
+        includes: "मल्टी-लेयर आइवरी आर्च, सफ़ेद फूल, कैंडल जार व सोफ़ा",
+        image: "assets/themes/vm-12-ivory-royal.jpg"
       }
     ]
   },
