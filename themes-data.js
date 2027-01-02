@@ -894,10 +894,179 @@ window.MANGAL_THEMES = {
   "anniversary": {
     tabs: [
       { id: "all", label: "All Themes" },
-      { id: "dinner", label: "Lawn Dinner" },
-      { id: "cake", label: "Cake & Music" }
+      { id: "neon", label: "Neon & Shimmer" },
+      { id: "jubilee", label: "25th / 30th Jubilee" },
+      { id: "romantic", label: "Home & Romantic" }
     ],
-    items: []
+    items: [
+      {
+        id: "an-1",
+        sub: "neon",
+        badge: "Boho Macramé",
+        title: "Boho Macramé & Pampas Neon Setup",
+        desc: "मैक्रामे बैकड्रॉप, सफ़ेद शीयर ड्रेप्स, पैम्पास ग्रास, 'Happy Anniversary' नियॉन साइन, फेयरी लाइट्स और जूट स्टूल्स वाला वार्म बोहो लुक।",
+        budget: "₹12,000 – ₹25,000",
+        includes: "मैक्रामे व ड्रेप्स, पैम्पास फ़्लोरल्स, नियॉन साइन, फ़ेयरी लाइट्स, कैंडल्स",
+        image: "assets/themes/an-1-boho-macrame-neon.jpg"
+      },
+      {
+        id: "an-2",
+        sub: "jubilee",
+        badge: "25th Garden",
+        title: "Outdoor Silver Jubilee '25' Lawn Setup",
+        desc: "गार्डन या लॉन में 25वीं सालगिरह के लिए ग्लोइंग मार्की '25' लाइट्स, गोल्डन-पीच बलून गारलैंड और नियॉन साइन।",
+        budget: "₹16,000 – ₹34,000",
+        includes: "मार्की '25' लाइट्स, पीच-गोल्ड बलून आर्च, नियॉन साइन, फ़्लोरल बंच",
+        image: "assets/themes/an-2-jubilee-25-garden.jpg"
+      },
+      {
+        id: "an-3",
+        sub: "romantic",
+        badge: "Heart Arch",
+        title: "Red & White Heart Balloon Arch",
+        desc: "घर के लिविंग रूम में लाल व सफ़ेद बलून्स से बना रोमांटिक हार्ट आर्च, गोल्ड-सिल्वर एक्सेंट और नियॉन 'Happy Anniversary' साइन।",
+        budget: "₹5,500 – ₹12,000",
+        includes: "हार्ट बलून स्टैंड, रेड-व्हाइट बलून, नियॉन साइन, हीलियम बंच",
+        image: "assets/themes/an-3-heart-balloon-arch.jpg",
+        portrait: true
+      },
+      {
+        id: "an-4",
+        sub: "neon",
+        badge: "25th Shimmer",
+        title: "Gold Sequin Shimmer & '25' Jubilee Wall",
+        desc: "चमकती गोल्डन सीक्विन शिमर वॉल, ब्लैक-सिल्वर-गोल्ड बलून आर्च, नियॉन हार्ट साइन, गोल्डन प्लिंथ और मार्की '25' लाइट।",
+        budget: "₹18,000 – ₹38,000",
+        includes: "शिमर सीक्विन वॉल, मार्की '25', नियॉन साइन, गोल्ड प्लिंथ, बलून आर्च",
+        image: "assets/themes/an-4-gold-sequin-25.jpg"
+      },
+      {
+        id: "an-5",
+        sub: "neon",
+        badge: "Rose-Gold Ring",
+        title: "Rose-Gold & Blush Ring Hoop Arch",
+        desc: "मेटालिक रोज़-गोल्ड व ब्लश बलून्स से सजा गोल रिंग फ़्रेम और बीच में चमकता पिंक हार्ट 'Happy Anniversary' नियॉन साइन।",
+        budget: "₹7,500 – ₹16,000",
+        includes: "सर्किल रिंग स्टैंड, रोज़-गोल्ड व ब्लश बलून, हार्ट नियॉन साइन",
+        image: "assets/themes/an-5-rosegold-ring-neon.jpg",
+        portrait: true
+      },
+      {
+        id: "an-6",
+        sub: "romantic",
+        badge: "Red & Gold",
+        title: "Crimson & Gold Confetti Dessert Table",
+        desc: "चमकदार लाल व सुनहरे कॉन्फ़ेटी बलून्स का आर्च, गोल्ड स्क्रिप्ट बैनर और कैंडल व फ़ूलों से सजी डेज़र्ट टेबल।",
+        budget: "₹6,500 – ₹14,000",
+        includes: "रेड-गोल्ड बलून आर्च, बैनर, कैंडल होल्डर व डेज़र्ट टेबल स्टाइलिंग",
+        image: "assets/themes/an-6-red-gold-dessert.jpg"
+      },
+      {
+        id: "an-7",
+        sub: "jubilee",
+        badge: "Burgundy Fairy",
+        title: "Burgundy, Blush & Fairy-Light Cake Stage",
+        desc: "हरी ग्रीनरी वॉल और झिलमिलाते शीयर पर्दों पर बरगंडी-गोल्ड बलून आर्च और 3-टियर केक डिस्प्ले टेबल।",
+        budget: "₹14,000 – ₹28,000",
+        includes: "ग्रीनरी व फ़ेयरी लाइट कर्टेन, बरगंडी-ब्लश आर्च, केक टेबल",
+        image: "assets/themes/an-7-burgundy-fairy-cake.jpg",
+        portrait: true
+      },
+      {
+        id: "an-8",
+        sub: "neon",
+        badge: "Shimmer Neon",
+        title: "Gold Shimmer & Pastel Lavender Neon Wall",
+        desc: "गोल्डन शिमर सीक्विन वॉल के साथ लैवेंडर-गोल्ड पेस्टल बलून गारलैंड और वार्म नियॉन 'Happy Anniversary' हार्ट।",
+        budget: "₹15,000 – ₹32,000",
+        includes: "गोल्ड शिमर पैनल, लैवेंडर-गोल्ड बलून, हार्ट नियॉन साइन",
+        image: "assets/themes/an-8-shimmer-lavender-neon.jpg"
+      },
+      {
+        id: "an-9",
+        sub: "romantic",
+        badge: "Candlelight",
+        title: "Romantic Candlelight Dinner at Home",
+        desc: "रोज़-गोल्ड हार्ट फ़ॉइल बलून्स, फ़ेयरी लाइट कर्टेन, गुलाब की पंखुड़ियाँ और मोमबत्तियों से सजी इंटीमेट डिनर टेबल।",
+        budget: "₹6,000 – ₹13,500",
+        includes: "डिनर टेबल सेटअप, कैंडल्स, फ़ॉइल हार्ट बलून, फ़ेयरी लाइट व पेटल्स",
+        image: "assets/themes/an-9-candlelight-dinner-home.jpg"
+      },
+      {
+        id: "an-10",
+        sub: "neon",
+        badge: "1st Anniversary",
+        title: "Gold & Peach Hoop '1st' Anniversary Setup",
+        desc: "पहली सालगिरह के लिए गोल्डन-पीच बलून रिंग हूप, ग्लोइंग मार्की '1' लाइट, पाम लीफ़्स और फ़ेयरी लाइट कर्टेन।",
+        budget: "₹8,500 – ₹18,000",
+        includes: "हूप रिंग आर्च, मार्की '1' लाइट, नियॉन साइन, गोल्डन फ़्लोर बलून",
+        image: "assets/themes/an-10-first-anniv-gold-hoop.jpg",
+        portrait: true
+      },
+      {
+        id: "an-11",
+        sub: "jubilee",
+        badge: "Luxury Duo",
+        title: "Blush Round & Ivory Floral Curtain Duo",
+        desc: "पेस्टल ब्लश राउंड बैकड्रॉप या सफ़ेद ड्रेप कर्टेन — गोल्डन पेंडेंट लाइट्स और फ़्लोरल स्टैंड्स वाला एलीगेंट हॉल लुक।",
+        budget: "₹24,000 – ₹52,000",
+        includes: "राउंड पैनल / शीयर कर्टेन, पेंडेंट लाइट्स, गोल्ड फ़्लोरल स्टैंड्स, कैंडल्स",
+        image: "assets/themes/an-11-blush-ivory-duo.jpg",
+        portrait: true
+      },
+      {
+        id: "an-12",
+        sub: "jubilee",
+        badge: "30th Pearl",
+        title: "30th Anniversary Gold & Silver Home Setup",
+        desc: "30वीं सालगिरह के लिए गोल्ड-सिल्वर-व्हाइट बलून आर्च, मार्की '30' लाइट, क्रीम प्लिंथ्स, बर्डकेज़ डेकोर और नियॉन साइन।",
+        budget: "₹11,000 – ₹22,000",
+        includes: "बलून आर्च, मार्की '30' व फ़ॉइल नंबर, 3 प्लिंथ्स, नियॉन साइन, बटरफ्लाई डेकोर",
+        image: "assets/themes/an-12-pearl-30th-home.jpg",
+        portrait: true
+      },
+      {
+        id: "an-13",
+        sub: "romantic",
+        badge: "Ribbon & Cake",
+        title: "Gold & Ivory Ribbon Cake Table Setup",
+        desc: "झिलमिलाती फ़ेयरी-लाइट शीयर कर्टेन, गुलाबी बो वाले गोल्ड-आइवरी हीलियम बलून्स, कैंडल्स और रोमांटिक केक टेबल।",
+        budget: "₹6,500 – ₹14,000",
+        includes: "शीयर कर्टेन व लाइट्स, रिबन बलून गुच्छे, बैनर, कैंडल होल्डर्स व टेबल सेटअप",
+        image: "assets/themes/an-13-gold-ivory-ribbon-cake.jpg"
+      },
+      {
+        id: "an-14",
+        sub: "jubilee",
+        badge: "25th Photo Props",
+        title: "25th White & Gold Foil Photo Booth",
+        desc: "गोल्ड फ़ॉइल फ़्रिंज कर्टेन, व्हाइट-गोल्ड कॉन्फ़ेटी बलून आर्च, '25th Happy Anniversary' बैनर और मज़ेदार हिंदी-इंग्लिश प्रॉप्स।",
+        budget: "₹6,000 – ₹13,000",
+        includes: "गोल्ड फ़्रिंज कर्टेन, बलून आर्च, बैनर, 25th फ़ोटो बूथ प्रॉप्स व टेबल सेटअप",
+        image: "assets/themes/an-14-silver-jubilee-white-gold.jpg"
+      },
+      {
+        id: "an-15",
+        sub: "romantic",
+        badge: "Love Foil",
+        title: "Red, Black & Gold 'Love' Foil Backdrop",
+        desc: "रेड-ब्लैक-व्हाइट बलून आर्च, गर्म फ़ेयरी-लाइट कर्टेन, चमकते लाल 'love' और हार्ट फ़ॉइल बलून्स वाला क्लासी होम सरप्राइज़।",
+        budget: "₹4,500 – ₹9,500",
+        includes: "रेड-ब्लैक बलून आर्च, फ़ेयरी लाइट कर्टेन, 'love' व हार्ट फ़ॉइल, बैनर",
+        image: "assets/themes/an-15-love-red-black-foil.jpg",
+        portrait: true
+      },
+      {
+        id: "an-16",
+        sub: "jubilee",
+        badge: "25th Couple Booth",
+        title: "25th Black & Gold Couple Photo Booth",
+        desc: "रॉयल ब्लैक व गोल्ड बलून आर्च, गोल्डन फ़्रिंज कर्टेन, '25th Happy Anniversary' बैनर, ब्लैक सोफ़ा और कपल फ़ोटो प्रॉप्स।",
+        budget: "₹8,500 – ₹18,000",
+        includes: "ब्लैक-गोल्ड बलून आर्च, फ़्रिंज कर्टेन, कपल प्रॉप्स, क्राउन व वेलवेट काउच",
+        image: "assets/themes/an-16-black-gold-25-booth.jpg"
+      }
+    ]
   },
 
   /* ==================== 8. FESTIVE PARTIES ==================== */
