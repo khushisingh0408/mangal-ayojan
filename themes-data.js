@@ -428,17 +428,7 @@ window.MANGAL_THEMES = {
         desc: "सगाई या रोका शुरू करने के लिए कलश स्थापना और पंडित जी द्वारा शुभ संकल्प।",
         budget: "₹3,100 – ₹7,500",
         includes: "पंडित जी, पूजा सामग्री गाइड, कलश",
-        image: "assets/themes/griha-kalash.jpg"
-      },
-      {
-        id: "eg-4",
-        sub: "stage",
-        badge: "Garland Moment",
-        title: "Floral Couple Photo Backdrop",
-        desc: "रिश्तेदारों के साथ सुंदर तस्वीरों के लिए ताजे फूलों वाला हल्का सगाई कॉर्नर।",
-        budget: "₹8,000 – ₹16,000",
-        includes: "फूलों का आर्च, सोफा/चेयर, स्पॉटलाइट",
-        image: "assets/themes/jaimala-1.jpg"
+        image: "assets/themes/jaimala-pastel-canopy.jpg"
       }
     ]
   },
@@ -494,58 +484,7 @@ window.MANGAL_THEMES = {
     ]
   },
 
-  /* ==================== 5. GRIHA PRAVESH ==================== */
-  "griha-pravesh": {
-    tabs: [
-      { id: "all", label: "All Themes" },
-      { id: "decor", label: "Toran & Rangoli" },
-      { id: "puja", label: "Puja & Lights" }
-    ],
-    items: [
-      {
-        id: "gp-1",
-        sub: "decor",
-        badge: "Door Decor",
-        title: "Mango-Leaf Toran & Flower Rangoli",
-        desc: "नए घर के मुख्य दरवाज़े पर आम पत्तों का तोरण, गेंदा माला, कलश और फूलों की रंगोली।",
-        budget: "₹4,500 – ₹11,000",
-        includes: "ताजा तोरण, दरवाज़ा फूल, रंगोली डिज़ाइन, दीये",
-        image: "assets/griha-pravesh.jpg"
-      },
-      {
-        id: "gp-2",
-        sub: "puja",
-        badge: "Kalash Puja",
-        title: "Vedic Kalash Sthapna & Hawan",
-        desc: "पंडित जी द्वारा शुभ मुहूर्त पर पूरे परिवार की मौजूदगी में वास्तु शांति और हवन।",
-        budget: "₹5,100 – ₹11,000",
-        includes: "पंडित जी, पूजा सामग्री सूची, कलश व नारियल",
-        image: "assets/themes/griha-kalash.jpg"
-      },
-      {
-        id: "gp-3",
-        sub: "decor",
-        badge: "Rangoli Art",
-        title: "Traditional Diya & Courtyard Rangoli",
-        desc: "आँगन और पूजा स्थान के लिए रंगों, फूलों और दीयों से सजी शुभ रंगोली।",
-        budget: "₹2,500 – ₹6,000",
-        includes: "रंगोली कलाकार, दीये, फूल पंखुड़ी",
-        image: "assets/themes/griha-rangoli.jpg"
-      },
-      {
-        id: "gp-4",
-        sub: "puja",
-        badge: "Home Lighting",
-        title: "Full House Jhalar & Gate Lighting",
-        desc: "नए घर को बाहर से रोशन करने के लिए गोल्डन व रंगीन LED झालर लाइट।",
-        budget: "₹5,500 – ₹12,500",
-        includes: "पूरी इमारत झालर, इंस्टालेशन व जनरेटर विकल्प",
-        image: "assets/bartan-generator.jpg"
-      }
-    ]
-  },
-
-  /* ==================== 6. BIRTHDAY PARTY ==================== */
+  /* ==================== 5. BIRTHDAY PARTY ==================== */
   "birthday": {
     tabs: [
       { id: "all", label: "All Themes" },
@@ -637,48 +576,7 @@ window.MANGAL_THEMES = {
     ]
   },
 
-  /* ==================== 8. NAMKARAN & MUNDAN ==================== */
-  "namkaran": {
-    tabs: [
-      { id: "all", label: "All Themes" },
-      { id: "ritual", label: "Puja & Prasad" },
-      { id: "feast", label: "Tent & Bhoj" }
-    ],
-    items: [
-      {
-        id: "nk-1",
-        sub: "ritual",
-        badge: "Pandit Ji",
-        title: "Vedic Namkaran & Blessings",
-        desc: "शुभ मुहूर्त में शिशु के नामकरण व मुंडन के लिए अनुभवी पंडित जी और पूरी पूजा।",
-        budget: "₹3,500 – ₹7,500",
-        includes: "पंडित जी, पूजा सामग्री सूची, संकल्प",
-        image: "assets/puja-katha.jpg"
-      },
-      {
-        id: "nk-2",
-        sub: "feast",
-        badge: "Halwai Bhoj",
-        title: "Desi Ghee Prasad & Family Bhoj",
-        desc: "पूरी-सब्ज़ी, खीर और ताज़े बूंदी के लड्डू — गाँव के परिवार और रिश्तेदारों के लिए।",
-        budget: "₹220 – ₹380 / plate",
-        includes: "हलवाई टीम, बर्तन, गैस भट्टी, सर्व स्टाफ़",
-        image: "assets/halwai-catering.jpg"
-      },
-      {
-        id: "nk-3",
-        sub: "feast",
-        badge: "Home Tent",
-        title: "Courtyard Shamiana & Seating",
-        desc: "घर के बाहर मेहमानों की छाया और आराम के लिए सादा-सुंदर शामियाना और कुर्सियाँ।",
-        budget: "₹7,500 – ₹16,000",
-        includes: "शामियाना, 100 कुर्सियाँ, दरी-गद्दा",
-        image: "assets/tent-house.jpg"
-      }
-    ]
-  },
-
-  /* ==================== 9. ANNIVERSARY ==================== */
+  /* ==================== 7. ANNIVERSARY ==================== */
   "anniversary": {
     tabs: [
       { id: "all", label: "All Themes" },
@@ -704,7 +602,7 @@ window.MANGAL_THEMES = {
         desc: "माता-पिता की सालगिरह के लिए गुलदस्ते, केक और परिवार के साथ सम्मान मंच।",
         budget: "₹8,000 – ₹18,000",
         includes: "फूल माला, बुके, एगलेस केक, सजावट",
-        image: "assets/farewell-event.jpg"
+        image: "assets/banquet-venue.jpg"
       },
       {
         id: "an-3",
@@ -719,149 +617,7 @@ window.MANGAL_THEMES = {
     ]
   },
 
-  /* ==================== 10. PUJA & KATHA ==================== */
-  "puja-katha": {
-    tabs: [
-      { id: "all", label: "All Themes" },
-      { id: "chowki", label: "Chowki & Pandit" },
-      { id: "prasad", label: "Lights & Prasad" }
-    ],
-    items: [
-      {
-        id: "pk-1",
-        sub: "chowki",
-        badge: "Satyanarayan Katha",
-        title: "Home Chowki & Pandit Ji Katha",
-        desc: "घर की दरी पर पूरे परिवार के साथ सत्यनारायण कथा, आरती और हवन का शांत आयोजन।",
-        budget: "₹3,100 – ₹7,500",
-        includes: "पंडित जी, चौकी सजावट, कलश व आरती थाली",
-        image: "assets/puja-katha.jpg"
-      },
-      {
-        id: "pk-2",
-        sub: "chowki",
-        badge: "Kalash Setup",
-        title: "Traditional Kalash & Flower Arch",
-        desc: "आम पत्ते, नारियल, ताजे गेंदा फूल और दीयों से सजी शुभ पूजा चौकी।",
-        budget: "₹2,500 – ₹6,500",
-        includes: "पीतल कलश, फूल माला, पूजा सामग्री पैक",
-        image: "assets/themes/griha-kalash.jpg"
-      },
-      {
-        id: "pk-3",
-        sub: "prasad",
-        badge: "Satvik Bhoj",
-        title: "Pure Satvik Prasad & Bhandara",
-        desc: "बिना प्याज़-लहसुन का शुद्ध सात्विक भोजन, खीर और प्रसाद के डिब्बे।",
-        budget: "₹180 – ₹320 / plate",
-        includes: "हलवाई टीम, बर्तन, पत्तल-दोना, प्रसाद पैकिंग",
-        image: "assets/halwai-catering.jpg"
-      },
-      {
-        id: "pk-4",
-        sub: "prasad",
-        badge: "Diyas & Glow",
-        title: "Evening Aarti & Clay Diya Glow",
-        desc: "संध्या आरती व सुंदरकांड पाठ के लिए मिट्टी के दीयों और रंगोली की भव्य रोशनी।",
-        budget: "₹3,000 – ₹7,000",
-        includes: "दीये, तेल-बाती, फूल, साउंड माइक",
-        image: "assets/themes/diyas-2.jpg"
-      }
-    ]
-  },
-
-  /* ==================== 11. CHHATHI, TILAK & JANEU ==================== */
-  "chhathi-janeu": {
-    tabs: [
-      { id: "all", label: "All Themes" },
-      { id: "tent", label: "Tent & Halwai" },
-      { id: "music", label: "Music & Lights" }
-    ],
-    items: [
-      {
-        id: "cj-1",
-        sub: "tent",
-        badge: "Gaon Shamiana",
-        title: "Complete Village Sanskar Tent",
-        desc: "छठी, तिलक और जनेऊ के लिए बांस का रंगीन शामियाना, कुर्सियाँ और गेंदा गेट।",
-        budget: "₹8,500 – ₹22,000",
-        includes: "शामियाना, 150 कुर्सियाँ, दरी-गद्दा, गेट",
-        image: "assets/tent-house.jpg"
-      },
-      {
-        id: "cj-2",
-        sub: "tent",
-        badge: "Halwai Feast",
-        title: "Traditional Village Bhoj & Laddoo",
-        desc: "ताजे बूंदी के लड्डू, पूरी-सब्ज़ी और रायता बनाने वाले अनुभवी गाँव हलवाई।",
-        budget: "₹240 – ₹380 / plate",
-        includes: "हलवाई, लोहे की कड़ाही, भगौने, गैस चूल्हा",
-        image: "assets/halwai-catering.jpg"
-      },
-      {
-        id: "cj-3",
-        sub: "music",
-        badge: "Dhol & Geet",
-        title: "Manglik Dholak & Baraat Band",
-        desc: "तिलक व छठी में पारंपरिक ढोलक, गीत और स्वागत बैंड की पूरी टीम।",
-        budget: "₹5,500 – ₹14,000",
-        includes: "ढोलक/बैंड टीम, माइक व स्पीकर",
-        image: "assets/themes/baraat-3.jpg"
-      },
-      {
-        id: "cj-4",
-        sub: "music",
-        badge: "Lights & Generator",
-        title: "House Jhalar Light & Portable DG",
-        desc: "पूरे घर की सजावटी लाइटिंग और बिजली कटने पर जनरेटर की पक्की व्यवस्था।",
-        budget: "₹4,500 – ₹11,000",
-        includes: "झालर लाइट, बर्तन सेट, जनरेटर",
-        image: "assets/bartan-generator.jpg"
-      }
-    ]
-  },
-
-  /* ==================== 12. RETIREMENT & FAREWELL ==================== */
-  "farewell": {
-    tabs: [
-      { id: "all", label: "All Themes" },
-      { id: "stage", label: "Stage & Honor" }
-    ],
-    items: [
-      {
-        id: "fw-1",
-        sub: "stage",
-        badge: "Honor Stage",
-        title: "Classic Garland & Bouquet Stage",
-        desc: "सामुदायिक भवन में शालीन पर्दे, फूलों की माला, गुलदस्ता और केक के साथ सम्मान मंच।",
-        budget: "₹10,000 – ₹24,000",
-        includes: "स्टेज ड्रेप, फूल माला, बुके, कुर्सी कवर",
-        image: "assets/farewell-event.jpg"
-      },
-      {
-        id: "fw-2",
-        sub: "stage",
-        badge: "Community Lawn",
-        title: "Evening Tea & Dinner Hall",
-        desc: "वरिष्ठ नागरिकों के लिए आरामदायक बैठने, चाय-नाश्ता और शुद्ध शाकाहारी डिनर हॉल।",
-        budget: "₹15,000 – ₹32,000",
-        includes: "हॉल/लॉन, 100 कुर्सियाँ, साउंड माइक",
-        image: "assets/banquet-venue.jpg"
-      },
-      {
-        id: "fw-3",
-        sub: "stage",
-        badge: "Cake & Tea",
-        title: "Sweet Memory Cake Celebration",
-        desc: "साथियों और परिवार के साथ यादगार केक कटिंग व मिठाई पैकेट।",
-        budget: "₹3,500 – ₹8,000",
-        includes: "एगलेस केक, मिठाई ट्रे, मोमबत्ती",
-        image: "assets/themes/bday-cake.jpg"
-      }
-    ]
-  },
-
-  /* ==================== 13. FESTIVE PARTIES ==================== */
+  /* ==================== 8. FESTIVE PARTIES ==================== */
   "festive": {
     tabs: [
       { id: "all", label: "All Themes" },
@@ -897,7 +653,7 @@ window.MANGAL_THEMES = {
         desc: "मेहमानों के स्वागत के लिए हाथों से बनी रंग-बिरंगी और फूलों वाली रंगोली।",
         budget: "₹2,000 – ₹5,500",
         includes: "कलाकार, रंग व फूल सामग्री",
-        image: "assets/themes/griha-rangoli.jpg"
+        image: "assets/themes/diyas-2.jpg"
       },
       {
         id: "fs-4",

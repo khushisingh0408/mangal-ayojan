@@ -24,8 +24,7 @@ window.MANGAL_DATA = {
     { id: "all", label: "All Celebrations" },
     { id: "wedding", label: "Wedding & Pre-Wedding" },
     { id: "milestone", label: "Birthdays & Anniversaries" },
-    { id: "baby", label: "Baby & Kids Rituals" },
-    { id: "home", label: "Home & Puja" }
+    { id: "family", label: "Godh Bharai & Festive" }
   ],
 
   occasions: [
@@ -105,7 +104,7 @@ window.MANGAL_DATA = {
       id: "baby-shower",
       name: "Godh Bharai",
       hindi: "गोद भराई",
-      group: "baby",
+      group: "family",
       icon: "lotus",
       color: "#d96b83",
       gradient: "linear-gradient(135deg, #f472b6 0%, #be185d 100%)",
@@ -114,58 +113,10 @@ window.MANGAL_DATA = {
       description: "Floral jhula setups, pastel backdrops, traditional singers, catering & return gifts."
     },
     {
-      id: "namkaran",
-      name: "Namkaran & Mundan",
-      hindi: "नामकरण / मुंडन",
-      group: "baby",
-      icon: "star",
-      color: "#c97a16",
-      gradient: "linear-gradient(135deg, #f59e0b 0%, #b45309 100%)",
-      image: "assets/halwai-catering.jpg",
-      count: "980+ experts",
-      description: "Baby naming ceremonies, mundan & annaprashan pandit ji, cradle decor & family feasts."
-    },
-    {
-      id: "griha-pravesh",
-      name: "Griha Pravesh",
-      hindi: "गृह प्रवेश",
-      group: "home",
-      icon: "home",
-      color: "#b45309",
-      gradient: "linear-gradient(135deg, #ea580c 0%, #9a3412 100%)",
-      image: "assets/griha-pravesh.jpg",
-      count: "1,760+ experts",
-      description: "Vastu & Griha Pravesh pandit ji, mango leaf torans, flower rangoli, hawan & satvik catering."
-    },
-    {
-      id: "puja-katha",
-      name: "Puja & Katha",
-      hindi: "पूजा व कथा",
-      group: "home",
-      icon: "flame",
-      color: "#c2410c",
-      gradient: "linear-gradient(135deg, #f97316 0%, #9a3412 100%)",
-      image: "assets/puja-katha.jpg",
-      count: "1,350+ experts",
-      description: "Satyanarayan Katha, Mata Ki Chowki, Sundarkand Path, prasad boxes & bhajan mandali."
-    },
-    {
-      id: "farewell",
-      name: "Retirement & Farewell",
-      hindi: "विदाई / सम्मान",
-      group: "milestone",
-      icon: "award",
-      color: "#1f5e6e",
-      gradient: "linear-gradient(135deg, #0f766e 0%, #115e59 100%)",
-      image: "assets/farewell-event.jpg",
-      count: "640+ experts",
-      description: "Dignified celebration venues, tribute video creators, bouquets & multi-cuisine dinners."
-    },
-    {
       id: "festive",
       name: "Festive Parties",
       hindi: "त्योहार मिलन",
-      group: "home",
+      group: "family",
       icon: "lamp",
       color: "#8f2d56",
       gradient: "linear-gradient(135deg, #d946ef 0%, #86198f 100%)",
@@ -204,7 +155,7 @@ window.MANGAL_DATA = {
       maxGuests: 900,
       verified: true,
       featured: true,
-      occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "anniversary", "griha-pravesh"],
+      occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "anniversary"],
       image: "assets/banquet-venue.jpg",
       summary: "Restored sandstone courtyard with lush lawns, royal banquet hall, and dedicated intimate space for family pujas & jubilees.",
       highlights: ["Indoor + Outdoor Lawn", "Pure Veg & Jain Kitchen", "42 Heritage Rooms", "In-house Floral Decor"],
@@ -233,7 +184,7 @@ window.MANGAL_DATA = {
       maxGuests: 650,
       verified: true,
       featured: true,
-      occasions: ["wedding", "engagement", "birthday", "baby-shower", "namkaran", "anniversary", "puja-katha"],
+      occasions: ["wedding", "engagement", "birthday", "baby-shower", "anniversary"],
       image: "assets/wedding-mandap.jpg",
       summary: "Versatile glass-house pavilion and sunlit garden ideal for grand weddings as well as daytime Godh Bharai, birthdays & family pujas.",
       highlights: ["Partitioned Small & Large Halls", "Ample Valet Parking", "Custom Kids Play Zone", "Daytime Puja Friendly"],
@@ -261,7 +212,7 @@ window.MANGAL_DATA = {
       maxGuests: 400,
       verified: true,
       featured: true,
-      occasions: ["engagement", "sangeet", "birthday", "anniversary", "farewell", "festive", "wedding"],
+      occasions: ["engagement", "sangeet", "birthday", "anniversary", "festive", "wedding"],
       image: "assets/anniversary-dinner.jpg",
       summary: "Chic sea-breeze terrace lounge paired with a crystal-lit banquet hall — a favorite for anniversary dinners, sangeets & milestone birthdays.",
       highlights: ["Rooftop Sunset Terrace", "Custom Live Mocktail Bar", "In-house DJ & Lighting", "Valet for 120 Cars"],
@@ -289,8 +240,8 @@ window.MANGAL_DATA = {
       maxGuests: 1000,
       verified: true,
       featured: true,
-      occasions: ["griha-pravesh", "puja-katha", "wedding", "haldi-mehendi", "baby-shower", "namkaran", "festive"],
-      image: "assets/griha-pravesh.jpg",
+      occasions: ["wedding", "haldi-mehendi", "baby-shower", "festive", "engagement"],
+      image: "assets/wedding-mandap.jpg",
       summary: "Known for fresh marigold artistry, mango-leaf entrance torans, flower-petal rangolis, floral jhulas & bespoke mandap architecture.",
       highlights: ["Fresh Eco-Friendly Flowers", "Zero-Plastic Puja Setups", "Same-Day Home Installation", "3D Mockup Before Event"],
       packages: [
@@ -317,7 +268,7 @@ window.MANGAL_DATA = {
       maxGuests: 350,
       verified: true,
       featured: false,
-      occasions: ["birthday", "baby-shower", "namkaran", "anniversary", "festive", "farewell"],
+      occasions: ["birthday", "baby-shower", "anniversary", "festive"],
       image: "assets/birthday-party.jpg",
       summary: "Modern themed decor studio specializing in 1st birthdays, milestone balloon arches, cozy terrace anniversaries & baby welcome setups.",
       highlights: ["Biodegradable Balloons", "Custom Name Neon Signs", "Dessert Table Styling", "Setup in 3 Hours"],
@@ -345,7 +296,7 @@ window.MANGAL_DATA = {
       maxGuests: 1500,
       verified: true,
       featured: true,
-      occasions: ["wedding", "griha-pravesh", "puja-katha", "namkaran", "birthday", "anniversary", "engagement", "haldi-mehendi"],
+      occasions: ["wedding", "birthday", "anniversary", "engagement", "haldi-mehendi", "festive"],
       image: "assets/halwai-catering.jpg",
       summary: "Beloved multi-generational caterers serving pure Satvik Puja thalis, live chaat counters, Awadhi feasts, and hygienic prasad packs.",
       highlights: ["Dedicated Satvik & No-Onion-Garlic Menu", "Live Chaat & Chole Counter", "Hygienic Prasad Boxes", "Trained Uniformed Staff"],
@@ -373,7 +324,7 @@ window.MANGAL_DATA = {
       maxGuests: 1000,
       verified: true,
       featured: true,
-      occasions: ["wedding", "engagement", "haldi-mehendi", "baby-shower", "namkaran", "birthday", "anniversary", "griha-pravesh"],
+      occasions: ["wedding", "engagement", "haldi-mehendi", "baby-shower", "birthday", "anniversary"],
       image: "assets/baby-shower.jpg",
       summary: "Warm documentary-style photographers capturing genuine laughter — from newborn Namkaran smiles and grandparents' jubilees to royal weddings.",
       highlights: ["Same-Day Instagram Reels", "Senior-Friendly Posing", "Printed Linen Heirloom Albums", "48-Hour Preview Gallery"],
@@ -401,8 +352,8 @@ window.MANGAL_DATA = {
       maxGuests: 300,
       verified: true,
       featured: true,
-      occasions: ["griha-pravesh", "puja-katha", "namkaran", "wedding", "engagement"],
-      image: "assets/puja-katha.jpg",
+      occasions: ["wedding", "engagement", "haldi-mehendi", "anniversary", "festive"],
+      image: "assets/themes/jaimala-pastel-canopy.jpg",
       summary: "Highly respected Vedic priest explaining every mantra's meaning in Hindi, Marathi, or English. Complete puja samagri kit available.",
       highlights: ["Explains Rituals Clearly", "Complete Samagri Box Add-on", "Muhurat Consultation", "Hindi, Marathi & English"],
       packages: [
@@ -429,7 +380,7 @@ window.MANGAL_DATA = {
       maxGuests: 500,
       verified: true,
       featured: false,
-      occasions: ["birthday", "anniversary", "baby-shower", "engagement", "wedding", "festive", "farewell"],
+      occasions: ["birthday", "anniversary", "baby-shower", "engagement", "wedding", "festive"],
       image: "assets/engagement-roka.jpg",
       summary: "100% pure vegetarian & eggless artisan bakery crafting floral tiered cakes, fusion mithai platters & custom return-gift hampers.",
       highlights: ["100% Eggless & Veg", "Rasmalai & Saffron Flavors", "Custom Return Gift Boxes", "Sugar-Free Options"],
@@ -457,7 +408,7 @@ window.MANGAL_DATA = {
       maxGuests: 800,
       verified: true,
       featured: false,
-      occasions: ["sangeet", "haldi-mehendi", "birthday", "anniversary", "puja-katha", "festive", "wedding"],
+      occasions: ["sangeet", "haldi-mehendi", "birthday", "anniversary", "festive", "wedding"],
       image: "assets/sangeet-dj.jpg",
       summary: "One team for every mood — energetic Punjabi dhol & DJ for sangeets, soulful Mata Ki Chowki / bhajan mandali for pujas, and lively family game anchors.",
       highlights: ["Soulful Bhajan Mandali", "Family-Friendly Emcee/Anchor", "Kids Magic & Puppet Show", "Pro Sound & LED Lighting"],
@@ -513,7 +464,7 @@ window.MANGAL_DATA = {
       maxGuests: 1200,
       verified: true,
       featured: true,
-      occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "anniversary", "birthday", "griha-pravesh"],
+      occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "anniversary", "birthday"],
       image: "assets/hero-celebration.jpg",
       summary: "Boutique event planners designing deeply personal destination weddings, 50th jubilee weekends, and stress-free home celebrations across India.",
       highlights: ["Dedicated Family Concierge", "Transparent Budget Tracking", "Vendor Negotiation Included", "Guest RSVP & Hospitality"],
@@ -541,7 +492,7 @@ window.MANGAL_DATA = {
       maxGuests: 550,
       verified: true,
       featured: false,
-      occasions: ["haldi-mehendi", "birthday", "namkaran", "baby-shower", "puja-katha", "festive", "wedding"],
+      occasions: ["haldi-mehendi", "birthday", "baby-shower", "festive", "wedding"],
       image: "assets/tent-house.jpg",
       summary: "Lush eco-friendly garden lawn dotted with jasmine & mango trees — perfect for vibrant Haldi mornings, Namkaran lunches & Diwali soirées.",
       highlights: ["Shaded Canopy Lawn", "Senior-Accessible Flat Paths", "Dedicated Puja Courtyard", "Kids Play Lawn"],
@@ -558,31 +509,15 @@ window.MANGAL_DATA = {
 
   packages: [
     {
-      id: "pkg-griha",
-      occasionId: "griha-pravesh",
-      badge: "Most Booked",
-      title: "Shubh Griha Pravesh Combo",
-      subtitle: "Everything for a serene, sacred new-home welcome",
-      price: "₹49,999",
-      savings: "Save 18%",
-      includes: [
-        "Vedic Pandit Ji + Vastu Hawan Samagri",
-        "Fresh Marigold & Mango-Leaf Home Decor + Rangoli",
-        "Satvik Bhoj & Prasad Boxes (for 40 guests)",
-        "2-Hour Candid Family Photography"
-      ],
-      image: "assets/griha-pravesh.jpg"
-    },
-    {
       id: "pkg-baby",
       occasionId: "baby-shower",
       badge: "Family Favorite",
-      title: "Pastel Godh Bharai / Namkaran",
+      title: "Pastel Godh Bharai Combo",
       subtitle: "Intimate warmth with floral swing, photography & sweets",
       price: "₹64,999",
       savings: "Save 15%",
       includes: [
-        "Floral Jhula / Cradle Backdrop & Pastel Drapes",
+        "Floral Jhula Backdrop & Pastel Drapes",
         "Organic Mehendi + Soft Glow Makeup (for mom)",
         "Eggless Theme Cake + 40 Return Mithai Boxes",
         "Documentary Photo & Highlight Reel"
@@ -635,18 +570,6 @@ window.MANGAL_DATA = {
       summary: "Ivory jasmine drapes, heritage brass bells, and intimate evening pheras that united two families under a starlit sky.",
       budget: "₹28L – ₹32L",
       taggedVendors: ["v1", "v7", "v12"]
-    },
-    {
-      id: "s2",
-      occasionId: "griha-pravesh",
-      occasionLabel: "Griha Pravesh",
-      title: "The Joshis' Sunlit Marigold Housewarming",
-      city: "Pune",
-      guests: "65 guests",
-      image: "assets/griha-pravesh.jpg",
-      summary: "A joyful eco-friendly Griha Pravesh filled with mango-leaf torans, explained Vedic mantras, and warm puran poli brunch.",
-      budget: "₹75K – ₹95K",
-      taggedVendors: ["v4", "v8"]
     },
     {
       id: "s3",
@@ -709,15 +632,6 @@ window.MANGAL_DATA = {
       { id: "w7", phase: "1 Month Before", text: "Create & share digital E-Invites with RSVP tracking", done: false },
       { id: "w8", phase: "2 Weeks Before", text: "Confirm bridal makeup, mehendi artist & dhol/DJ timeline", done: false }
     ],
-    "griha-pravesh": [
-      { id: "g1", phase: "3–4 Weeks Before", text: "Consult Pandit Ji for Shubh Griha Pravesh Muhurat", done: true },
-      { id: "g2", phase: "2 Weeks Before", text: "Deep-clean new home & complete minor fixtures/lighting", done: false },
-      { id: "g3", phase: "10 Days Before", text: "Book florist for mango-leaf toran, marigold & rangoli", done: false },
-      { id: "g4", phase: "10 Days Before", text: "Send Griha Pravesh E-Invites to family, friends & neighbors", done: false },
-      { id: "g5", phase: "5 Days Before", text: "Confirm satvik bhoj catering & prasad sweet boxes", done: false },
-      { id: "g6", phase: "2 Days Before", text: "Prepare brass kalash, coconut, milk vessel & hawan samagri", done: false },
-      { id: "g7", phase: "Event Morning", text: "Place rangoli & light diyas before guests arrive", done: false }
-    ],
     "birthday": [
       { id: "b1", phase: "3 Weeks Before", text: "Pick birthday theme, color palette & guest list", done: true },
       { id: "b2", phase: "2 Weeks Before", text: "Book home terrace, cafe or banquet party hall", done: false },
@@ -740,13 +654,6 @@ window.MANGAL_DATA = {
       { id: "a3", phase: "10 Days Before", text: "Collect old photos for memory wall & tribute slideshow", done: false },
       { id: "a4", phase: "1 Week Before", text: "Order anniversary cake, floral runners & violinist/singer", done: false },
       { id: "a5", phase: "3 Days Before", text: "Confirm photographer & custom toast schedule", done: false }
-    ],
-    "puja-katha": [
-      { id: "p1", phase: "2 Weeks Before", text: "Book Pandit Ji or Bhajan Mandali for Katha / Chowki", done: true },
-      { id: "p2", phase: "10 Days Before", text: "Arrange low chowki seating, carpets & marigold backdrop", done: false },
-      { id: "p3", phase: "5 Days Before", text: "Order satvik prasad, panchamrit ingredients & fruit baskets", done: false },
-      { id: "p4", phase: "3 Days Before", text: "Send warm digital E-Invites to extended family & neighbors", done: false },
-      { id: "p5", phase: "1 Day Before", text: "Double-check hawan kund, ghee, agarbatti & kalash setup", done: false }
     ]
   },
 
@@ -757,13 +664,6 @@ window.MANGAL_DATA = {
       { id: "bw3", category: "Decor & Mandap", estimated: 220000, actual: 0 },
       { id: "bw4", category: "Photography & Films", estimated: 140000, actual: 50000 },
       { id: "bw5", category: "Makeup, Mehendi & Pandit", estimated: 85000, actual: 0 }
-    ],
-    "griha-pravesh": [
-      { id: "bg1", category: "Pandit Ji & Hawan Samagri", estimated: 12000, actual: 11000 },
-      { id: "bg2", category: "Floral Toran & Rangoli Decor", estimated: 28000, actual: 25000 },
-      { id: "bg3", category: "Satvik Bhoj & Prasad Boxes", estimated: 32000, actual: 0 },
-      { id: "bg4", category: "Family Photography", estimated: 15000, actual: 0 },
-      { id: "bg5", category: "Return Gifts & Brass Diyas", estimated: 10000, actual: 0 }
     ],
     "birthday": [
       { id: "bb1", category: "Party Venue / Lounge", estimated: 35000, actual: 30000 },
@@ -783,12 +683,6 @@ window.MANGAL_DATA = {
       { id: "ba2", category: "Candlelit Decor & Memory Wall", estimated: 38000, actual: 0 },
       { id: "ba3", category: "Photography & Tribute Film", estimated: 30000, actual: 0 },
       { id: "ba4", category: "Live Music & Tiered Cake", estimated: 22000, actual: 0 }
-    ],
-    "puja-katha": [
-      { id: "bp1", category: "Pandit Ji / Bhajan Mandali", estimated: 18000, actual: 15000 },
-      { id: "bp2", category: "Floral Backdrop & Seating", estimated: 16000, actual: 0 },
-      { id: "bp3", category: "Prasad & Satvik Dinner", estimated: 30000, actual: 0 },
-      { id: "bp4", category: "Samagri & Return Favors", estimated: 9000, actual: 0 }
     ]
   },
 
@@ -806,20 +700,6 @@ window.MANGAL_DATA = {
       venue: "Rajwada Heritage Courtyard, Jaipur",
       message: "Your gracious presence and blessings will make our new beginning truly auspicious.",
       theme: "kumkum"
-    },
-    {
-      id: "inv-griha",
-      occasionId: "griha-pravesh",
-      name: "Shubh Griha Pravesh",
-      motif: "॥ शुभ गृह प्रवेश ॥",
-      headline: "Housewarming & Puja",
-      subline: "We are thrilled to welcome you into our new home for the auspicious Griha Pravesh ceremony hosted by",
-      names: "The Joshi Family",
-      date: "Saturday, 20 March 2027",
-      time: "10:00 AM Hawan · 12:30 PM Satvik Bhoj",
-      venue: "Villa 14, Gulmohar Enclave, Pune",
-      message: "Come fill our new walls with warmth, laughter, and your heartfelt blessings.",
-      theme: "marigold"
     },
     {
       id: "inv-baby",
@@ -862,20 +742,6 @@ window.MANGAL_DATA = {
       venue: "Sagar Kinara Terrace, Juhu, Mumbai",
       message: "No gifts please—only your cherished stories and presence as we raise a toast together.",
       theme: "royal"
-    },
-    {
-      id: "inv-puja",
-      occasionId: "puja-katha",
-      name: "Sacred Puja & Katha",
-      motif: "॥ जय श्री नारायण ॥",
-      headline: "Satyanarayan Katha & Prasad",
-      subline: "Seeking divine peace, prosperity & harmony, you are warmly invited by",
-      names: "The Sharma Parivar",
-      date: "Thursday, 28 January 2027",
-      time: "4:30 PM Katha · 6:30 PM Aarti & Prasad",
-      venue: "B-42, Vasant Vihar, New Delhi",
-      message: "Please bless the occasion with your family's presence and partake in sacred prasad.",
-      theme: "marigold"
     }
   ],
 

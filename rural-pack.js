@@ -101,21 +101,7 @@
     if (catHiMap[c.id]) c.hi = catHiMap[c.id];
   });
 
-  /* ---------- Add Janeu / Chhathi / Tilak village ritual occasion ---------- */
-  if (!D.occasions.find(o => o.id === "chhathi-janeu")) {
-    D.occasions.push({
-      id: "chhathi-janeu",
-      name: "Chhathi, Tilak & Janeu",
-      hindi: "छठी, तिलक व जनेऊ",
-      group: "baby",
-      icon: "flame",
-      color: "#b45309",
-      gradient: "linear-gradient(135deg, #f59e0b 0%, #9a3412 100%)",
-      image: "assets/tent-house.jpg",
-      count: "1,540+ experts",
-      description: "Gaon aur kasbe ke sabhi sanskar — Tilak, Chhathi, Janeu, Barsauni & Katha ke liye Pandit Ji, Tent, Halwai aur Dhol."
-    });
-  }
+  /* ---------- Occasion list kept focused (removed Chhathi, Tilak & Janeu) ---------- */
 
   /* ---------- Add Realistic Village / Small-Town Online Bookable Listings ---------- */
   const ruralListings = [
@@ -138,7 +124,7 @@
       verified: true,
       featured: true,
       ruralPopular: true,
-      occasions: ["wedding", "engagement", "haldi-mehendi", "griha-pravesh", "puja-katha", "namkaran", "chhathi-janeu", "birthday"],
+      occasions: ["wedding", "engagement", "haldi-mehendi", "birthday", "anniversary", "festive"],
       image: "assets/tent-house.jpg",
       summary: "Gaon aur kasbe mein seedha delivery & fitting: waterproof shamiana, stage, 200 kursiyan, gadda-razai, pankhe/cooler aur dining table.",
       hiSummary: "गाँव में सीधी डिलीवरी और फिटिंग: शामियाना, स्टेज, 200 कुर्सियाँ, गद्दा-रजाई, कूलर/पंखे और खाने की मेज।",
@@ -171,7 +157,7 @@
       verified: true,
       featured: true,
       ruralPopular: true,
-      occasions: ["wedding", "engagement", "griha-pravesh", "puja-katha", "namkaran", "chhathi-janeu", "anniversary", "birthday"],
+      occasions: ["wedding", "engagement", "anniversary", "birthday", "baby-shower", "festive"],
       image: "assets/halwai-catering.jpg",
       summary: "Shuddh shakahari gaon-style bhoj aur desi ghee mithai (boondi laddoo, gulab jamun, kheer, puri-sabji). Apne bartan aur gas chulha ke sath!",
       hiSummary: "शुद्ध शाकाहारी भोज व देसी घी मिठाई (लड्डू, गुलाब जामुन, खीर, पूरी-सब्ज़ी)। बर्तन व गैस चूल्हा साथ में।",
@@ -204,7 +190,7 @@
       verified: true,
       featured: true,
       ruralPopular: true,
-      occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "chhathi-janeu", "birthday", "festive"],
+      occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "birthday", "festive"],
       image: "assets/band-ghodi.jpg",
       summary: "Baraat ke liye saji hui safed ghodi, 11 logo ka brass band, dhol, road-light aur high-bass DJ trolley — poore ilake mein samay par service.",
       hiSummary: "बारात के लिए सजी हुई घोड़ी, ब्रास बैंड, ढोल, रोड-लाइट और डीजे ट्रॉली — गाँव-गाँव समय पर बुकिंग।",
@@ -237,7 +223,7 @@
       verified: true,
       featured: false,
       ruralPopular: true,
-      occasions: ["wedding", "engagement", "griha-pravesh", "puja-katha", "anniversary"],
+      occasions: ["wedding", "engagement", "anniversary", "birthday"],
       image: "assets/barat-bus.jpg",
       summary: "Dulhe ke liye phoolon se saji Swift/Innova, rishtedaron ke liye Bolero/Scorpio aur baraat ke liye 40–52 seat AC/Non-AC bus online book karein.",
       hiSummary: "दूल्हे के लिए सजी हुई कार, रिश्तेदारों के लिए बोलेरो/स्कॉर्पियो और बारात के लिए 40–52 सीटर बस।",
@@ -270,7 +256,7 @@
       verified: true,
       featured: false,
       ruralPopular: true,
-      occasions: ["wedding", "griha-pravesh", "puja-katha", "chhathi-janeu", "namkaran", "festive", "haldi-mehendi"],
+      occasions: ["wedding", "festive", "haldi-mehendi", "sangeet", "birthday"],
       image: "assets/bartan-generator.jpg",
       summary: "Bade bhagone, parat, karahi, commercial gas bhatti, silent generator, halogens, ghar ki jhalar lighting aur sound mike — ek hi call par.",
       hiSummary: "बड़े भगौने, कड़ाही, गैस भट्टी, साइलेंट जनरेटर, घर की झालर लाइटिंग और माइक-साउंड किराए पर।",
@@ -303,7 +289,7 @@
       verified: true,
       featured: false,
       ruralPopular: true,
-      occasions: ["wedding", "engagement", "haldi-mehendi", "griha-pravesh", "puja-katha", "chhathi-janeu", "birthday", "anniversary"],
+      occasions: ["wedding", "engagement", "haldi-mehendi", "birthday", "anniversary", "festive"],
       image: "assets/banquet-venue.jpg",
       summary: "Kifayati rate mein poora lawn, hall, 6 AC/Non-AC kamre aur badi parking — bahar se apna halwai ya tent laane ki poori azaadi!",
       hiSummary: "किफ़ायती दाम में पूरा लॉन, हॉल, 6 कमरे और बड़ी पार्किंग। अपना हलवाई या टेंट लाने की पूरी आज़ादी।",
@@ -350,23 +336,6 @@
         "Silent Generator + Ghar Ki Jhalar Lighting"
       ],
       image: "assets/band-ghodi.jpg"
-    },
-    {
-      id: "pkg-sanskar",
-      occasionId: "chhathi-janeu",
-      badge: "Only ₹500 Token",
-      title: "Chhathi / Mundan / Katha Pack",
-      subtitle: "Ghar par har chhote-bade sanskar ke liye sabse asaan booking",
-      price: "₹14,999",
-      savings: "Save 16%",
-      advanceAmount: 500,
-      includes: [
-        "Pandit Ji + Poori Puja & Hawan Samagri",
-        "Chhota Shamiana + 50 Kursi + Genda Phool Toran",
-        "50 Logon Ka Shuddh Satvik Prasad & Bhoj",
-        "Dhol / Bhajan Sound Mike System"
-      ],
-      image: "assets/puja-katha.jpg"
     }
   ];
   ruralPackages.forEach(p => {
@@ -396,7 +365,7 @@
       howTitle: "सिर्फ 3 आसान स्टेप में ऑनलाइन बुकिंग",
       howSub: "मोबाइल चलाना आसान है तो बुकिंग भी आसान है — कोई ईमेल या पासवर्ड नहीं चाहिए!",
       step1Title: "1. कार्यक्रम व गाँव चुनें",
-      step1Desc: "शादी, गृह प्रवेश, मुंडन, छठी या बर्थडे चुनकर अपने ज़िले की सेवाएँ देखें।",
+      step1Desc: "शादी, सगाई, हल्दी, संगीत, बर्थडे, सालगिरह या गोद भराई चुनकर अपने ज़िले की सेवाएँ देखें।",
       step2Title: "2. टेंट, हलवाई, पंडित पसंद करें",
       step2Desc: "सही दाम, फोटो और परिवारों के भरोसेमंद रिव्यू देखकर चीज़ें चुनें।",
       step3Title: "3. ऑनलाइन पक्की रसीद पाएँ",
@@ -427,7 +396,7 @@
       howTitle: "सिर्फ 3 आसान स्टेप में ऑनलाइन बुकिंग",
       howSub: "मोबाइल चलाना आसान है तो बुकिंग भी आसान है — कोई ईमेल या पासवर्ड नहीं चाहिए!",
       step1Title: "1. कार्यक्रम व गाँव चुनें",
-      step1Desc: "शादी, गृह प्रवेश, मुंडन, छठी या बर्थडे चुनकर अपने ज़िले की सेवाएँ देखें।",
+      step1Desc: "शादी, सगाई, हल्दी, संगीत, बर्थडे, सालगिरह या गोद भराई चुनकर अपने ज़िले की सेवाएँ देखें।",
       step2Title: "2. टेंट, हलवाई, पंडित पसंद करें",
       step2Desc: "सही दाम, फोटो और परिवारों के भरोसेमंद रिव्यू देखकर चीज़ें चुनें।",
       step3Title: "3. ऑनलाइन पक्की रसीद पाएँ",
@@ -458,7 +427,7 @@
       howTitle: "Online Booking in 3 Simple Steps",
       howSub: "Made simple for every family — no complicated email, password, or paperwork!",
       step1Title: "1. Choose Function &amp; Village",
-      step1Desc: "Select Wedding, Griha Pravesh, Mundan, Chhathi or Birthday in your district.",
+      step1Desc: "Select Wedding, Engagement, Haldi, Sangeet, Birthday, Anniversary or Godh Bharai.",
       step2Title: "2. Pick Trusted Services",
       step2Desc: "Compare honest rates for Tent, Halwai, Pandit Ji, Band-Baja, DJ &amp; Buses.",
       step3Title: "3. Get Instant Booking Slip",

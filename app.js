@@ -32,7 +32,7 @@
     shortlist: ["v1", "v4"],
     inquiries: [],
     customListings: [],
-    plannerOccasion: "griha-pravesh",
+    plannerOccasion: "wedding",
     checklists: JSON.parse(JSON.stringify(D.checklistTemplates)),
     budgets: JSON.parse(JSON.stringify(D.budgetTemplates)),
     guests: [
@@ -273,12 +273,13 @@
   function renderHeroPills() {
     const picks = [
       { id: "wedding", label: "Wedding" },
-      { id: "griha-pravesh", label: "Griha Pravesh" },
+      { id: "engagement", label: "Engagement" },
+      { id: "haldi-mehendi", label: "Haldi & Mehendi" },
+      { id: "sangeet", label: "Sangeet" },
       { id: "birthday", label: "Birthday" },
-      { id: "baby-shower", label: "Godh Bharai" },
       { id: "anniversary", label: "Anniversary" },
-      { id: "puja-katha", label: "Puja & Katha" },
-      { id: "namkaran", label: "Namkaran" }
+      { id: "baby-shower", label: "Godh Bharai" },
+      { id: "festive", label: "Festive Parties" }
     ];
     document.getElementById("heroOccasionPills").innerHTML = picks.map(p =>
       `<button type="button" class="hero-pill" data-quick-occ="${p.id}">${p.label}</button>`
@@ -404,7 +405,6 @@
     const occs = [
       { id: "all", label: "All Celebrations" },
       { id: "wedding", label: "Wedding" },
-      { id: "griha-pravesh", label: "Griha Pravesh" },
       { id: "baby-shower", label: "Godh Bharai" },
       { id: "birthday", label: "Birthday" },
       { id: "anniversary", label: "Anniversary" },
@@ -932,12 +932,10 @@
 
   /* ---------- Planning Tools ---------- */
   const PLANNER_OCCASIONS = [
-    { id: "griha-pravesh", label: "Griha Pravesh" },
     { id: "wedding", label: "Wedding (Shaadi)" },
     { id: "birthday", label: "Birthday" },
     { id: "baby-shower", label: "Godh Bharai" },
-    { id: "anniversary", label: "Anniversary" },
-    { id: "puja-katha", label: "Puja & Katha" }
+    { id: "anniversary", label: "Anniversary" }
   ];
 
   function renderPlanner() {
