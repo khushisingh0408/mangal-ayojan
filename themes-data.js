@@ -497,39 +497,136 @@ window.MANGAL_THEMES = {
   "engagement": {
     tabs: [
       { id: "all", label: "All Themes" },
-      { id: "tilak", label: "Tilak & Shagun" },
-      { id: "stage", label: "Ring Stage" }
+      { id: "stage", label: "Grand Stage & Arches" },
+      { id: "roka", label: "Home Roka & Boho" },
+      { id: "outdoor", label: "Outdoor & Neon" }
     ],
     items: [
       {
         id: "eg-1",
-        sub: "tilak",
-        badge: "Tilak Thali",
-        title: "Brass Tilak Thali & Mithai Setup",
-        desc: "घर के सोफ़े और टेबल पर पीतल की थाली, रोली-अक्षत, लड्डू-बर्फी और ड्राई फ्रूट बास्केट।",
-        budget: "₹3,500 – ₹8,000",
-        includes: "पीतल थाली, मिठाई सजावट, फूलों की बैकड्रॉप",
-        image: "assets/engagement-roka.jpg"
+        sub: "stage",
+        badge: "Ivory & Crimson",
+        title: "Ivory & Red Rose Chandelier Arch",
+        desc: "गोल्डन ड्रेप्स, सफ़ेद व लाल गुलाबों का एसिमेट्रिकल आर्च और झूलते क्रिस्टल झूमर वाला रॉयल एंगेजमेंट स्टेज।",
+        budget: "₹35,000 – ₹75,000",
+        includes: "डबल फ़्लोरल आर्च, गोल्डन ड्रेप, मिनी झूमर, काउच व कैंडल्स",
+        image: "assets/themes/eng-1-ivory-crimson-arch.jpg",
+        portrait: true
       },
       {
         id: "eg-2",
         sub: "stage",
-        badge: "Ring Stage",
-        title: "Small-Town Marriage Hall Stage",
-        desc: "सगाई और अंगूठी रस्म के लिए साफ़, बजट-फ़्रेंडली स्टेज और कुर्सियों की व्यवस्था।",
-        budget: "₹12,000 – ₹25,000",
-        includes: "स्टेज ड्रेप, फूल सजावट, 100 कुर्सियाँ, लाइटिंग",
-        image: "assets/vendors/pro-banquet-hall.jpg"
+        badge: "Classic Rose Arch",
+        title: "Blush Rose & Chandelier Ring Stage",
+        desc: "गोल लाल-पेस्टल गुलाबों का आर्च, बीच में झिलमिलाता झूमर, कैंडल वॉल और गुलाब की पंखुड़ियों वाला फ़्लोर।",
+        budget: "₹28,000 – ₹58,000",
+        includes: "गोल फ़्लोरल आर्च, क्रिस्टल झूमर, वेलवेट सोफ़ा, कैंडल शेल्फ़",
+        image: "assets/themes/eng-2-rose-chandelier-arch.jpg",
+        portrait: true
       },
       {
         id: "eg-3",
-        sub: "tilak",
-        badge: "Shagun Ritual",
-        title: "Kalash & Auspicious Shagun Puja",
-        desc: "सगाई या रोका शुरू करने के लिए कलश स्थापना और पंडित जी द्वारा शुभ संकल्प।",
-        budget: "₹3,100 – ₹7,500",
-        includes: "पंडित जी, पूजा सामग्री गाइड, कलश",
-        image: "assets/themes/jaimala-pastel-canopy.jpg"
+        sub: "stage",
+        badge: "Emerald Royal",
+        title: "Emerald Meadow & 4-Chandelier Stage",
+        desc: "हरे-सफ़ेद फूलों की घाटी जैसा भव्य स्टेज, 4 बड़े क्रिस्टल झूमर और क्लासिकल आर्च बैकड्रॉप के साथ।",
+        budget: "₹65,000 – ₹1.4 Lakh",
+        includes: "4-आर्च फ्रेम, 4 क्रिस्टल झूमर, ग्रीन-व्हाइट फ़्लोरल मेडो, दीवान",
+        image: "assets/themes/eng-3-emerald-chandelier-stage.jpg"
+      },
+      {
+        id: "eg-4",
+        sub: "outdoor",
+        badge: "Mountain Minimal",
+        title: "Sage Velvet Outdoor Roka Setup",
+        desc: "खुले आसमान के नीचे सफ़ेद पर्दों का आर्च, सेज ग्रीन वेलवेट सोफ़ा और ताज़े हरे फूलों वाला शांत आउटडोर लुक।",
+        budget: "₹22,000 – ₹48,000",
+        includes: "शीयर ड्रेप आर्च, ग्रीन वेलवेट सोफ़ा, हैंगिंग ग्रीनरी व फूल",
+        image: "assets/themes/eng-4-sage-outdoor-roka.jpg",
+        portrait: true
+      },
+      {
+        id: "eg-5",
+        sub: "outdoor",
+        badge: "Neon Ring Wall",
+        title: "Rose-Gold Shimmer & LED Ring Wall",
+        desc: "चमकती रोज़-गोल्ड शिमर वॉल, 'Ring Ceremony' नियॉन साइन, चमकती बड़ी रिंग प्रॉप और पेस्टल बैलून आर्च।",
+        budget: "₹18,000 – ₹38,000",
+        includes: "शिमर वॉल, नियॉन साइन, LED रिंग प्रॉप, रोज़-गोल्ड बैलून आर्च",
+        image: "assets/themes/eng-5-neon-ring-shimmer.jpg"
+      },
+      {
+        id: "eg-6",
+        sub: "roka",
+        badge: "Better Together",
+        title: "Fairy-Light Hoop & 'Better Together' Backdrop",
+        desc: "गोल्डन रिंग फ़्रेम में पेस्टल लैवेंडर-पिंक फूल, झिलमिलाती फेयरी लाइट कर्टेन और नियॉन साइन — घर या हॉल दोनों के लिए।",
+        budget: "₹15,000 – ₹30,000",
+        includes: "गोल्डन हूप फ़्रेम, पेस्टल फूल, फेयरी लाइट कर्टेन, नियॉन साइन",
+        image: "assets/themes/eng-6-better-together-ring.jpg",
+        portrait: true
+      },
+      {
+        id: "eg-7",
+        sub: "outdoor",
+        badge: "Garden Swirl",
+        title: "Enchanted Garden Tree & Swirl Floral Arch",
+        desc: "हरे-भरे पेड़ की छाँव में सफ़ेद-लैवेंडर फूलों का घुमावदार आर्च, ग्लास पेंडेंट लाइट्स और कैंडल वॉकवे।",
+        budget: "₹45,000 – ₹95,000",
+        includes: "स्विरल फ़्लोरल आर्च, हैंगिंग ग्लास लाइट्स, कैंडल आइल, काउच",
+        image: "assets/themes/eng-7-garden-swirl-arch.jpg",
+        portrait: true
+      },
+      {
+        id: "eg-8",
+        sub: "roka",
+        badge: "Boho Pampas",
+        title: "Boho Pastel & Pampas Roka Lounge",
+        desc: "पीच वेलवेट सोफ़ा, पैम्पास ग्रास और पेस्टल गुलाबों का आर्च, मैक्रामे लैंप और सिल्वर ऑर्नामेंट्स वाला ट्रेंडी रोका सेटअप।",
+        budget: "₹24,000 – ₹52,000",
+        includes: "बोहो फ़्लोरल आर्च, मैक्रामे लैंप, वेलवेट सोफ़ा, गोल्ड टेबल व रग",
+        image: "assets/themes/eng-8-boho-pampas-roka.jpg",
+        portrait: true
+      },
+      {
+        id: "eg-9",
+        sub: "stage",
+        badge: "Geometric Peach",
+        title: "Golden Geometric & Peach Floral Stage",
+        desc: "सफ़ेद शीयर ड्रेप्स पर गोल्डन डायमंड फ़्रेम, पीच-ब्लश फूलों के गुच्छे और क्रिस्टल ड्रॉप्स वाला एलीगेंट स्टेज।",
+        budget: "₹32,000 – ₹68,000",
+        includes: "गोल्डन ज्योमेट्रिक फ़्रेम, पीच फ़्लोरल बंच, सोफ़ा, साइड स्टैंड्स",
+        image: "assets/themes/eng-9-geometric-peach-stage.jpg"
+      },
+      {
+        id: "eg-10",
+        sub: "roka",
+        badge: "Home Roka",
+        title: "Olive Green 'Roka Ceremony' Fairy Canopy",
+        desc: "घर के लिविंग रूम या आँगन के लिए परफ़ेक्ट ऑलिव-ग्रीन कैनोपी, फेयरी लाइट कर्टेन, सफ़ेद फूल और कैंडल्स।",
+        budget: "₹14,000 – ₹28,000",
+        includes: "कैनोपी ड्रेप, फ़ेयरी लाइट्स, 'Roka Ceremony' साइन, सोफ़ा व कैंडल्स",
+        image: "assets/themes/eng-10-roka-fairy-canopy.jpg"
+      },
+      {
+        id: "eg-11",
+        sub: "stage",
+        badge: "Jali & Rings",
+        title: "Carved Jali & Floral Rings Couple Stage",
+        desc: "नक्काशीदार वुडेन जाली पर आपस में जुड़ी फूलों की रिंग्स, कैस्केडिंग पेस्टल फूल और दो शाही सफ़ेद-गोल्ड कुर्सियाँ।",
+        budget: "₹26,000 – ₹54,000",
+        includes: "जाली बैकड्रॉप, फ़्लोरल रिंग आर्ट, 2 रॉयल चेयर्स, फ़्लोरल सेटअप",
+        image: "assets/themes/eng-11-floral-rings-jali.jpg"
+      },
+      {
+        id: "eg-12",
+        sub: "stage",
+        badge: "Powder Blue",
+        title: "Powder Blue & Blush Three-Arch Stage",
+        desc: "पाउडर ब्लू व ब्लश गुलाबों से सजे तीन सफ़ेद आर्च, क्रिस्टल झूमर और लंबे ग्लास पिलर कैंडल्स वाला लग्ज़री स्टेज।",
+        budget: "₹48,000 – ₹98,000",
+        includes: "3-आर्च पैनल, ब्लू-ब्लश फ़्लोरल, झूमर, पिलर कैंडल्स, व्हाइट सोफ़ा",
+        image: "assets/themes/eng-12-powder-blue-arches.jpg"
       }
     ]
   },
