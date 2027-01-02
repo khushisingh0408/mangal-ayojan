@@ -854,7 +854,7 @@ window.MANGAL_THEMES = {
     tabs: [
       { id: "all", label: "All Themes" },
       { id: "jhula", label: "Floral Jhula" },
-      { id: "ritual", label: "Mehendi & Rituals" }
+      { id: "ritual", label: "Blessing Rituals" }
     ],
     items: [
       {
@@ -866,16 +866,6 @@ window.MANGAL_THEMES = {
         budget: "₹14,000 – ₹32,000",
         includes: "लकड़ी का झूला, फूल सजावट, कुशन, लाइट",
         image: "assets/baby-shower.jpg"
-      },
-      {
-        id: "bs-2",
-        sub: "ritual",
-        badge: "Organic Henna",
-        title: "Safe Organic Baby-Shower Mehendi",
-        desc: "गर्भवती महिलाओं के लिए पूरी तरह प्राकृतिक व सुरक्षित हाथों की मेहंदी।",
-        budget: "₹2,500 – ₹5,500",
-        includes: "केमिकल-फ्री मेहंदी, होम सर्विस",
-        image: "assets/themes/mehendi-hands.jpg"
       },
       {
         id: "bs-3",
