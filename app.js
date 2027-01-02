@@ -1685,7 +1685,7 @@
 
     document.getElementById("occThemeGrid").innerHTML = filtered.map(item => `
       <article class="theme-card">
-        <div class="theme-media" data-open-theme="${item.id}">
+        <div class="theme-media ${item.portrait ? "portrait" : ""}" data-open-theme="${item.id}">
           <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy" />
           <span class="theme-cat-badge">${escapeHtml(item.badge)}</span>
         </div>
@@ -1729,7 +1729,7 @@
     const hasMany = currentLightboxList.length > 1;
     document.getElementById("themeLightboxBody").innerHTML = `
       <div class="lightbox-layout">
-        <div class="lightbox-img-wrap">
+        <div class="lightbox-img-wrap ${item.portrait ? "portrait" : ""}">
           <img src="${item.image}" alt="${escapeHtml(item.title)}" />
           ${hasMany ? `<button type="button" class="lb-nav-btn lb-prev" data-lb-step="-1" aria-label="Previous">‹</button>` : ""}
           ${hasMany ? `<button type="button" class="lb-nav-btn lb-next" data-lb-step="1" aria-label="Next">›</button>` : ""}
