@@ -60,7 +60,7 @@ window.MANGAL_DATA = {
       icon: "sun",
       color: "#d99100",
       gradient: "linear-gradient(135deg, #f5b700 0%, #d97706 100%)",
-      image: "assets/haldi-mehendi.jpg",
+      image: "assets/themes/hm-4-triangle-marigold.jpg",
       count: "1,940+ experts",
       description: "Vibrant marigold canopies, mehendi artists, dhol players & daytime garden setups."
     },
