@@ -1683,7 +1683,13 @@
     const occName = getOccasionName(activeHubOccasion);
     document.getElementById("occThemesHeading").textContent = `${occName} (${filtered.length} फोटो व थीम)`;
 
-    document.getElementById("occThemeGrid").innerHTML = filtered.map(item => `
+    const grid = document.getElementById("occThemeGrid");
+    if (!filtered.length) {
+      grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;"><div class="empty-icon">📸</div><h3>नए थीम जल्द जुड़ रहे हैं</h3><p class="muted">इस सेक्शन की नई फोटो व थीम अभी अपडेट की जा रही हैं। तब तक नीचे दिए गए विशेषज्ञों से सीधे बुकिंग करें।</p></div>`;
+      return;
+    }
+
+    grid.innerHTML = filtered.map(item => `
       <article class="theme-card">
         <div class="theme-media ${item.portrait ? "portrait" : ""}" data-open-theme="${item.id}">
           <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy" />

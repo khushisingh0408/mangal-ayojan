@@ -638,48 +638,7 @@ window.MANGAL_THEMES = {
       { id: "dj", label: "DJ & Stage" },
       { id: "dhol", label: "Dhol & Folk" }
     ],
-    items: [
-      {
-        id: "sg-1",
-        sub: "dj",
-        badge: "Shamiana DJ",
-        title: "Colorful Tent DJ & Dance Night",
-        desc: "लाल-पीले शामियाने में हाई-बेस DJ, रंगीन LED लाइट और परिवार के लिए नाचने का फ़्लोर।",
-        budget: "₹10,000 – ₹24,000",
-        includes: "DJ कंसोल, 4 स्पीकर, LED लाइट, जनरेटर बैकअप",
-        image: "assets/sangeet-dj.jpg"
-      },
-      {
-        id: "sg-2",
-        sub: "dhol",
-        badge: "Dhol & Folk",
-        title: "Traditional Dholak & Mahila Sangeet",
-        desc: "दादी-नानी और पूरे परिवार के लोकगीतों के लिए असली ढोलक व साउंड माइक सेटअप।",
-        budget: "₹3,500 – ₹8,000",
-        includes: "ढोलक आर्टिस्ट, 2 माइक, दरी बैठने की जगह",
-        image: "assets/themes/sangeet-dance.jpg"
-      },
-      {
-        id: "sg-3",
-        sub: "dhol",
-        badge: "Live Dhol",
-        title: "Energetic Live Dhol Performance",
-        desc: "नाच-गाने और बारात स्वागत में जोश भरने वाली अनुभवी ढोल टीम।",
-        budget: "₹4,500 – ₹9,000",
-        includes: "2 ढोल वादक, 3 घंटे कार्यक्रम",
-        image: "assets/themes/dhol-1.jpg"
-      },
-      {
-        id: "sg-4",
-        sub: "dj",
-        badge: "Lights & Power",
-        title: "Evening Fairy Lights & Sound Setup",
-        desc: "पूरे आँगन या छत पर झिलमिलाती झालर लाइटें ताकि रात भर बिजली व रोशनी बनी रहे।",
-        budget: "₹6,500 – ₹14,000",
-        includes: "झालर लाइट, साइलेंट जनरेटर, हेलोजन",
-        image: "assets/sangeet-dj.jpg"
-      }
-    ]
+    items: []
   },
 
   /* ==================== 5. BIRTHDAY PARTY ==================== */
