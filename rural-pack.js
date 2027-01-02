@@ -103,204 +103,204 @@
 
   /* ---------- Occasion list kept focused (removed Chhathi, Tilak & Janeu) ---------- */
 
-  /* ---------- Add Realistic Village / Small-Town Online Bookable Listings ---------- */
+  /* ---------- Add Realistic Online Bookable Vendor & Venue Listings ---------- */
   const ruralListings = [
     {
       id: "r1",
-      name: "Kisan Tent House & Shamiana",
-      hiName: "किसान टेंट हाउस व शामियाना",
-      type: "tent",
+      name: "Royal Marriage Hall & Mandap",
+      hiName: "रॉयल मैरिज हॉल व मंडप",
+      type: "venue",
       city: "Varanasi / Purvanchal",
-      area: "Block Road, Chiraigaon (Gaon Delivery)",
+      area: "Cantt Road & Airport Highway",
       rating: 4.9,
       reviews: 342,
-      price: 8500,
-      priceUnit: "per event set",
-      advanceAmount: 500,
-      priceBand: "budget",
-      capacity: "100 – 1,000 guests",
-      maxGuests: 1000,
+      price: 45000,
+      priceUnit: "per event (AC hall + mandap)",
+      advanceAmount: 2000,
+      priceBand: "mid",
+      capacity: "150 – 1,200 guests",
+      maxGuests: 1200,
       phone: "+919800001122",
       verified: true,
       featured: true,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "haldi-mehendi", "birthday", "anniversary", "festive"],
-      image: "assets/tent-house.jpg",
-      summary: "Gaon aur kasbe mein seedha delivery & fitting: waterproof shamiana, stage, 200 kursiyan, gadda-razai, pankhe/cooler aur dining table.",
-      hiSummary: "गाँव में सीधी डिलीवरी और फिटिंग: शामियाना, स्टेज, 200 कुर्सियाँ, गद्दा-रजाई, कूलर/पंखे और खाने की मेज।",
-      highlights: ["Seedha Gaon Mein Delivery", "Rain-Proof Shamiana", "Gadda, Razai & Kursi", "Advance Sirf ₹500"],
+      image: "assets/vendors/pro-marriage-hall.jpg",
+      summary: "Crystal chandelier AC marriage hall, grand floral mandap, candlelight aisle, VIP rooms aur badi parking — online book karein.",
+      hiSummary: "क्रिस्टल झूमर वाला AC मैरिज हॉल, भव्य फूलों का मंडप, VIP कमरे और बड़ी पार्किंग।",
+      highlights: ["Full AC Marriage Hall", "Crystal Chandelier & Mandap", "Bridal & Guest Rooms", "Advance Sirf ₹2,000"],
       packages: [
-        { name: "Chhota Puja / Namkaran Set (100 log)", price: "₹8,500" },
-        { name: "Tilak / Griha Pravesh Shamiana (250 log)", price: "₹18,000" },
-        { name: "Full Shaadi Tent + Stage + Gate (500+ log)", price: "₹45,000" }
+        { name: "Engagement / Anniversary AC Hall (200 log)", price: "₹32,000" },
+        { name: "Full Wedding Hall + Floral Mandap (500 log)", price: "₹75,000" },
+        { name: "Grand Shaadi + Reception + Rooms (1,000 log)", price: "₹1.35 Lakh" }
       ],
       sampleReviews: [
-        { author: "Ramesh Yadav", event: "Beti Ki Shaadi", rating: 5, text: "Online ₹500 dekar book kiya tha. Samay se pehle gaon aa kar sab tent aur kursi laga diye." }
+        { author: "Ramesh Yadav", event: "Beti Ki Shaadi", rating: 5, text: "Hall aur mandap dekh kar sabhi mehmaan khush ho gaye. Lighting aur safai bahut shandar thi." }
       ]
     },
     {
       id: "r2",
-      name: "Bhola Halwai & Desi Ghee Rasoiya",
-      hiName: "भोला हलवाई व देसी घी रसोइया",
+      name: "Royal Feast Catering & Buffet",
+      hiName: "रॉयल फीस्ट कैटरिंग व बुफे",
       type: "catering",
       city: "Prayagraj",
-      area: "Phulpur & Aas-Paas Ke Sabhi Gaon",
+      area: "Civil Lines & Sabhi Zile",
       rating: 4.9,
       reviews: 418,
-      price: 260,
-      priceUnit: "per plate (or per day)",
-      advanceAmount: 1000,
-      priceBand: "budget",
-      capacity: "50 – 2,000 log",
+      price: 450,
+      priceUnit: "per plate",
+      advanceAmount: 1500,
+      priceBand: "mid",
+      capacity: "50 – 2,000 guests",
       maxGuests: 2000,
       phone: "+919800002233",
       verified: true,
       featured: true,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "anniversary", "birthday", "baby-shower", "festive"],
-      image: "assets/halwai-catering.jpg",
-      summary: "Shuddh shakahari gaon-style bhoj aur desi ghee mithai (boondi laddoo, gulab jamun, kheer, puri-sabji). Apne bartan aur gas chulha ke sath!",
-      hiSummary: "शुद्ध शाकाहारी भोज व देसी घी मिठाई (लड्डू, गुलाब जामुन, खीर, पूरी-सब्ज़ी)। बर्तन व गैस चूल्हा साथ में।",
-      highlights: ["Pure Desi Ghee Mithai", "Sirf Majdoori Option Available", "Pattal-Dona & Serve Staff", "Advance Sirf ₹1,000"],
+      image: "assets/vendors/pro-catering.jpg",
+      summary: "Premium veg & Jain buffet catering, live chaat & tandoor counters, stainless chafing setup aur uniformed serving staff.",
+      hiSummary: "प्रीमियम वेज व जैन बुफे कैटरिंग, लाइव चाट काउंटर, देसी घी मिठाई और ट्रेंड सर्विंग स्टाफ।",
+      highlights: ["Live Buffet & Chaat Counters", "Pure Veg & Jain Kitchen", "Uniformed Serving Staff", "Advance Sirf ₹1,500"],
       packages: [
-        { name: "Sirf Halwai Team (Saman Aapka, 2 Din)", price: "₹11,000" },
-        { name: "Satvik Katha / Chhathi Bhoj (100 log)", price: "₹26,000" },
-        { name: "Grand Shaadi Bhoj + Mithai (300 log)", price: "₹95,000" }
+        { name: "Family Party / Birthday Buffet (100 log)", price: "₹38,000" },
+        { name: "Engagement / Tilak Premium Veg (200 log)", price: "₹85,000" },
+        { name: "Grand Shaadi Royal Buffet + Mithai (300+ log)", price: "₹1.45 Lakh" }
       ],
       sampleReviews: [
-        { author: "Suresh Tiwari", event: "Satyanarayan Katha & Bhoj", rating: 5, text: "Khana bahut swadisht aur saaf-suthra tha. Bina kisi jhanjhat ke sabka pet bhar gaya." }
+        { author: "Suresh Tiwari", event: "Wedding Reception", rating: 5, text: "Buffet presentation bahut royal tha aur har dish garma-garam aur swadisht thi." }
       ]
     },
     {
       id: "r3",
-      name: "Shahi Band-Baja, Ghodi & DJ Trolley",
-      hiName: "शाही बैंड-बाजा, घोड़ी व डीजे ट्रॉली",
+      name: "Starlight DJ, Sound & Live Dhol",
+      hiName: "स्टारलाइट डीजे, साउंड व लाइव ढोल",
       type: "band",
       city: "Gorakhpur",
-      area: "Sahjanwa & Purvanchal Region",
+      area: "Golghar & Purvanchal Region",
       rating: 4.8,
       reviews: 287,
-      price: 12000,
-      priceUnit: "per baraat",
-      advanceAmount: 500,
-      priceBand: "budget",
-      capacity: "11-Piece Band + Ghodi + DJ",
+      price: 15000,
+      priceUnit: "per event",
+      advanceAmount: 1000,
+      priceBand: "mid",
+      capacity: "Pro DJ Console + Dhol + LED Stage",
       maxGuests: 1500,
       phone: "+919800003344",
       verified: true,
       featured: true,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "birthday", "festive"],
-      image: "assets/band-ghodi.jpg",
-      summary: "Baraat ke liye saji hui safed ghodi, 11 logo ka brass band, dhol, road-light aur high-bass DJ trolley — poore ilake mein samay par service.",
-      hiSummary: "बारात के लिए सजी हुई घोड़ी, ब्रास बैंड, ढोल, रोड-लाइट और डीजे ट्रॉली — गाँव-गाँव समय पर बुकिंग।",
-      highlights: ["Saji Hui Safed Ghodi", "Road Light & Umbrella", "DJ Trolley + Generator", "Advance Sirf ₹500"],
+      image: "assets/vendors/pro-dj-1.jpg",
+      summary: "High-power Pioneer DJ setup, LED wall lighting, smoke effects, Punjabi live dhol players aur professional sound engineer.",
+      hiSummary: "हाई-पावर DJ कंसोल, LED लाइटिंग, स्मोक इफेक्ट, पंजाबी लाइव ढोल और प्रोफेशनल साउंड सिस्टम।",
+      highlights: ["Pioneer Pro DJ & LED Lights", "Live Punjabi Dhol Team", "Fog & Cold Pyro Add-on", "Advance Sirf ₹1,000"],
       packages: [
-        { name: "Punjabi Dhol + Haldi/Chhathi Music", price: "₹5,500" },
-        { name: "Band-Baja + Safed Ghodi (Baraat)", price: "₹12,000" },
-        { name: "Full Baraat Pack: Band + Ghodi + DJ + Light", price: "₹24,000" }
+        { name: "Live Dhol + Haldi / Baraat Entry", price: "₹6,500" },
+        { name: "Sangeet DJ Console + Lighting + Sound", price: "₹15,000" },
+        { name: "Full Wedding Pack: DJ + LED Wall + Dhol + Pyro", price: "₹32,000" }
       ],
       sampleReviews: [
-        { author: "Vikas Verma", event: "Bhai Ki Baraat", rating: 5, text: "Ghodi bahut sundar saji thi aur DJ trolley mein gaon ke sabhi log khoob naache!" }
+        { author: "Vikas Verma", event: "Sangeet & Baraat", rating: 5, text: "Sound quality aur stage lighting ekdum zabardast thi. Pure parivaar ne khoob dance kiya!" }
       ]
     },
     {
       id: "r4",
-      name: "Gramin Yatra — Barat Bus & Dulha Car",
-      hiName: "ग्रामीण यात्रा — बारात बस व दूल्हा कार",
+      name: "Shahi Wedding Cars & Luxury Fleet",
+      hiName: "शाही वेडिंग कार्स व लग्ज़री फ्लीट",
       type: "transport",
       city: "Patna / Bihar",
-      area: "Danapur, Bihta & Sabhi Prakhand",
-      rating: 4.8,
+      area: "Boring Road, Danapur & All Cities",
+      rating: 4.9,
       reviews: 196,
-      price: 4500,
-      priceUnit: "per vehicle/day",
-      advanceAmount: 500,
-      priceBand: "budget",
-      capacity: "Car, Bolero, Tempo & 52-Seat Bus",
+      price: 6500,
+      priceUnit: "per day (with driver)",
+      advanceAmount: 1000,
+      priceBand: "mid",
+      capacity: "Rolls-Royce, Mercedes, BMW, Innova & Bus",
       maxGuests: 52,
       phone: "+919800004455",
       verified: true,
-      featured: false,
+      featured: true,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "anniversary", "birthday"],
-      image: "assets/barat-bus.jpg",
-      summary: "Dulhe ke liye phoolon se saji Swift/Innova, rishtedaron ke liye Bolero/Scorpio aur baraat ke liye 40–52 seat AC/Non-AC bus online book karein.",
-      hiSummary: "दूल्हे के लिए सजी हुई कार, रिश्तेदारों के लिए बोलेरो/स्कॉर्पियो और बारात के लिए 40–52 सीटर बस।",
-      highlights: ["Phool Decoration Available", "Anubhavi Driver", "All-Bihar & UP Permits", "Online Pakki Rasid"],
+      image: "assets/vendors/pro-car.jpg",
+      summary: "Dulhe ki luxury wedding car (Rolls-Royce, Mercedes, Audi, vintage), mehmaanon ke liye Innova/Scorpio aur baraat AC bus online book karein.",
+      hiSummary: "दूल्हे के लिए लग्ज़री वेडिंग कार (फूलों से सजी), मेहमानों के लिए इनोवा/स्कॉर्पियो और AC बारात बस।",
+      highlights: ["Fresh Flower Car Decor", "Luxury & Budget Fleet", "Uniformed Chauffeur", "Online Pakki Rasid"],
       packages: [
-        { name: "Bolero / Scorpio (Baraat 12 Hr)", price: "₹4,500 + diesel" },
-        { name: "Dulha Car + Flower Decoration", price: "₹6,500" },
-        { name: "52-Seater Barat Bus (Local Roundtrip)", price: "₹14,500" }
+        { name: "Decorated Sedan / Innova (Dulha Entry)", price: "₹6,500" },
+        { name: "Mercedes / BMW Luxury Wedding Car (12 Hr)", price: "₹22,000" },
+        { name: "Rolls-Royce Royal Bridal Entry + Decor", price: "₹55,000" }
       ],
       sampleReviews: [
-        { author: "Manoj Kumar", event: "Baraat Transport", rating: 5, text: "2 bus aur 1 dulha car ek hi jagah se book ho gayi. Koi extra charge nahi liya." }
+        { author: "Manoj Kumar", event: "Wedding Car Booking", rating: 5, text: "Gadi bilkul chamakti hui aur samay se pehle aa gayi. Royal entry se shaadi yaadgar ban gayi!" }
       ]
     },
     {
       id: "r5",
-      name: "Shakti Generator, Light & Bartan Bhandar",
-      hiName: "शक्ति जनरेटर, लाइट व बर्तन भंडार",
+      name: "Shakti Lighting, Sound & Generator",
+      hiName: "शक्ति लाइटिंग, साउंड व जनरेटर",
       type: "bartan",
       city: "Kanpur",
-      area: "Bithoor & Gramin Kshetra",
+      area: "Civil Lines & Gramin Kshetra",
       rating: 4.9,
       reviews: 234,
-      price: 3500,
+      price: 5500,
       priceUnit: "per day",
       advanceAmount: 500,
       priceBand: "budget",
-      capacity: "Silent DG, LED Gate & 500-Guest Bartan",
+      capacity: "Silent DG, Fairy Lights & Truss Setup",
       maxGuests: 1000,
       phone: "+919800005566",
       verified: true,
       featured: false,
       ruralPopular: true,
       occasions: ["wedding", "festive", "haldi-mehendi", "sangeet", "birthday"],
-      image: "assets/bartan-generator.jpg",
-      summary: "Bade bhagone, parat, karahi, commercial gas bhatti, silent generator, halogens, ghar ki jhalar lighting aur sound mike — ek hi call par.",
-      hiSummary: "बड़े भगौने, कड़ाही, गैस भट्टी, साइलेंट जनरेटर, घर की झालर लाइटिंग और माइक-साउंड किराए पर।",
-      highlights: ["Silent Diesel Generator", "Pure Home Jhalar Light", "Bade Halwai Bartan", "Urgent Same-Day Supply"],
+      image: "assets/sangeet-dj.jpg",
+      summary: "Chandelier fairy-light canopies, silent diesel generator, LED truss gates, warm home lighting aur complete sound setup.",
+      hiSummary: "झूमर व फेयरी लाइट कैनोपी, साइलेंट जनरेटर, LED गेट, घर की झालर लाइटिंग और माइक-साउंड।",
+      highlights: ["Silent Diesel Generator", "Chandelier & Fairy Lights", "Warm Courtyard Lighting", "Urgent Same-Day Setup"],
       packages: [
-        { name: "Puja / Chhathi Bartan + Gas Bhatti Set", price: "₹3,500" },
-        { name: "Ghar Jhalar Light + Sound Mike (2 Din)", price: "₹6,500" },
-        { name: "Shaadi Generator + LED Gate + Full Light", price: "₹16,000" }
+        { name: "Home Fairy Lights + Sound Mike (2 Din)", price: "₹5,500" },
+        { name: "Courtyard Canopy Lights + Generator", price: "₹14,000" },
+        { name: "Grand Shaadi LED Truss + Silent DG", price: "₹26,000" }
       ],
       sampleReviews: [
-        { author: "Harish Gupta", event: "Griha Pravesh & Katha", rating: 5, text: "Bijli jaane ka dar hi khatam ho gaya. Pure ghar mein bahut khoobsurat light lagayi." }
+        { author: "Harish Gupta", event: "Wedding Lighting", rating: 5, text: "Poore venue mein behad shandar chandelier aur fairy light lagayi." }
       ]
     },
     {
       id: "r6",
-      name: "Gramin Dharmshala & Shubh Vivah Lawn",
-      hiName: "शुभ विवाह लॉन व सामुदायिक भवन",
+      name: "Heritage Banquet & Shubh Vivah Hall",
+      hiName: "हेरिटेज बैंक्वेट व शुभ विवाह हॉल",
       type: "venue",
       city: "Indore",
-      area: "Sanwer Road (Highway Touch)",
+      area: "AB Road & Vijay Nagar",
       rating: 4.8,
       reviews: 173,
-      price: 18000,
-      priceUnit: "per day (poora lawn + kamre)",
-      advanceAmount: 1000,
-      priceBand: "budget",
-      capacity: "100 – 800 log",
+      price: 28000,
+      priceUnit: "per day (banquet + rooms)",
+      advanceAmount: 1500,
+      priceBand: "mid",
+      capacity: "100 – 800 guests",
       maxGuests: 800,
       phone: "+919800006677",
       verified: true,
       featured: false,
       ruralPopular: true,
       occasions: ["wedding", "engagement", "haldi-mehendi", "birthday", "anniversary", "festive"],
-      image: "assets/banquet-venue.jpg",
-      summary: "Kifayati rate mein poora lawn, hall, 6 AC/Non-AC kamre aur badi parking — bahar se apna halwai ya tent laane ki poori azaadi!",
-      hiSummary: "किफ़ायती दाम में पूरा लॉन, हॉल, 6 कमरे और बड़ी पार्किंग। अपना हलवाई या टेंट लाने की पूरी आज़ादी।",
-      highlights: ["Bahar Ka Halwai Allowed", "6 Kamre + Baraat Parking", "Saaf Pani & Backup DG", "Seedhi Advance Booking"],
+      image: "assets/vendors/pro-ballroom.jpg",
+      summary: "Classical pillars, sparkling crystal chandeliers, spacious AC dining hall aur dedicated parking — shadi, engagement aur reception ke liye perfect.",
+      hiSummary: "शाही पिलर्स, क्रिस्टल झूमर, विशाल AC बैंक्वेट हॉल और बड़ी पार्किंग।",
+      highlights: ["Heritage Chandelier Hall", "AC Dining & Stage", "6 Rooms + Parking", "Seedhi Advance Booking"],
       packages: [
-        { name: "Daytime Puja / Birthday Hall (1 Din)", price: "₹9,500" },
-        { name: "Complete Marriage Lawn + 6 Rooms (24 Hr)", price: "₹18,000" },
-        { name: "2-Day Shaadi + Hall + Tent Basic Pack", price: "₹34,000" }
+        { name: "Daytime Puja / Birthday Hall (1 Din)", price: "₹18,000" },
+        { name: "Complete Marriage Banquet + Rooms (24 Hr)", price: "₹28,000" },
+        { name: "2-Day Shaadi + Decor Basic Pack", price: "₹54,000" }
       ],
       sampleReviews: [
-        { author: "Devendra Patel", event: "Bete Ki Shaadi", rating: 5, text: "Itne kam daam mein itna bada lawn aur parking milna mushkil hai. Bahut badiya vyavastha." }
+        { author: "Devendra Patel", event: "Bete Ki Shaadi", rating: 5, text: "Bahut hi shandar interior aur comfortable arrangement tha." }
       ]
     }
   ];
@@ -335,7 +335,7 @@
         "Band-Baja + Saji Hui Ghodi + Road Light",
         "Silent Generator + Ghar Ki Jhalar Lighting"
       ],
-      image: "assets/band-ghodi.jpg"
+      image: "assets/vendors/pro-marriage-hall.jpg"
     }
   ];
   ruralPackages.forEach(p => {

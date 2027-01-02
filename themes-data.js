@@ -519,7 +519,7 @@ window.MANGAL_THEMES = {
         desc: "सगाई और अंगूठी रस्म के लिए साफ़, बजट-फ़्रेंडली स्टेज और कुर्सियों की व्यवस्था।",
         budget: "₹12,000 – ₹25,000",
         includes: "स्टेज ड्रेप, फूल सजावट, 100 कुर्सियाँ, लाइटिंग",
-        image: "assets/banquet-venue.jpg"
+        image: "assets/vendors/pro-banquet-hall.jpg"
       },
       {
         id: "eg-3",
@@ -580,7 +580,7 @@ window.MANGAL_THEMES = {
         desc: "पूरे आँगन या छत पर झिलमिलाती झालर लाइटें ताकि रात भर बिजली व रोशनी बनी रहे।",
         budget: "₹6,500 – ₹14,000",
         includes: "झालर लाइट, साइलेंट जनरेटर, हेलोजन",
-        image: "assets/bartan-generator.jpg"
+        image: "assets/sangeet-dj.jpg"
       }
     ]
   },
@@ -631,7 +631,7 @@ window.MANGAL_THEMES = {
         desc: "बड़े परिवार या गाँव में बच्चों के जन्मदिन के लिए शामियाना, कुर्सियाँ व गरमा-गरम भोज।",
         budget: "₹12,000 – ₹28,000",
         includes: "छोटा टेंट, 100 कुर्सियाँ, हलवाई खाना",
-        image: "assets/tent-house.jpg"
+        image: "assets/vendors/pro-outdoor-venue.jpg"
       }
     ]
   },
@@ -693,7 +693,7 @@ window.MANGAL_THEMES = {
         desc: "25वीं या 50वीं सालगिरह के लिए फेयरी लाइटों के नीचे शांत और यादगार फैमिली डिनर।",
         budget: "₹18,000 – ₹45,000",
         includes: "लॉन सेटअप, लाइट कैनोपी, मोमबत्ती व फूल",
-        image: "assets/anniversary-dinner.jpg"
+        image: "assets/vendors/pro-outdoor-venue.jpg"
       },
       {
         id: "an-2",
@@ -703,7 +703,7 @@ window.MANGAL_THEMES = {
         desc: "माता-पिता की सालगिरह के लिए गुलदस्ते, केक और परिवार के साथ सम्मान मंच।",
         budget: "₹8,000 – ₹18,000",
         includes: "फूल माला, बुके, एगलेस केक, सजावट",
-        image: "assets/banquet-venue.jpg"
+        image: "assets/vendors/pro-ballroom.jpg"
       },
       {
         id: "an-3",

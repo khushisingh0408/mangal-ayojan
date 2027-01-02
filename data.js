@@ -142,7 +142,7 @@ window.MANGAL_DATA = {
   listings: [
     {
       id: "v1",
-      name: "Rajwada Heritage Courtyard",
+      name: "Rajwada Grand Banquet & Venue",
       type: "venue",
       city: "Jaipur",
       area: "Amer Road",
@@ -156,7 +156,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: true,
       occasions: ["wedding", "engagement", "haldi-mehendi", "sangeet", "anniversary"],
-      image: "assets/banquet-venue.jpg",
+      image: "assets/vendors/pro-banquet-hall.jpg",
       summary: "Restored sandstone courtyard with lush lawns, royal banquet hall, and dedicated intimate space for family pujas & jubilees.",
       highlights: ["Indoor + Outdoor Lawn", "Pure Veg & Jain Kitchen", "42 Heritage Rooms", "In-house Floral Decor"],
       packages: [
@@ -171,7 +171,7 @@ window.MANGAL_DATA = {
     },
     {
       id: "v2",
-      name: "Utsav Pavilion & Garden",
+      name: "Utsav Garden Lawn & Venue",
       type: "venue",
       city: "Delhi NCR",
       area: "Chhatarpur",
@@ -185,7 +185,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: true,
       occasions: ["wedding", "engagement", "birthday", "baby-shower", "anniversary"],
-      image: "assets/wedding-mandap.jpg",
+      image: "assets/vendors/pro-outdoor-venue.jpg",
       summary: "Versatile glass-house pavilion and sunlit garden ideal for grand weddings as well as daytime Godh Bharai, birthdays & family pujas.",
       highlights: ["Partitioned Small & Large Halls", "Ample Valet Parking", "Custom Kids Play Zone", "Daytime Puja Friendly"],
       packages: [
@@ -211,9 +211,9 @@ window.MANGAL_DATA = {
       capacity: "60 – 400 guests",
       maxGuests: 400,
       verified: true,
-      featured: true,
+      featured: false,
       occasions: ["engagement", "sangeet", "birthday", "anniversary", "festive", "wedding"],
-      image: "assets/anniversary-dinner.jpg",
+      image: "assets/vendors/pro-ballroom.jpg",
       summary: "Chic sea-breeze terrace lounge paired with a crystal-lit banquet hall — a favorite for anniversary dinners, sangeets & milestone birthdays.",
       highlights: ["Rooftop Sunset Terrace", "Custom Live Mocktail Bar", "In-house DJ & Lighting", "Valet for 120 Cars"],
       packages: [
@@ -239,9 +239,9 @@ window.MANGAL_DATA = {
       capacity: "Home & Venue Setups",
       maxGuests: 1000,
       verified: true,
-      featured: true,
+      featured: false,
       occasions: ["wedding", "haldi-mehendi", "baby-shower", "festive", "engagement"],
-      image: "assets/wedding-mandap.jpg",
+      image: "assets/vendors/pro-marriage-hall.jpg",
       summary: "Known for fresh marigold artistry, mango-leaf entrance torans, flower-petal rangolis, floral jhulas & bespoke mandap architecture.",
       highlights: ["Fresh Eco-Friendly Flowers", "Zero-Plastic Puja Setups", "Same-Day Home Installation", "3D Mockup Before Event"],
       packages: [
@@ -295,9 +295,9 @@ window.MANGAL_DATA = {
       capacity: "40 – 1,500 guests",
       maxGuests: 1500,
       verified: true,
-      featured: true,
+      featured: false,
       occasions: ["wedding", "birthday", "anniversary", "engagement", "haldi-mehendi", "festive"],
-      image: "assets/halwai-catering.jpg",
+      image: "assets/vendors/pro-indian-food.jpg",
       summary: "Beloved multi-generational caterers serving pure Satvik Puja thalis, live chaat counters, Awadhi feasts, and hygienic prasad packs.",
       highlights: ["Dedicated Satvik & No-Onion-Garlic Menu", "Live Chaat & Chole Counter", "Hygienic Prasad Boxes", "Trained Uniformed Staff"],
       packages: [
@@ -409,7 +409,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: false,
       occasions: ["sangeet", "haldi-mehendi", "birthday", "anniversary", "festive", "wedding"],
-      image: "assets/sangeet-dj.jpg",
+      image: "assets/vendors/pro-dhol.jpg",
       summary: "One team for every mood — energetic Punjabi dhol & DJ for sangeets, soulful Mata Ki Chowki / bhajan mandali for pujas, and lively family game anchors.",
       highlights: ["Soulful Bhajan Mandali", "Family-Friendly Emcee/Anchor", "Kids Magic & Puppet Show", "Pro Sound & LED Lighting"],
       packages: [
@@ -493,7 +493,7 @@ window.MANGAL_DATA = {
       verified: true,
       featured: false,
       occasions: ["haldi-mehendi", "birthday", "baby-shower", "festive", "wedding"],
-      image: "assets/tent-house.jpg",
+      image: "assets/vendors/pro-outdoor-venue.jpg",
       summary: "Lush eco-friendly garden lawn dotted with jasmine & mango trees — perfect for vibrant Haldi mornings, Namkaran lunches & Diwali soirées.",
       highlights: ["Shaded Canopy Lawn", "Senior-Accessible Flat Paths", "Dedicated Puja Courtyard", "Kids Play Lawn"],
       packages: [
